@@ -29,7 +29,7 @@ to October 2027.
 - **Cost.** A conversation with the order assistant costs 14 cents, and two more countries bring the
   volume from 30,000 to 45,000 a month *(handbook 18.6)*.
 - **Continuity.** In January 2027 both model providers disappeared together *(governance 18.6; month from
-  the governance examples)*, and the returns agent has no alternative at all *(handbook 19.6)*.
+  the governance examples)*, and the returns agent, which has acted since February, has no alternative at all *(handbook 19.6)*.
 
 ## 3. Current state
 

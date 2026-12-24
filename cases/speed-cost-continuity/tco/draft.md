@@ -79,7 +79,7 @@ Most of the cost had been caused by reading. Each turn of a conversation sent th
 | Search and ranking | 1.3 | 0.9 | No search when the order is known |
 | Rewriting and classification | 1.0 | 0.6 | Small model |
 | Tools, traces, evaluation | 1.8 | 1.7 | Hardly anything |
-| **Average of January 2027** | **14.0** | **7.2** | |
+| **Total, revised process in January 2027** | **14.0** | **7.2** | |
 | Limits and alert since March 2027 | | 0.2 | @tbl-limits |
 | **Today** | | **7.4** | |
 
@@ -162,7 +162,7 @@ items:
 | Customer has left | One more run | Result by email | March 2027 |
 | Customer and day | 5 euros | A person takes over | March 2027 |
 | Assistant and hour | Twice the same hour of the week before | Alert to the person on call, with a switch | March 2027 |
-| Assistant and day | 1.5 times a normal day | New runs of the agent stop until a person decides | March 2027 |
+| Assistant and day | 1.5 times the day that the forecast for the season expects | New runs of the agent stop until a person decides | March 2027 |
 
 : Limits and their consequences [@scc-handbook-18-4] [@scc-handbook-18-6]; dates, reactions and the hourly value partly assumed [@scc-assumptions] {#tbl-limits}
 
@@ -179,14 +179,16 @@ The hourly alert has come twice. The first time, a new version sent pictures twi
 | Models and search cost twice as much | **688** | 634 | 603 | 626 |
 | Models and search cost half as much | **748** | 681 | 717 | 723 |
 | The small model solves as many as the old process, 46% | 728 | 716 | 679 | 690 |
-| Small model for the answers inside the revised process, 44% solved | | 693 | | |
+| Small model for the answers inside the revised process, 44% solved | | 689 | | |
+| 30,000 conversations a month | **479** | 436 | 448 | 434 |
+| 60,000 conversations a month | **977** | 895 | 911 | 922 |
 | A February in every month, no limit for the case | **588** | | | |
 
 : Sensitivity [@scc-assumptions] {#tbl-sensitivity}
 
-The revised process stays first in every line, and only the second place changes. The fifth and the sixth line are the ones to watch. The small model inside the revised process costs 3.9 cents, and in the test of September 2026 it also lost three points. If it lost less than one point, **it would come first.** We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
+The revised process stays first in every line, and only the second place changes. The fifth and the sixth line are the ones to watch. The small model inside the revised process would cost 4.5 cents, with the agent and the limits. In the test of September 2026 it also lost three points. If it lost less than about 0.7 points, **it would come first.** We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
 
-**Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. We have five ordinary months with all countries, and the only Christmas fell into the weeks after their start. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
+**Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. At 30,000 conversations a month, it would be the worst of the four designs. We have five ordinary months with all countries, and the only Christmas fell into the weeks after their start. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
 
 # Recommendation {#sec-recommendation}
 

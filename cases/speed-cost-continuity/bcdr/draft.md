@@ -39,9 +39,9 @@ document_control:
 
 Customers return goods in a conversation with the order assistant. Simple returns follow a fixed process, and an agent works on the difficult fifth. Both use the same frame, the same tools and the same models. In this plan, "returns service" means both.
 
-The plan says how a return reaches its end if a model, a provider or the frame fails. **The end is not an answer.** It is a return in the order system, one label if the goods come back, and a message to the customer that agrees with both. Version 1.0 of this plan did not contain that sentence.
+The plan says how a return reaches its end if a model, a provider or the frame fails. **The end is not an answer.** It is a return in the order system, one label if the goods come back, one refund if it was promised, and a message to the customer that agrees with them. Version 1.0 of this plan did not contain that sentence.
 
-The general continuity plan covers the model gateway and the six critical AI uses. The order system and the payment service have plans of their own. We assume here that they work.
+The general continuity plan covers the model gateway and the six critical AI uses. The order system, the payment service and the shipping service, which sends the labels, have plans of their own. We assume here that they work.
 
 <!-- standards -->
 
@@ -53,7 +53,7 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 **The tolerance of four hours comes from people.** In four hours of a busy afternoon, about 900 customers bring a return. If employees took all of them, 60 would be needed [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
-**The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
+**The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800, and we do not want to raise it. The order system bears 7,000 requests an hour, employees need 6,000 of them, and the rest is its reserve. Writing calls will wait in a queue instead. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
 
 A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
 
@@ -76,6 +76,7 @@ A label can wait for a day. After that, customers call, as we have seen. A diffi
 | Change of model in the middle of a conversation | 21 September 2027, 312 conversations | Our own history in a neutral format | At once, by nobody |
 | Both providers fail | January 2027, 2 h 40 min | Form without a model | One minute |
 | Quota of the second model is too small | September 2026, in an exercise of the order assistant without this service | Raised quota, load test before the peak | At the first peak |
+| The shipping service sends no labels | Not yet | Labels wait in a queue, and the message says "within a day" | 15 minutes |
 | The frame fails | Not yet | Second zone; then the form | One minute |
 | A step runs twice | 21 September 2027, 14 returns | Question to the customer if a return is open | One hour |
 
@@ -188,6 +189,7 @@ Three events tell the story of this plan:
 | Returns | 3 | about 467 | 217 |
 | Returns without a label | Not counted | **140** | **0** |
 | Created twice | Not counted | 14 | 0 |
+| Promised refunds, paid once | Not counted | 11 of 11, counted later | 9 of 9 |
 | What was examined | Do answers come? | | Returns and labels, by hand |
 | Risk register afterwards | Green | | Yellow |
 
@@ -195,16 +197,16 @@ Three events tell the story of this plan:
 
 **Why the first exercise found nothing.** It asked whether answers came, and they came. It took place at six in the morning, when nobody was in the middle of a conversation. The 600 cases had assessed texts, and the texts were excellent. Afterwards the risk register changed from red to green. We had tested the switch and written down that the service was safe.
 
-**26 October.** The exercise lasted an hour in the afternoon. At the end, two employees counted 217 returns and 217 labels [@scc-handbook-19-6]. Five customers of the 148 in progress gave up, about as many as in an hour without an exercise. The 43 difficult cases of the hour were followed to their decision, and the last one came on 28 October. The frame and the history worked in their first zone the whole time. Their second zone was not tried, and both are therefore "partial".
+**26 October.** The exercise lasted an hour in the afternoon. At the end, two employees counted 217 returns and 217 labels [@scc-handbook-19-6]. Five customers of the 148 in progress gave up, about as many as in an hour without an exercise. The 217 are all returns of that hour that needed a label. Nine promised refunds without a return were counted as well, and each had been paid once. Twelve difficult cases were still undecided at three o'clock. They were followed to their decision, and the last one came on 28 October. The frame and the history worked in their first zone the whole time. Their second zone was not tried, and both are therefore "partial".
 
-**19 October, the form.** Forty employees played customers and registered 60 returns. All 47 simple ones received their label. Of the 13 difficult ones, two were promised a decision on a Sunday. No real customer has used the form yet, so the result is "partial".
+**19 October, the form.** Forty employees played customers and registered 60 returns. All 47 simple ones received their label. Of the 13 difficult ones, two were promised a decision on a Sunday. The calendar of working days was corrected on 21 October and tested with 30 dates. No real customer has used the form yet, so the result is "partial".
 
 **Why the entry is yellow and not green.** Five things are open:
 
 | Open | What we do | Owner | Date |
 | :--- | :--- | :--- | :--- |
 | The quota of the second model covers 300 returns an hour, and the week after Christmas needs 500 | Quota for 650 ordered; load test with the full volume | AI platform team | 10 November 2027 |
-| The interface to the order system allows 800 calls an hour, and the peak needs 950 | Limit raised to 1,000, of which 750 are reserved for returns; same load test | Order services team | 10 November 2027 |
+| The interface to the order system allows 800 calls an hour, and the peak needs 950 | Queue for new returns: created within 30 minutes, with the sentence "the confirmation follows by e-mail"; tested with 6,000 requests of employees at the same time | Order services team | 10 November 2027 |
 | The second zone of the frame and of the history has not been tried | Switch in the afternoon, with the count of returns and labels | AI platform team | 4 November 2027 |
 | The form has not met customers | One hour for 10% of customers, on a quiet morning | Solution architect | 9 November 2027 |
 | The loss of a whole cloud region has not been tried with this service | Part of the yearly exercise with all critical uses | AI platform team | March 2028 |
@@ -215,7 +217,7 @@ The first four must be finished before the freeze in the middle of November. If 
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
-**Checked without people:** every hour, and every five minutes during level 2, code counts returns that need a label and have none after 15 minutes, and second returns for one order line that nobody confirmed. More than two of either raise an alarm. In September, this count would have reported the fault before half past two.
+**Checked without people:** every hour, and every five minutes during level 2, code counts returns that need a label and have none after 15 minutes, second returns for one order line that nobody confirmed, and promised refunds that the payment service does not know. More than two of any kind raise an alarm. In September, this count would have reported the fault before half past two.
 
 **Tested at each release:** the 600 cases and the 45 tool cases, for both models. A change of the frame is a change for the second model too, whoever asked for it.
 

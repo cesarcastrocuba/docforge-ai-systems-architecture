@@ -18,7 +18,7 @@ assumptions:
     why: "The handbook gives 34%, 5.8%, 27%, a quarter of the cost and the sample of 1,000 without a wrong answer."
     status: proposed
   - id: personal-hits
-    value: "The 61 personal answers were found by a search through all hits since November and not among the 1,200; found and reported on 28 December, risk assessed as unlikely on 29 December, no notification of the authority, entry in the register, customers informed on both sides"
+    value: "The 61 personal answers were found by a search through all hits since November and not among the 1,200; found and reported on 28 December, risk assessed as unlikely on 29 December, no notification of the authority, entry in the register, customers informed on both sides; stored answers deleted on 30 December, list kept for three years"
     used_in: [adr]
     why: "The handbook gives the 61 cases without their basis."
     status: proposed
@@ -28,7 +28,7 @@ assumptions:
     why: "The 46% follow the AI governance examples. The handbook gives the differences: one point more for the revised process and three points fewer for the small model."
     status: proposed
   - id: tco-inputs
-    value: "640 euros for a day of work as in the AI governance examples; upkeep of 24, 30 and 36 days a year; 12 days for the change to the small model and 5 for a contract on reserved capacity; reserved capacity with the quality of the old process; discount rate of 3.5%; 7.4 cents used from the first month; reserved capacity as a discount of 15% (14.0 to 11.9 cents) that needs the full volume; 0.4 cents for the agent for difficult orders; 3.9 cents and 44% for the small model inside the revised process, tested in September 2026; budget of 45,000 euros; target of 3.80 euros for a solved case; reasons for the change of each step"
+    value: "640 euros for a day of work as in the AI governance examples; upkeep of 24, 30 and 36 days a year; 12 days for the change to the small model and 5 for a contract on reserved capacity; reserved capacity with the quality of the old process; discount rate of 3.5%; 7.4 cents used from the first month; reserved capacity as a discount of 15% (14.0 to 11.9 cents) that needs the full volume; 0.4 cents for the agent for difficult orders; 4.5 cents and 44% for the small model inside the revised process, tested in September 2026; budget of 45,000 euros; target of 3.80 euros for a solved case; reasons for the change of each step"
     used_in: [tco]
     why: "The handbook gives the cost of each design, 31 and 4 days of work, and 3.10 euros for a contact."
     status: proposed
@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook gives the limits and the alert."
     status: proposed
   - id: volumes
-    value: "About 1,000 returns a day in the autumn of 2027, a fifth of them difficult; most refunds follow the normal process of the returns centre and do not appear in the limits of the agent's mandate; 225 an hour on a busy afternoon, with Tuesday as the strongest day; 30 a day on the second model; about 467 returns during the outage (140 are three of ten); 4,000 a day and 500 in the busiest hour in the week after Christmas, after 400 in the interface specification of 2026, with 1.4 calls each; 250 calls an hour of other AI applications; limit raised to 1,000 with 750 for returns; customer service can never free 60 people at once"
+    value: "About 1,000 returns a day in the autumn of 2027, a fifth of them difficult; most refunds follow the normal process of the returns centre and do not appear in the limits of the agent's mandate; 225 an hour on a busy afternoon, with Tuesday as the strongest day; 30 a day on the second model; about 467 returns during the outage (140 are three of ten); 4,000 a day and 500 in the busiest hour in the week after Christmas, after 400 in the interface specification of 2026, with 1.4 calls each; 250 calls an hour of other AI applications; limit unchanged and a queue of 30 minutes for new returns; 7,000 and 6,000 requests an hour from the interface specification; customer service can never free 60 people at once"
     used_in: [bcdr]
     why: "The handbook gives 900 cases in four hours, 217 in an hour, three of ten, and four times the normal number after Christmas."
     status: proposed
@@ -53,7 +53,7 @@ assumptions:
     why: "The handbook gives the switch of 40 seconds, the five corrections and the yellow entry."
     status: proposed
   - id: exercise-results
-    value: "Three returns in the exercise of 10 June; 148 conversations in progress, five given up and 43 difficult cases followed on 26 October; 40 employees with 60 returns on 19 October, 47 simple and 13 difficult, two of them with a date on a Sunday; all 45 tool cases passed since 15 October"
+    value: "Three returns in the exercise of 10 June; 148 conversations in progress, five given up, nine refunds and twelve undecided cases on 26 October; eleven refunds during the outage; calendar corrected on 21 October; 40 employees with 60 returns on 19 October, 47 simple and 13 difficult, two of them with a date on a Sunday; all 45 tool cases passed since 15 October"
     used_in: [bcdr]
     why: "The handbook gives 217 returns and labels, and 11 of 45 failed cases in the first run."
     status: proposed

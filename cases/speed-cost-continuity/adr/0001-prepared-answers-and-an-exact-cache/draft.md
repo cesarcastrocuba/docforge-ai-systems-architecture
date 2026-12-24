@@ -76,7 +76,7 @@ The options were judged with the 1,200 hits that we had read. Each hit has a sim
 
 : Options on the questions of November and December; cost as an index, no cache = 100. First line from the handbook [@scc-handbook-17-6], the others assumed [@scc-assumptions] {#tbl-options}
 
-**The table shows why no threshold helps.** From 0.95 to 0.99, the share of wrong hits falls to a third, and so does the use of the cache. Even in the strictest line, one hit in fifty is wrong. Right and wrong hits overlap in their similarity, and studies of semantic caches report the same [@scc-handbook-17-2] [@scc-vcache].
+**The table shows why no single threshold helps.** From 0.95 to 0.99, the share of wrong hits falls to a third, and so does the use of the cache. Even in the strictest line, one hit in fifty is wrong. Right and wrong hits overlap in their similarity, and studies of semantic caches report the same [@scc-handbook-17-2] [@scc-vcache]. The authors of one of them learn a separate threshold for each stored answer and can keep the share of errors below a chosen limit [@scc-vcache]. We did not test this. A limit above zero would still permit a wrong store, and it says nothing about whose data an answer contains.
 
 **What the table cannot show.** The figure for the chosen option is an estimate: we counted the questions that belong to the eleven topics or repeat word for word with the same key. The 1,200 hits say nothing about wrong answers of a design that did not exist. That is why the confirmation below is a condition for opening it to all customers.
 
@@ -147,7 +147,7 @@ A sample of 1,000 without a wrong answer still allows a true rate of about 0.3% 
 
 **The rule we take from this:** a component that can answer is part of what is evaluated. The other AI teams have received it together with the 80 pairs.
 
-**Personal data.** The 61 cases were found on 28 December and reported to the data protection officer the same day. With this advice, the company assessed the risk on 29 December, within the 72 hours that the GDPR sets for a notification [@scc-gdpr]. An order date had been shown without a name, an address or an article. The assessment came to an unlikely risk, so the authority was not notified, and the breach stands in the register with its reasons. We informed the customers concerned nevertheless, both those who had received a date and those to whom it belonged [@scc-handbook-17-6] [@scc-assumptions].
+**Personal data.** The 61 cases were found on 28 December and reported to the data protection officer the same day. With this advice, the company assessed the risk on 29 December, within the 72 hours that the GDPR sets for a notification [@scc-gdpr]. An order date had been shown without a name, an address or an article. The assessment came to an unlikely risk, so the authority was not notified, and the breach stands in the register with its reasons. The stored answers were deleted on 30 December. A list of the 61 cases, without the answers, is kept with the register for three years. We informed the customers concerned nevertheless, both those who had received a date and those to whom it belonged [@scc-handbook-17-6] [@scc-assumptions].
 
 **Note added on 26 February 2027.** The solution has been open to all customers since 22 February. It answers 27% of the questions without a model. Of 1,000 answers in the sample, none was wrong. The first word still comes within 1.9 seconds in 95% of cases [@scc-handbook-17-6] [@scc-assumptions].
 
