@@ -15,7 +15,7 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 ## 1. Enterprise and background
 
 Quillmere Retail Group runs 180 stores. Its store assistant answers questions about operating rules on
-shared handheld devices, and the case [A reliable answer in the store](../store-assistant/case.md) tells
+shared handheld devices, and the case [A reliable answer in the store](https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/blob/main/cases/store-assistant/case.md) tells
 how it was designed. On 20 May 2026, a test run reached 91% correct answers and only 65% on food safety
 *(handbook 2.6; date assumed)*. The pilot began in July without this topic. This case follows food safety
 from the diagnosis in May to an incident in December.
