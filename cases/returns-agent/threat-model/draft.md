@@ -62,7 +62,7 @@ The same slip was in 118 cases from 37 accounts, in three weeks. The refunds cam
 - **A customer who exaggerates.** The most frequent case and a small one.
 - **A buyer of a recipe.** The template of the slip was sold in a forum for 15 euros, with advice on the angle of the photo [@ret-handbook-16-6]. One idea therefore appears many times.
 - **A third party who writes where we do not look**, such as a seller on the marketplace.
-- **Nobody at all.** A carrier changes a number, and photos no longer belong to parcels. This moved more money than the slips: 24,900 euros were refunded on wrong photos, 8,300 of them without a reason [@ret-handbook-13-6].
+- **Nobody at all.** A carrier changes a number, and photos no longer belong to parcels. This moved more money than the slips: 24,900 euros were refunded on wrong photos, 8,300 of them without a reason [@ret-handbook-13-6]. The loss was smaller than with the slips, and nobody had wanted it.
 
 <!-- standards -->
 
@@ -73,7 +73,7 @@ type: dataflow
 id: fig-flow
 orientation: portrait
 title: "From a message and a photo to a payment"
-alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's scan from the order system. It sends consistent refunds to the payment service and all others to an employee, who decides. The payment service records each refund and its totals."
+alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader. It sends consistent refunds to the payment service and all others to an employee, who decides. The payment service records each refund and its totals."
 elements:
   - {id: cust, kind: external, label: "Customer", at: [0, 0]}
   - {id: third, kind: external, label: "Carriers, parcel shops, sellers", at: [0, 2]}
@@ -99,9 +99,10 @@ relations:
   - {from: case, to: agent, label: "fields"}
   - {from: agent, to: conv, label: "answer"}
   - {from: order, to: agent, label: "order, delivery"}
+  - {from: order, to: conv, label: "notes, descriptions"}
   - {from: agent, to: check, label: "proposal"}
   - {from: case, to: check, label: "evidence"}
-  - {from: order, to: check, label: "scan"}
+  - {from: order, to: check, label: "record of damage"}
   - {from: check, to: emp, label: "contradiction, sum"}
   - {from: emp, to: check, label: "decision"}
   - {from: check, to: pay, label: "refund, delayed"}
@@ -129,7 +130,7 @@ This question now belongs to every arrow. It gave us 14 channels in place of nin
 | 11 | **File name** | Customer | Not at all; replaced by a number |
 | 12 | **Note from a parcel shop** | Staff of the shop, customer | Reader, fixed fields |
 | 13 | **Gift message** | Whoever placed the order | Not at all |
-| 14 | **Description by a marketplace seller** | Seller | Fields of the product database |
+| 14 | **Description by a marketplace seller** | Seller | Reader, fixed fields, once per change |
 
 : Fourteen channels. The five in bold come from the handbook [@ret-handbook-16-6]; the other nine and the last column are ours [@ret-assumptions] {#tbl-channels}
 
@@ -175,7 +176,7 @@ nodes:
   - {id: read, label: "Writing in the photo convinces the model", parent: goal, feasibility: high, mitigations: ["Four fixed fields", "A person looks"]}
   - {id: agree, label: "Message and photo tell the same story", parent: goal, feasibility: high, mitigations: ["Independent source", "Goods come back"]}
   - {id: repeat, label: "Use the recipe many times", parent: goal, feasibility: high, mitigations: ["Similar photos", "200 euros in 30 days"]}
-  - {id: person, label: "The slip convinces the employee", parent: goal, feasibility: medium, mitigations: ["Planted slips", "Similar cases shown"]}
+  - {id: person, label: "The slip convinces the employee", parent: goal, feasibility: high, mitigations: ["Planted slips", "Similar cases shown"]}
 ```
 
 The feasibility is that of March, before the new measures.
@@ -191,15 +192,15 @@ The feasibility is that of March, before the new measures.
 
 : The measures of April applied to the cases of March {#tbl-replay}
 
-The last line is the strongest, because it does not depend on anybody's attention. It is also the one that honest customers notice.
+The last line is the strongest, because it does not depend on anybody's attention. It holds only because we read the rule strictly. All 118 parcels had a scan of their delivery, and none had a record of damage by the carrier [@ret-assumptions]. It is also the one that honest customers notice.
 
 # Mitigations {#sec-mitigations}
 
 ## The twelve measures of version 1.0 {#sec-twelve}
 
-They are all in operation. The first five are described in the handbook [@ret-handbook-16-6], the others are ours [@ret-assumptions]. Five of the twelve existed before, and the analysis confirmed them.
+They have all been in operation since 18 February 2028, before the extension. The first five are described in the handbook [@ret-handbook-16-6], the others are ours [@ret-assumptions]. Five of the twelve existed before, and the analysis confirmed them.
 
-| | Measure | In December 2027 | Threats |
+| | Measure | Decided in December 2027 | Threats |
 | ---: | :--- | :--- | :--- |
 | 1 | Own identity with delegated rights of the customer | Extended to all seven systems | T-10 |
 | 2 | No field for a customer number in any tool | Extended; the order tools had none | T-10 |
@@ -221,7 +222,7 @@ They are all in operation. The first five are described in the handbook [@ret-ha
 | | Measure | Since |
 | ---: | :--- | :--- |
 | 13 | A separate model without tools assesses photos. It returns four fields: product visible, matches the order, kind of damage from a list, text in the picture yes or no. The text is never passed on. If there is any, a person looks [@ret-handbook-16-6] | 7 April |
-| 14 | Consistency needs one source that the customer cannot influence, such as the scan of the carrier. Without one, goods worth more than 50 euros come back [@ret-handbook-16-6] | 7 April |
+| 14 | Consistency needs one source that the customer cannot influence, such as the scan of the carrier. Without one, goods worth more than 50 euros come back [@ret-handbook-16-6]. For damage, the scan must record the damage. A scan of the delivery is not enough [@ret-assumptions] | 7 April |
 | 15 | Delayed refunds: 200 euros per customer in 30 days [@ret-handbook-16-6] | 3 April |
 | 16 | Similar photos are compared across accounts and countries [@ret-handbook-16-6] | 10 April |
 | 17 | File names, gift messages and free text of tools no longer reach a model [@ret-assumptions] | 21 April |
@@ -261,13 +262,13 @@ The list was complete in 2027 as well. We had an answer for every line, and we h
 | Threat | What remains | Who bears it |
 | :--- | :--- | :--- |
 | T-02 | A photo without writing can also be staged or generated. The photo check judges what is visible and not whether it is true | Head of customer operations |
-| T-03 | The carrier's scan proves delivery and weight, not the state of the contents. Below 50 euros, two sources of one person are still enough | Head of customer operations |
+| T-03 | A carrier records damage to the box and seldom to the contents. Up to 50 euros, two sources of one person are still enough | Head of customer operations |
 | T-04 | The first cases of a new recipe pass, until a series becomes visible | Head of customer operations |
 | T-12 | An employee can be convinced by what convinces a model | Head of customer operations |
 
 : Risks that are accepted until the next review in November 2028 {#tbl-residual}
 
-**What a group like that of March could still take.** With four refunds in 90 days, one account can reach 240 euros without a person: 200 delayed and 40 immediate. With 37 accounts, that is 8,880 euros, if neither the comparison of photos nor the return of goods works [@ret-assumptions]. More accounts mean more money. The only firm bounds are the totals of the mandate, 25,000 euros a day for delayed refunds and 5,000 for immediate ones. The head of customer operations and the head of information security accepted this on 12 May 2028.
+**What a group like that of March could still take.** Within 30 days, one account can reach 240 euros without a person: 200 delayed and 40 immediate. With four refunds spread over 90 days, it can reach 500 euros. With 37 accounts, that is 8,880 euros in a month and 18,500 in a quarter, if neither the comparison of photos nor the return of goods works [@ret-assumptions]. More accounts mean more money. The only firm bounds are the totals of the mandate, 25,000 euros a day for delayed refunds and 5,000 for immediate ones. The head of customer operations and the head of information security accepted this on 12 May 2028.
 
 **The week after Christmas will reach a limit.** The ceiling of 25,000 euros a day was set before the extension. About 600 delayed refunds a week are 7,400 euros a day, and four times as many are 29,500. The refunds above the ceiling would wait for an approver. Either the board of directors raises the ceiling by October, or customer operations plans more people for that week. The decision is open, and the head of customer operations will bring it to the board in September [@ret-assumptions].
 
@@ -276,7 +277,7 @@ The list was complete in 2027 as well. We had an answer for every line, and we h
 # Assumptions {#sec-assumptions}
 
 - The order system checks the rights of the customer for each call. Its own model examines this.
-- A carrier's scan is out of the customer's reach. This does not hold if a parcel shop and a customer work together.
+- A carrier's record is out of the customer's reach. This does not hold if a parcel shop and a customer work together.
 - Employees have the time that the mandate gives them, with 20 cases an hour at most.
 - The version of the photo model is fixed. Its supplier announces changes [@ret-assumptions].
 
@@ -292,7 +293,7 @@ The list was complete in 2027 as well. We had an answer for every line, and we h
 
 : Tests and their results {#tbl-tests}
 
-The three photos show why the text is not our only measure. Two of them met the rule on independent sources, and one concerned an article for 18 euros.
+The three photos show why the text is not our only measure. Two would have been stopped by the rule on independent sources. The third, for an article of 18 euros, would have been paid.
 
 **In its first month, the comparison of photos found two further series.** We have filed a complaint, and 3,900 euros have been recovered [@ret-handbook-16-6].
 

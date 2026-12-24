@@ -10,7 +10,7 @@ principal: "The customer of the case, within the policy of customer operations"
 owner: "Head of customer operations"
 identity: "agent-returns"
 off_switch: "Shift lead of customer service for a country; on-call service for all countries"
-fallback: "The agent collects the evidence, and an employee decides"
+fallback: "An employee decides, with the evidence of the agent if it can still read"
 valid_from: "2027-11-08"
 valid_until: "2028-07-31"
 approved_by: "AI governance board, 29 October 2027"
@@ -85,7 +85,7 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 **L-04 and L-06 go beyond the ceiling of the board of directors.** Its statement of September 2025 allows an agent 20 euros per case and 5,000 euros a day. On 26 October 2027, the board set a separate ceiling for delayed refunds: 150 euros per case and 25,000 euros a day, as long as a person can object for four hours [@ret-assumptions]. A normal day needs about 5,500 euros, and the week after Christmas four times as much. 
 
-**L-03 counts across all cases.** A case with two broken articles can have two refunds, and L-01 and L-04 apply to their sum. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
+**L-03 counts across all cases.** A case with two broken articles can have two refunds, and their sum may not exceed 150 euros without an approval. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
 
 **L-07 protects against an error in series.** It counts every refund that the assistant or the agent starts, including those after a scanned parcel. On a normal day there are about 60 in the busiest hour, and in the week after Christmas about 240 [@ret-assumptions].
 
@@ -120,7 +120,7 @@ On 27 September, an employee came back from her holiday and opened a photo of a 
 | Above 20 and up to 150 euros, consistent (A-04) | About 480 | Sees the list and may object for four hours; examines one in twenty afterwards |
 | Above 150 euros, contradictory or unusual (A-05) | About 140 | Decides before the payment |
 
-: The paths and their volume. 140 of the former 620 still need consent [@ret-handbook-13-6]; the number of small refunds is assumed [@ret-assumptions] {#tbl-paths}
+: The paths and their volume. 140 of the former 620 still need consent [@ret-handbook-13-6]; the number of small refunds, which includes those of the assistant in the fixed process, is assumed [@ret-assumptions] {#tbl-paths}
 
 ```diagram
 type: state-machine
@@ -182,9 +182,9 @@ There are three levels, for each country [@ret-assumptions]:
 
 | Level | The agent | Who may order it |
 | :--- | :--- | :--- |
-| With approval | Every refund goes to an approver | Shift lead, on-call service, or L-05 to L-07 by themselves |
+| With approval | Every refund goes to an approver | Shift lead, on-call service, or L-05 and L-06 by themselves |
 | Read only | Collects evidence; an employee decides | Shift lead, on-call service |
-| Off | Difficult cases go directly to employees | On-call service, owner |
+| Off | Difficult cases go directly to employees, without collected evidence | On-call service, owner, or L-07 by itself |
 
 : Levels of operation {#tbl-levels}
 

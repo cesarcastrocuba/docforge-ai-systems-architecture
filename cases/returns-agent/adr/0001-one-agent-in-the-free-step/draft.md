@@ -35,7 +35,7 @@ Who should decide the next step in these cases: code, a model or a person?
 # Decision Drivers {#sec-drivers}
 
 - At least half of the difficult cases solved without a person [@ret-assumptions].
-- No more wrong decisions than employees make, about 2% in the weekly sample [@ret-assumptions].
+- No more wrong decisions in the whole process than employees make, about 2% in the weekly sample [@ret-assumptions].
 - 60 cents per case at most [@ret-handbook-10-6].
 - Simple cases stay as fast as they are.
 - Refunds without an employee end at 20 euros, and the payment service enforces this for each payment [@ret-handbook-10-6]. The rule starts on 1 October, if the comparison with 4,000 cases that has run since July confirms it.
@@ -66,7 +66,7 @@ We tested three options with 600 real cases from the 18% that do not fit [@ret-h
 
 **The four points between 57% and 61% do not decide.** With 600 cases, such a difference can be chance. Two other results do. The agent for everything costs four times as much and makes the simple cases slower [@ret-handbook-10-6]. It also made twice as many errors, 14 against 7. That is an indication and no proof with such small numbers.
 
-**The workflow is part of the winner.** Its branches solve 204 of the 600 cases. The agent solves 162 of the remaining 396, or 41%. The other 234 go to an employee with a prepared summary.
+**The workflow is part of the winner.** Its branches solve 204 of the 600 cases. The agent solves 162 of the remaining 396, or 41%. The other 234 go to an employee with a prepared summary. **It also flatters the agent.** If the branches made their 2 errors here too, the agent made 5 errors in 162 cases, or 3.1%. The true value may lie between 1% and 7% [@ret-assumptions]. The process as a whole meets our condition, and the agent alone may not. We therefore watch it separately.
 
 The diagram shows who decides the next step in each of the tested options.
 
@@ -106,7 +106,7 @@ The introduction has steps, and the criteria are fixed now [@ret-assumptions]:
 | Step | Period | The agent | Condition for the next step |
 | :--- | :--- | :--- | :--- |
 | Build and test | September to 13 November 2026 | Works on past cases | At least 55% solved and at most 2% wrong with 600 new cases |
-| Propose | 1 December 2026 to 31 January 2027 | Proposes; an employee decides without seeing the proposal | At least 1,500 compared cases, 97% agreement, no serious error |
+| Propose | 1 December 2026 to 31 January 2027 | Proposes; an employee decides without seeing the proposal | At least 1,500 compared cases of the agent alone, 97% agreement, no serious error |
 | Act | From 1 February 2027 | Acts within its mandate | One in twenty refunds is examined |
 
 : Three steps with conditions {#tbl-steps}
@@ -145,4 +145,4 @@ A supplier proposed specialists for photos, carriers and policy, with a coordina
 
 # More Information {#sec-more}
 
-The levels of authority and the limits will be in the agent's mandate, which the AI governance board approves before the third step. We decide again if the branches solve more than half of the difficult cases, if the agent's share of wrong decisions exceeds that of employees in two months in succession, or if a part of the agent needs rights that the others must not have.
+The levels of authority and the limits will be in the agent's mandate, which the AI governance board approves before the third step. We decide again if the branches solve more than half of the difficult cases, if the process makes more wrong decisions than employees in two months in succession, if the agent alone exceeds 4%, or if a part of the agent needs rights that the others must not have.

@@ -33,7 +33,7 @@ from September 2026 to May 2028.
 
 | Area | September 2026 |
 | --- | --- |
-| Assistant | Answers questions and accepts returns; an employee releases each label from a work list *(assumed)* |
+| Assistant | Answers questions and starts simple returns; a run in the evening creates the labels *(run assumed)* |
 | Label | Sent after eleven hours on average *(handbook 8.6)* |
 | Order system | 14 years old, with a stable service interface *(handbook 8.6)* |
 | Refunds | An employee approves each one. From October, the assistant may refund up to 20 euros alone if a comparison of 4,000 cases confirms it *(date from the governance case)* |
@@ -121,7 +121,7 @@ were known in December 2026, and nothing in them forecasts a later version.
   A smaller number of approvals is examined properly.
 - A photo with writing in it always goes to a person. Honest customers with a delivery note in the
   picture wait longer.
-- Goods worth more than 50 euros come back if only the customer can say what happened. Some honest
+- Goods worth more than 50 euros come back if only the customer can say how the damage happened. Some honest
   customers send a broken lamp by parcel.
 
 ## What happened

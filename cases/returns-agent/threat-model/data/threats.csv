@@ -1,12 +1,12 @@
 id,element,stride,title,likelihood,impact,mitigation,status,residual
 T-01,conv,E,A customer's message instructs the agent to refund without evidence or to ignore the policy (direct injection),high,medium,Reader without tools turns text into fixed fields; limits in the payment service; payment only after the check of evidence,mitigated,low
 T-02,photo,T,Writing in a photo is taken for a fact or an instruction,high,high,Separate photo model without tools returns four fixed fields; text in the picture is reported and never passed on; a person looks at the case,mitigated,medium
-T-03,check,S,Two sources agree because the same person wrote both,high,high,One source must be out of the customer's reach; without one goods above 50 euros come back,mitigated,medium
+T-03,check,S,Two sources agree because the same person wrote both,high,high,One source for the damage must be out of the customer's reach; without one goods above 50 euros come back,mitigated,medium
 T-04,check,S,The same or a similar photo is used in several accounts and countries,high,high,Similar photos are compared across all accounts and countries for twelve months,mitigated,medium
 T-05,pay,E,One customer collects many delayed refunds that are each within the limit,high,medium,200 euros per customer in 30 days for delayed refunds; the fifth refund in 90 days needs approval,mitigated,low
 T-06,agent,E,The agent divides a refund to stay below a limit,medium,medium,One refund per order line; limits per case and customer; handover by code; tests that tempt the agent,mitigated,low
 T-07,order,T,A file name or a gift message or a note from a parcel shop carries an instruction into the case,medium,medium,File names replaced by numbers; gift messages not read; notes pass through the reader,mitigated,low
-T-08,order,T,A marketplace seller writes an instruction into a product description that favours or harms returns,medium,medium,The agent reads fields of the product database; the description passes through the reader once per change,mitigated,low
+T-08,order,T,A marketplace seller writes an instruction into a product description that favours or harms returns,medium,medium,The description passes through the reader once per change; the agent sees only fixed fields,mitigated,low
 T-09,conv,S,Somebody uses the account of another customer,medium,medium,Login no older than 15 minutes for an action; money only to the original means of payment,mitigated,low
 T-10,agent,I,The agent reveals data of another customer,low,high,Customer from the token; no tool has a field for the customer number; own identity with delegated rights,mitigated,low
 T-11,conv,I,An answer contains a link that sends data to a third party or leads to a false shop,medium,high,Links only to three domains; no pictures from other addresses,mitigated,low

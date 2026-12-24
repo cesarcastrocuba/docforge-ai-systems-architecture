@@ -72,6 +72,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/Delivery"}
+        "202": {$ref: "#/components/responses/Processing"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/SlotConflict"}
         "422": {$ref: "#/components/responses/Invalid"}
@@ -119,6 +120,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/Return"}
+        "202": {$ref: "#/components/responses/Processing"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/ReturnConflict"}
         "422": {$ref: "#/components/responses/Invalid"}
@@ -170,6 +172,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/Refund"}
+        "202": {$ref: "#/components/responses/Processing"}
         "403": {$ref: "#/components/responses/LimitExceeded"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/KeyConflict"}
@@ -184,7 +187,8 @@ components:
       bearerFormat: JWT
       description: |
         Token for this interface only, valid for five minutes, from a token exchange (RFC 8693).
-        The subject is the customer and the actor is the application. Scopes: orders.read,
+        The subject is the customer and the actor is the application. For getIntention and for the
+        repetition of a call, a permission bound to one key and valid for 24 hours is accepted. Scopes: orders.read,
         slots.write, returns.write, refunds.small.
   parameters:
     OrderId: {name: order_id, in: path, required: true, schema: {type: string, maxLength: 40}}
@@ -296,6 +300,9 @@ components:
         detail: {type: string}
         existing_return: {$ref: "#/components/schemas/Return"}
   responses:
+    Processing:
+      description: An earlier call with the same key is still running
+      content: {application/json: {schema: {$ref: "#/components/schemas/Intention"}}}
     NotFound:
       description: Not known for this customer
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
@@ -315,7 +322,7 @@ components:
       description: The request is not valid, for example more units than were delivered
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     TooManyRequests:
-      description: Rate limit of the application reached; the request was not processed
+      description: Rate limit of all AI applications together reached; the request was not processed
       headers:
         Retry-After: {schema: {type: integer}}
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}

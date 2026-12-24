@@ -7,7 +7,7 @@ version: "1.1.0"
 provider: "Order services team"
 consumers:
   - "Order assistant"
-  - "Returns agent, from February 2027"
+  - "Returns agent, reading since December 2026 and writing from February 2027"
 style: "rest"
 contract: "contracts/order-actions.yaml"
 sla:
@@ -45,7 +45,7 @@ This interface lets an AI application read a customer's orders and act on them. 
 **Version 1.1 exists because of 28 December.** The order system became slow, and a rule that everybody had agreed on was broken 1,140 times. The rule stood in the description of a tool [@ret-handbook-8-6]. It now stands in the order system.
 
 - **Provider:** the order services team. It runs the order system and the order server in front of it.
-- **Consumers:** the order assistant, and from February the returns agent. Another application needs an entry in the tool register first.
+- **Consumers:** the order assistant, and the returns agent. The agent has read since December, for its proposals, and may write from February. Another application needs an entry in the tool register first.
 - **Contract:** the OpenAPI file `contracts/order-actions.yaml` decides wherever this text and the file differ.
 - **Not part of it:** the availability of goods. The stock server offers it as its only tool, with a contract of its own.
 
@@ -130,7 +130,7 @@ For the application, this is a good result. The customer wanted a return, and th
 
 ## Refunding a small amount {#sec-op-refund}
 
-`refundSmallAmount` returns money without a return, for example for one broken glass out of six. The payment service decides. It enforces 20 euros for each payment and totals for each day and hour [@ret-handbook-8-6]. The refunds of an order line can never exceed what was paid for it [@ret-assumptions].
+`refundSmallAmount` returns money without a return, for example for one broken glass out of six. The payment service decides. It enforces 20 euros for each payment and totals for each day and hour [@ret-handbook-8-6]. The refunds of an order line can never exceed what was paid for it, including its share of the postage [@ret-assumptions].
 
 An amount above the limit receives `403` with the type `limit-exceeded`.
 
@@ -173,6 +173,7 @@ Between a customer and the order system, five parties like to repeat: the networ
 The rules [@ret-assumptions]:
 
 - The same identifier with the same content returns the first result with status `200`. Nothing happens a second time.
+- The same identifier while the first call is still running receives `202` with the state `processing`. Code then asks for the state, as after an unknown result.
 - The same identifier with another content is refused with `409` and the type `key-conflict`.
 - **The intention is written first.** The order system stores the identifier as `processing`, and only then acts. The return and the state `done` are written in one transaction.
 - For a refund, the order system passes the same identifier to the payment service, which refuses to pay it twice. If the order system fails in between, it asks the payment service after its restart and completes the state.
@@ -187,8 +188,9 @@ Errors are problem details as in RFC 9457. The application reads the type and no
 
 | Answer | Meaning | What the application does |
 | :--- | :--- | :--- |
-| `503`, or none after 8 seconds, for a reading call | No value | Tries again twice, then says that the system does not answer |
-| `503`, or none after 8 seconds, for a writing call | **Result unknown** | Asks for the status of the intention. Never starts a new one |
+| `503`, or none after 9 seconds, for a reading call | No value | Tries again twice, then says that the system does not answer |
+| `503`, or none after 9 seconds, for a writing call | **Result unknown** | Asks for the status of the intention. Never starts a new one |
+| `202 processing` | An earlier call with this identifier is still running | Asks for the status of the intention |
 | `409 return-exists` | A return is open | Tells the customer its number and when the label was sent |
 | `409 slot-closed` | The vehicle is loaded | Offers what is still possible |
 | `409 slot-full` | No room in this slot | Offers the next free slots |
@@ -238,6 +240,7 @@ If one call in five to an operation is unknown within a minute, the gateway stop
 # Security {#sec-security}
 
 - **Two identities.** For authentication, the application exchanges the customer's login for a token that names both, the application and the customer. The right to act is the intersection of both [@ret-handbook-8-3]. It is valid for five minutes and for this interface only [@ret-assumptions].
+- **A permission that outlives the conversation.** For each writing call, the application receives a permission for exactly this intention, with its identifier, order line and action. It is valid for 24 hours. Code can use it to ask for the state or to repeat the call, and for nothing else [@ret-assumptions].
 - **Rights for each action.** `refunds.small` is a right of its own. The gateway can withdraw it from one application without stopping the others.
 - **No secret passes through the model.** Token, identifier and customer number are added by code.
 - **Text from customers** never travels through this interface. The reason is a word from a list.
@@ -265,7 +268,7 @@ A new optional field or a new type of error is a minor version. Applications ign
 
 **A sentence for the model is part of the interface.** A changed description or message can change what the model does. It therefore receives a minor version and is tested with the cases of every application before release.
 
-Version 1.1 demands an identifier that version 1.0 did not know. By our own rule, this would be a major version. The only consumer was changed on the same day, and we did not want to keep an unsafe version alive. We record it as an exception.
+Version 1.1 demands an identifier that version 1.0 did not know. By our own rule, this would be a major version. The order assistant is the only consumer that writes so far. It was changed on the same day, and we did not want to keep an unsafe version alive. We record it as an exception.
 
 # Conformance {#sec-conformance}
 

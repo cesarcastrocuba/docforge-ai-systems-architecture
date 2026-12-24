@@ -13,17 +13,17 @@ assumptions:
     why: "The story of the handbook lasts longer than the calendar of its first edition."
     status: proposed
   - id: targets
-    value: "One hour to a decision without a person; half of the difficult cases; label within five minutes; employees decide wrongly in 2% of cases; label created from a work list before November 2026"
+    value: "One hour to a decision without a person; half of the difficult cases; label within five minutes; employees decide wrongly in 2% of cases; labels created by a run in the evening before November 2026"
     used_in: [case, adr]
     why: "The handbook gives the results and not the targets."
     status: proposed
   - id: test-of-options
-    value: "2 of 204, 14 of 342 and 7 of 366 wrong decisions; judged by two employees without knowing the option; 900 difficult cases a week; ten minutes for a prepared case"
+    value: "2 of 204, 14 of 342 and 7 of 366 wrong decisions; 5 of 162 for the agent alone, with an interval of 1% to 7% (Wilson, 95%); judged by two employees without knowing the option; 900 difficult cases a week; ten minutes for a prepared case"
     used_in: [adr]
     why: "The handbook gives the shares of 34%, 57% and 61% for 600 cases, and the factor of four for the cost."
     status: proposed
   - id: steps-and-budget
-    value: "Conditions of the three steps: 55% solved and 2% wrong; 1,500 compared cases with 97% agreement; 15 steps and three minutes for a case"
+    value: "Conditions of the three steps: 55% solved and 2% wrong; 1,500 compared cases with 97% agreement; 4% as the limit for the agent alone; 15 steps and three minutes for a case"
     used_in: [adr]
     why: "The handbook asks for criteria that are fixed beforehand and gives two months of proposals and 60 cents."
     status: proposed
@@ -33,7 +33,7 @@ assumptions:
     why: "The handbook gives the seven tools, the parts of the identifier and the rule on open returns. The number in the identifier explains how several refunds for one order line were possible later."
     status: proposed
   - id: limits-in-time
-    value: "7, 8 and 9 seconds; status after 5, 15 and 45 seconds; pause of an operation for five minutes at 20% unknown results; token valid for five minutes; records for 13 months; six months for an old major version"
+    value: "7, 8 and 9 seconds; status after 5, 15 and 45 seconds; pause of an operation for five minutes at 20% unknown results; token valid for five minutes; permission for one intention for 24 hours; records for 13 months; six months for an old major version"
     used_in: [interface-spec]
     why: "The handbook gives the eight seconds of the gateway and the rule that the outer limit is longer."
     status: proposed
@@ -48,7 +48,7 @@ assumptions:
     why: "The AI governance examples set 20 euros per case and 5,000 euros a day for every agent without a ceiling of its own."
     status: proposed
   - id: mandate-details
-    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week; 60 and 240 refunds in the busiest hour; about 5,500 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; the approver on duty opens about 15 of 70 waiting refunds a day; places of enforcement for the prohibitions; about 30 parts of divided refunds in the weekly samples; at least 14 of 20 planted errors expected"
+    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week, including those of the assistant in the fixed process; growth of the difficult cases since 2026; 60 and 240 refunds in the busiest hour; about 5,500 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; the approver on duty opens about 15 of 70 waiting refunds a day; places of enforcement for the prohibitions; about 30 parts of divided refunds in the weekly samples; at least 14 of 20 planted errors expected"
     used_in: [agent-mandate]
     why: "The handbook gives the redesign with its amounts, the 140 cases a week, 20 an hour, five planted errors a week and the levels of operation in general."
     status: proposed
@@ -58,7 +58,7 @@ assumptions:
     why: "The handbook names 41 threats, 12 measures, five overlooked channels and the main measures of both rounds."
     status: proposed
   - id: replay
-    value: "Effect of each measure alone on the 118 cases: 4,200, 11,300, 10,900 and 10,600 euros; 101 cases with goods above 50 euros; 8,880 euros with four refunds for each of 37 accounts"
+    value: "Effect of each measure alone on the 118 cases: 4,200, 11,300, 10,900 and 10,600 euros; 101 cases with goods above 50 euros; no record of damage by a carrier in any of the 118 cases; 240 euros in 30 days and 500 euros in 90 days for each of 37 accounts"
     used_in: [threat-model]
     why: "Calculated from 118 cases, 37 accounts and 11,300 euros, or 96 euros on average. The 17 cases with goods up to 50 euros are assumed to come to 700 euros."
     status: proposed
