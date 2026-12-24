@@ -2,7 +2,7 @@ id,name,applicable,justification,implementation,owner,evidence,csf,risks
 R-01,"One number for model, instruction, index, tools and settings",yes,Incident of May 2028,implemented,AI platform team,"Number of a bundle in every trace since 29 May 2028; bundle 5.2 for all customers since 20 June",,
 R-02,No part addressed by a name that can move,yes,Incident of May 2028,implemented,AI platform team,Pipeline refuses such names; scan of 14 September without a find,,
 R-03,Customers and not requests are assigned to a version,yes,Incident of May 2028,implemented,AI platform team,Introduction of June: no customer with two versions,,
-R-04,Stop if the old version deviates by more than three points from its week before,yes,Incident of May 2028,implemented,Release lead of the order assistant,Planted fault of 31 May stopped after 40 minutes,,
+R-04,"Stop if the old version deviates from its week before by more than three points, and by more than chance explains",yes,Incident of May 2028,partial,Release lead of the order assistant,"Planted fault of 31 May, 40 points in the test environment, stopped after 40 minutes; a small fault was not tried",,
 R-05,Return to the previous bundle in under five minutes,yes,Return of May took 50 minutes,implemented,AI platform team,Exercise of 12 September: 3 minutes 40 seconds,,
 R-06,The old version is tested in the new surroundings,yes,Incident of May 2028,implemented,Evaluation lead,Test report of bundle 5.2,,
 R-07,Results are reported by country and topic,yes,Nine countries with different rules,implemented,Evaluation lead,Table by country in each evaluation report,,
