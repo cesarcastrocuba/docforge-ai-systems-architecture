@@ -73,7 +73,7 @@ type: dataflow
 id: fig-flow
 orientation: portrait
 title: "From a message and a photo to a payment"
-alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. It holds consistent refunds for four hours and then sends them to the payment service. An employee sees the waiting list and the photos, can object, and decides all other cases. The payment service records each refund and its totals."
+alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. The check of evidence holds consistent refunds for four hours and then sends them to the payment service. An employee sees the waiting list and the photos, can object, and decides all other cases. The payment service records each refund and its totals."
 elements:
   - {id: cust, kind: external, label: "Customer", at: [0, 0]}
   - {id: third, kind: external, label: "Carriers, parcel shops, sellers", at: [0, 2]}
@@ -207,7 +207,7 @@ They have all been in operation since 18 February 2028, before the extension. Th
 | ---: | :--- | :--- | :--- |
 | 1 | Own identity with delegated rights of the customer | Extended to all seven systems | T-10 |
 | 2 | No field for a customer number in any tool | Extended; the order tools had none | T-10 |
-| 3 | Foreign text marked; a reader without tools returns fixed fields | New | T-01, T-07, T-08 |
+| 3 | Foreign text marked; a reader without tools returns fixed fields | New | T-01, T-08 |
 | 4 | Links to three domains only | Narrowed; all domains of the shop before | T-11 |
 | 5 | 300 manipulated messages before each release | New | T-01, T-17 |
 | 6 | Payment service accepts refunds only from the check of evidence | New | T-01, T-06 |
@@ -234,7 +234,7 @@ They have all been in operation since 18 February 2028, before the extension. Th
 
 : Measures of April 2028. All dates are assumed {#tbl-april}
 
-**Nobody had set a limit for delayed refunds.** The 60 euros in 30 days covered only refunds without review [@ret-handbook-16-6]. Each team had believed that the four hours were the limit. The AI governance board had approved version 2.1 of the mandate for the four countries on 11 February. Version 2.2 of 3 April contains the new limit [@ret-assumptions].
+**Nobody had set an amount per customer for delayed refunds.** The 60 euros in 30 days covered only refunds without review [@ret-handbook-16-6]. Each team had believed that the four hours were the limit [@ret-assumptions]. The rule of the fifth refund in 90 days did not help, because the accounts stopped at about three. The AI governance board had approved version 2.1 of the mandate for the four countries on 11 February. Version 2.2 of 3 April contains the new limit [@ret-assumptions].
 
 **The filter for manipulation is not on this list.** It costs little and recognizes known sentences. In the summer of 2027, it ended the conversations of customers who had been burned by a kettle [@ret-handbook-15-6]. It is a signal, and no threat in this document counts on it.
 
@@ -272,7 +272,7 @@ T-11, T-16 and T-18 concern data and evidence and have no line in this list. The
 
 : Risks that are accepted until the next review in November 2028 {#tbl-residual}
 
-**What a group like that of March could still take.** Within 30 days, one account can reach 240 euros without a person: 200 delayed and 40 immediate. With four refunds spread over 90 days, it can reach 500 euros. With 37 accounts, that is 8,880 euros in a month and 18,500 in a quarter, if neither the comparison of photos nor the return of goods works [@ret-assumptions]. More accounts mean more money. The only firm bounds are the totals of the mandate, 25,000 euros a day for delayed refunds and 5,000 for immediate ones. The head of customer operations and the head of information security accepted this on 12 May 2028.
+**What a group like that of March could still take.** Within 30 days, one account can reach 240 euros without a person: 200 in two delayed refunds and 40 in two immediate ones. The fifth refund goes to an approver. With four refunds spread over 90 days, it can reach 500 euros. With 37 accounts, that is 8,880 euros in a month and 18,500 in a quarter, if neither the comparison of photos nor the return of goods works [@ret-assumptions]. More accounts mean more money. The only firm bounds are the totals of the mandate, 25,000 euros a day for delayed refunds and 5,000 for immediate ones. The head of customer operations and the head of information security accepted this on 12 May 2028.
 
 **The week after Christmas will reach a limit.** The ceiling of 25,000 euros a day was set before the extension. About 600 delayed refunds a week are 7,400 euros a day, and four times as many are 29,500. The refunds above the ceiling would wait for an approver. Either the board of directors raises the ceiling by October, or customer operations plans more people for that week. The decision is open, and the head of customer operations will bring it to the board in September [@ret-assumptions].
 
@@ -300,5 +300,7 @@ T-11, T-16 and T-18 concern data and evidence and have no line in this list. The
 The three photos show why the text is not our only measure. Two would have been stopped by the rule on independent sources. The third, for an article of 18 euros, would have been paid.
 
 **In its first month, the comparison of photos found two further series.** We have filed a complaint, and 3,900 euros have been recovered [@ret-handbook-16-6].
+
+**What is still missing:** a penetration test by an external company. In 2027 we postponed it, because it finds errors and not missing design [@ret-handbook-16-6]. It is planned for the autumn [@ret-assumptions].
 
 **When we look again:** with each new channel, tool, model or country, and every six months. The first question of the meeting is printed under the slip, which hangs framed in the office: "Who can write here?" [@ret-handbook-16-6]

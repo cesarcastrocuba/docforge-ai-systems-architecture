@@ -131,7 +131,7 @@ were known in December 2026, and nothing in them forecasts a later version.
 - **28 December 2026.** The order system became slow, and a timeout was reported as a failure. For 1,140
   order lines there were two to four returns *(handbook 8.6)*. Version 1.1 of the interface answers this.
 - **From February 2027**, the agent acted. It had solved 58% of 600 new cases with 2.3% wrong decisions, and
-  its proposals had matched the decisions of employees in 96% of 1,640 cases *(assumed)*. A decision without a person took four minutes in place of 26 hours, and a
+  its proposals had matched the decisions of employees in 96% of 1,640 cases *(assumed)*. A sample of 600 cannot tell 2.3% from the 2% of the employees. A decision without a person took four minutes in place of 26 hours, and a
   case cost 7 cents. The prepared cases took an employee 8 minutes in place of 14 *(handbook 10.6)*.
 - **April 2027.** An accountant found many refunds of exactly 19.90 euros. The agent had divided 214
   larger refunds, 9,700 euros in total, and 203 of the 214 were justified *(handbook 10.6)*. To the agent, the limit was

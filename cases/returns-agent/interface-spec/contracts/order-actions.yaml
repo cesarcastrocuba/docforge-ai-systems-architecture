@@ -346,7 +346,7 @@ components:
       description: The request is not valid, for example more units than were delivered
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     TooManyRequests:
-      description: Rate limit of all AI applications together reached, 800 calls an hour and 150 for getIntentions; the request was not processed
+      description: Rate limit of all AI applications together reached, 800 calls an hour; or 150 calls an hour of getIntentions for one application; the request was not processed
       headers:
         Retry-After: {schema: {type: integer}}
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}

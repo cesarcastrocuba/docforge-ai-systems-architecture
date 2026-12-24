@@ -11,7 +11,7 @@ consulted:
   - "Employees of customer service"
   - "Payments team"
   - "Order services team"
-  - "Data protection officer"
+  - "Privacy officer"
 informed:
   - "AI governance board"
 tags:
@@ -54,7 +54,7 @@ Who should decide the next step in these cases: code, a model or a person?
 
 Chosen option: "Workflow first, one agent for the rest", because it solves more difficult cases than the workflow alone, leaves the simple cases untouched and keeps every action behind code.
 
-We tested three options with 600 real cases from the 18% that do not fit [@ret-handbook-10-6]. An option had solved a case if it reached a decision without a person. Two experienced employees judged each decision without knowing which option had made it [@ret-assumptions].
+We tested three options with 600 real cases from the 18% that do not fit [@ret-handbook-10-6]. An option had solved a case if it reached a decision without a person. A refund above 20 euros would still need an approval. Two experienced employees judged each decision without knowing which option had made it [@ret-assumptions].
 
 | Option | Solved without a person | Wrong among the solved |
 | :--- | ---: | ---: |
@@ -92,7 +92,7 @@ items:
 
 ## Consequences {#sec-consequences}
 
-- Good, because an employee's 210 hours a week become about 65. We expect 39% of the cases with ten minutes each, and one in twenty of the solved cases to be examined for ten minutes [@ret-assumptions].
+- Good, because an employee's 210 hours a week become about 65. We expect 39% of the cases with ten minutes each, and one in twenty of the solved cases to be examined for ten minutes [@ret-assumptions]. The time for approving refunds above 20 euros comes in addition. We do not know it yet.
 - Good, because the most frequent cases have a path that can be read and tested like any program.
 - Good, because the agent can be switched off, and the process continues. Its cases then go to employees as today.
 - Neutral, because every branch that we add to the workflow takes cases from the agent. We want that.
@@ -111,7 +111,7 @@ The introduction has steps, and the criteria are fixed now [@ret-assumptions]:
 
 : Three steps with conditions {#tbl-steps}
 
-The agent is installed before the freeze of mid-November and only proposes during the peak. An error is serious if a customer loses money or a right.
+The first condition allows 3% because 600 cases cannot tell 2% from 3%. In operation, the 2% of the employees apply. The agent is installed before the freeze of mid-November and only proposes during the peak. An error is serious if a customer loses money or a right.
 
 In operation, a case ends after 15 steps, three minutes or 60 cents, whichever comes first [@ret-assumptions]. It then goes to an employee.
 

@@ -126,7 +126,7 @@ A second request with a different identifier receives `409` and the existing ret
 
 For the application, this is a good result. The customer wanted a return, and there is one.
 
-**The rule has a price.** A customer who has announced one of three glasses and wants to add a second meets the same refusal, with a new identifier as well. An employee then changes the quantity. We counted about 30 such cases a week [@ret-assumptions].
+**The rule has a price.** A customer who has announced one of three glasses and wants to add a second meets the same refusal, with a new identifier as well. An employee then changes the quantity. In the autumn, employees changed the quantity of a return about 30 times a week [@ret-assumptions].
 
 ## Refunding a small amount {#sec-op-refund}
 
@@ -260,9 +260,9 @@ If an operation has at least five unknown results within five minutes, and they 
 
 : Service levels [@ret-assumptions] {#tbl-sla}
 
-**The rate limit has a calculation.** At the peak, we expect 400 conversations an hour with 1.4 calls each, or 560 calls. Employees need 6,000 requests an hour, and the order system can handle 7,000. The gateway therefore stops at 800 [@ret-handbook-8-4]. That is 200 less than the free capacity. Queries for the state of an intention do not count towards the 800. They have 150 calls an hour of their own. One query every 30 seconds needs 120 [@ret-assumptions]. The limit was reached twice in December, and customers were told a state that was a few minutes old [@ret-handbook-8-4].
+**The rate limit has a calculation.** At the peak, we expect 400 conversations an hour with 1.4 calls each, or 560 calls. Employees need 6,000 requests an hour, and the order system can handle 7,000. The gateway therefore stops at 800 [@ret-handbook-8-4]. That is 200 less than the free capacity. Queries for the state of an intention do not count towards the 800. Each application has 150 such calls an hour of its own. One query every 30 seconds needs 120 [@ret-assumptions]. The limit was reached twice in December, and customers were told a state that was a few minutes old [@ret-handbook-8-4].
 
-**The order system did not suffer from the number of calls.** A report for the end of the year had blocked a table [@ret-assumptions]. It now runs at night on a copy.
+**The number of calls was not the cause of the slowness.** A report for the end of the year had blocked a table, and the repetitions made it worse [@ret-assumptions]. It now runs at night on a copy.
 
 # Versioning and Deprecation {#sec-versioning}
 

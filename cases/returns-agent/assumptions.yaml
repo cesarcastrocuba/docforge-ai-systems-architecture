@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook gives the eight seconds of the gateway and the rule that the outer limit is longer."
     status: proposed
   - id: service-levels
-    value: "99.9% and 2 seconds; 99% of unknown results resolved within two minutes; 150 calls an hour for the state of intentions; a report for the end of the year as the cause of the slowness; results of the tests before and after the repair; credits not claimed back"
+    value: "99.9% and 2 seconds; 99% of unknown results resolved within two minutes; 150 calls an hour and application for the state of intentions; a report for the end of the year as the cause of the slowness; results of the tests before and after the repair; credits not claimed back"
     used_in: [interface-spec]
     why: "The handbook gives the load, the limit of 800 calls an hour and the effect of the slowness, not its cause."
     status: proposed
@@ -53,7 +53,7 @@ assumptions:
     why: "The handbook gives the redesign with its amounts, the 140 cases a week, 20 an hour, five planted errors a week and the levels of operation in general."
     status: proposed
   - id: channels-and-threats
-    value: "Nine of the 14 channels; the text, rating and status of the 18 threats and the total of 45; measures 6 to 12 and 17 to 19; dates of the measures of April 2028; retention of 90 days, 12 and 13 months"
+    value: "Nine of the 14 channels; the belief that four hours were a limit; an external penetration test in the autumn of 2028; the text, rating and status of the 18 threats and the total of 45; measures 6 to 12 and 17 to 19; dates of the measures of April 2028; retention of 90 days, 12 and 13 months"
     used_in: [threat-model]
     why: "The handbook names 41 threats, 12 measures, five overlooked channels and the main measures of both rounds."
     status: proposed
