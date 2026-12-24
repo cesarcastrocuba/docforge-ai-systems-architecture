@@ -26,7 +26,8 @@ tells how the use was funded. This case follows the system from October 2025 to 
 - **Waste.** Fresh food worth 7.8% of sales is thrown away *(handbook 9.6)*.
 - **Work.** Fourteen planners prepare the quantities with spreadsheets *(handbook 9.6)*.
 - **A gap that nobody measures.** Empty shelves are estimated and appear in no report
-  *(handbook 9.6)*. The brief said so in one line, and the first version of each document passed over it.
+  *(handbook 9.6)*. The brief said so in one line, and the first versions of the
+  evaluation and of the business case passed over it.
 
 ## 3. Current state
 
@@ -130,7 +131,10 @@ review are illustrative; `assumptions.yaml` lists them.
   "was better than ever" with a larger error *(handbook 9.6; date assumed)*. Between the letter and that day,
   planners set the critical quantities by hand *(assumed)*.
 - **Afterwards.** The step to 120 stores began on 13 September 2027 and the step to 168 on 18 October.
-  Twelve stores kept the planners' quantities as a comparison through the winter *(assumed)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
+  Twelve stores kept the planners' quantities as a comparison through the winter. The simulation with
+  price cuts had passed at the second attempt, the simple method had kept 93% available in its four test
+  stores, and the comparison with a newer model had changed nothing *(all assumed)*. Planners now spend
+  20% of their time on routine orders *(governance 8.3)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
   still against sales and without the note that the readiness review had asked for *(assumed)*. In its own quarterly report the team wrote: "Our best figures were our worst weeks"
   *(handbook 9.6)*.
 

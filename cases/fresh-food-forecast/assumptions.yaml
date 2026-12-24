@@ -28,7 +28,7 @@ assumptions:
     why: "The handbook says that correct data on promotions brought 2.4 points, and the AI governance examples show 17% in September 2026. The cause that connects the two is ours."
     status: proposed
   - id: corrected-comparison
-    value: "The repeated comparison from 8 February to 8 August 2027 with all its values, chosen so that 13% and 16% agree with operation; 4% as the error of the estimate; the comparison with a newer foundation model, missed in 2026 and booked for 27 September to 8 October 2027"
+    value: "The repeated comparison from 8 February to 8 August 2027 with all its values, chosen so that 13% and 16% agree with operation; 4% as the error of the estimate and its weekly correction since 23 August; errors in promotion weeks with the list of 18:00 and the new totals; the comparison with a newer foundation model, missed in 2026 and booked for 27 September to 8 October 2027"
     used_in: [tech-eval, readiness]
     why: "The handbook gives the 13% and the 16% of the chosen method in operation."
     status: proposed
@@ -58,8 +58,8 @@ assumptions:
     why: "The handbook names the planners, the team and the store manager."
     status: proposed
   - id: review-details
-    value: "Panel and dates; availability by store and by region; orders 1% below estimated demand; the day with the simple method on 7 September and the test in four stores; the 36 stores left as comparison; the board report without the note; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
-    used_in: [readiness]
+    value: "Panel and dates; availability by store and by region; the distance between forecast and demand; preparation of the 60 new stores; the rule for small packages and its result; the results of October; the day with the simple method on 7 September and the test in four stores; the 36 stores left as comparison; the board report without the note; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
+    used_in: [case, readiness]
     why: "The handbook gives the corrections and the results after them, and the AI governance examples the 24 stores with agents and their event in May 2027."
     status: proposed
   - id: document-dates

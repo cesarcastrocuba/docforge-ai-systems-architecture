@@ -51,7 +51,7 @@ On these figures, the forecast brings about **1.6 million euros a year**, or 1.3
 
 The average has exceptions. Four of the 60 stores, all of them small, were below 90% availability in the eight weeks since July. The readiness review decides how they are supplied.
 
-**One figure can end this:** if availability falls below 92% for two weeks, the stores concerned return to the simple method. At this level, the forecast is worth no more than one line of arithmetic (@sec-edge).
+**One figure can end this:** if a region falls below 92% availability for two weeks, it leaves the forecast. It returns to the planners' quantities, and to the simple method as soon as this has proved itself. At this level, the forecast is worth no more than one line of arithmetic (@sec-edge).
 
 <!-- standards -->
 

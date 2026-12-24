@@ -3,6 +3,7 @@ OE-01,operational-excellence,Does a contract cover the meaning of the promotion 
 OE-02,operational-excellence,Does somebody look when the distribution of the data changes?,met,high,Alarm on days without sales; tested on 2027-09-02 with a week of altered data,Forecasting team lead,
 OE-03,operational-excellence,Can a store manager change a quantity and learn what became of it?,met,medium,Reason and result shown in the store app since 2027-08-16; a raised quantity is kept for four weeks,Forecasting team lead,
 OE-04,operational-excellence,Does the demand estimate treat sales after a price cut correctly?,partial,high,Sales marked since 2027-06-04; joint simulation with the store agents not run yet,Forecasting team lead,2027-10-13
+OE-05,operational-excellence,Are the 60 stores of this step prepared?,met,high,Managers trained by 2027-09-08; times of last sale arriving from all 60 since 2027-09-03; contact persons named; bakeries informed,Head of store operations,
 SE-01,security,Is the data free of personal information?,met,medium,Totals per store and quarter of an hour; no till or employee number,Data protection officer,
 SE-02,security,Is every reader of the quantities known and registered?,met,high,Access list of 2027-09-06: planners and order rules and store agents and the report of staff planning with its own entry,AI governance office,
 RE-01,reliability,Is there time for a second run before the orders leave?,met,high,Second run ended at 04:20 in the test of 2027-08-24; rules take 20 minutes,Forecasting team lead,
@@ -12,9 +13,9 @@ RE-04,reliability,Has the substitute supplied real stores since it reads estimat
 PE-01,performance-efficiency,Is availability at least as good as in stores supplied by planners?,met,high,95% against 94% in eight weeks,Head of store operations,
 PE-06,performance-efficiency,Is every region above 92% availability?,met,high,Lowest region at 94% in eight weeks,Head of store operations,
 PE-02,performance-efficiency,Is waste lower than in stores supplied by planners?,met,high,6.0% against 7.8% in eight weeks,Finance partner,
-PE-03,performance-efficiency,Is every store above 90% availability?,partial,high,56 of 60; the four others are small stores,Demand planning lead,2027-09-13
-PE-04,performance-efficiency,Is the demand estimate checked against real demand?,met,high,Where slightly more was ordered the estimate was 4% too low on average,Forecasting team lead,
-PE-07,performance-efficiency,Do the orders follow demand without drifting below it?,met,high,1% below estimated demand in eight weeks; 8% below in spring,Forecasting team lead,
+PE-03,performance-efficiency,Is every store above 90% availability?,partial,high,56 of 60 in eight weeks; the four small stores reached 91% in ten days with the smallest order set by hand,Demand planning lead,2027-09-13
+PE-04,performance-efficiency,Is the demand estimate checked against real demand?,met,high,Where slightly more was ordered the estimate was 4% too low; raised each week from this sample since 2027-08-23 and 1% too low in the last week,Forecasting team lead,
+PE-07,performance-efficiency,Does the middle of the forecast follow demand without drifting below it?,met,high,Against the 2% sample: 5% below in July and 2% below in the last week; about 12% below in spring,Forecasting team lead,
 PE-05,performance-efficiency,Does every report show the forecast error together with availability?,partial,medium,Yes in supply chain and stores; not in the report to the board of directors,AI governance office,2027-10-29
 CO-01,cost-optimization,Does the cost stay the same with 120 more stores?,met,low,The run already covers all 180 stores; 6000 euros a month,AI platform team,
 CO-02,cost-optimization,Is the benefit calculated with lost sales?,met,high,Business case 1.1.0 of 2027-09-03,Finance partner,
