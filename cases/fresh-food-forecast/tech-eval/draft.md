@@ -173,7 +173,7 @@ Two things were wrong with our yardstick. We found the first in production withi
 
 In 2026 the forecast ran beside the planners with an error of 17% and not 15%. The reason was in our data. For the comparison we had taken promotions from the final records. At night, the system knows only the plan of that evening, and about a third of the promotions were still changed after it [@fresh-assumptions]. The test had used knowledge that did not exist at the time.
 
-Merchandising now closes its list at 18:00. This correct data brought **2.4 points**, four times the difference between the two best families of models [@fresh-handbook-9-1]. The error in operation fell to 15% before the pilot.
+Merchandising now closes its list at 18:00. This correct data brought **2.4 points**, four times the difference between the two best families of models [@fresh-handbook-9-1]. In operation the error fell from 17% to 15% before the pilot. The 2.4 points come from the comparison, where every week had correct data.
 
 ## Sales are not demand {#sec-demand}
 
@@ -205,7 +205,7 @@ The second column favours the system of spring. In these 60 stores, its own orde
 
 The gain of 9% from the choice of the quantile (@sec-recommendation) was also calculated against sales. It is a lower limit, since a missing loaf left no trace in the data.
 
-We also scored promotions again, since the first scores rested on the leak. With the list of 18:00, the error in promotion weeks is 23% for the trees, 31% for the foundation model and 33% for the simple method. Trees fall from 4 to 3 points on this criterion and the simple method from 2 to 1. The totals become 3.25 and 2.70, and the distance remains [@fresh-assumptions]. For new products, nothing changed.
+We also scored promotions again, since the first scores rested on the leak. With the list of 18:00, the error in promotion weeks is 23% for the trees, 31% for the foundation model and 33% for the simple method. Trees fall from 4 to 3 points on this criterion and the simple method from 2 to 1. The totals become 3.25 and 2.70, and the distance remains [@fresh-assumptions]. Normal weeks keep their scores, because goods sell out early mainly in promotions and before weekends, and the order of the methods against real demand is the same (@tbl-demand). For new products, nothing changed.
 
 The choice of the method was not the problem. All four would have learned from the same empty shelves, the simple one included.
 

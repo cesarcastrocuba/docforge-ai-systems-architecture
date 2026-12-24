@@ -132,14 +132,14 @@ review are illustrative; `assumptions.yaml` lists them.
   planners set the critical quantities by hand *(assumed)*.
 - **Afterwards.** The step to 120 stores began on 13 September 2027 and the step to 168 on 18 October.
   Twelve stores kept the planners' quantities as a comparison through the winter. The simulation with
-  price cuts had passed at the second attempt, the simple method had kept 93% available in its four test
-  stores, and the comparison with a newer model had changed nothing *(all assumed)*. Planners now spend
+  price cuts had passed at the second attempt, the simple method had kept 94% available in its four test
+  stores and passed, and the comparison with a newer model had changed nothing *(all assumed)*. Planners now spend
   20% of their time on routine orders *(governance 8.3)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
   still against sales and without the note that the readiness review had asked for *(assumed)*. In its own quarterly report the team wrote: "Our best figures were our worst weeks"
   *(handbook 9.6)*.
 
 ## Provenance
 
-The facts come from Sections 5.2, 5.4, 5.6, 9.1, 9.4, 9.6 and 14.5 of the *AI Systems Architecture
-Handbook* and from Sections 7.4, 7.5, 8.3, 12.6 and 17.2 of the *Enterprise AI Governance Handbook*.
+The facts come from Sections 5.4, 5.6, 9.1, 9.4 and 9.6 of the *AI Systems Architecture
+Handbook* and from Sections 7.4, 7.5, 8.3, 12.6, 17.2 and 19.6 of the *Enterprise AI Governance Handbook*.
 Funding, dates of release and the figures of the board report agree with the AI governance examples.

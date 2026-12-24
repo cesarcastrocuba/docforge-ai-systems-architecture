@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook gives 340,000 euros of lost margin, more than the waste avoided, 520,000 euros of development and 6,000 euros a month. The sales were chosen so that the avoided waste stays below the lost margin."
     status: proposed
   - id: planners-availability
-    value: "94% availability in the 96 stores supplied by planners, in the 48 new stores before February 2027 and with the simple method; 91% in the pilot stores in January 2027; quantities set by hand from 9 June to 4 July 2027 with 92% availability; 4% of combinations sold out early there, and 3% after the correction; error of 14% against sales after the correction"
+    value: "94% availability in the 96 stores supplied by planners, in the 48 new stores before February 2027 and with the simple method, also in its four test stores in September and October 2027; 91% in the pilot stores in January 2027; quantities set by hand from 9 June to 4 July 2027 with 92% availability; 4% of combinations sold out early there, and 3% after the correction; error of 14% against sales after the correction"
     used_in: [business-case, readiness]
     why: "The handbook gives 88% and 95% for the stores with the forecast and no comparison."
     status: proposed
@@ -58,7 +58,7 @@ assumptions:
     why: "The handbook names the planners, the team and the store manager."
     status: proposed
   - id: review-details
-    value: "Panel and dates; availability by store and by region; the distance between forecast and demand; preparation of the 60 new stores; one in nine larger orders sold out; the test with planners in region E on 9 September; the version of the forecast that store agents read; the rule for small packages and its result; the results of October; the day with the simple method on 7 September and the test in four stores; the 36 stores left as comparison; the board report without the note; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
+    value: "Panel and dates; availability by store and by region; the distance between forecast and demand; preparation of the 60 new stores; one in nine larger orders sold out; planners' time in August, 31% on routine orders, and four planners for a returned region; the steps after 60 stores planned for June 2027 at first; the test with planners in region E on 9 September; the version of the forecast that store agents read; the rule for small packages and its result; the results of October; the day with the simple method on 7 September and the test in four stores; the 36 stores left as comparison; the board report without the note; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
     used_in: [case, readiness]
     why: "The handbook gives the corrections and the results after them, and the AI governance examples the 24 stores with agents and their event in May 2027."
     status: proposed

@@ -51,7 +51,7 @@ On these figures, the forecast brings about **1.6 million euros a year**, or 1.3
 
 The average has exceptions. Four of the 60 stores, all of them small, were below 90% availability in the eight weeks since July. The readiness review decides how they are supplied.
 
-**One figure can end this:** if a region falls below 92% availability for two weeks, it leaves the forecast. It returns to the planners' quantities, and to the simple method as soon as this has proved itself. At this level, the forecast is worth no more than one line of arithmetic (@sec-edge).
+**One figure can end this:** if a region falls below 92% availability for two weeks, it leaves the forecast. It returns to the planners' quantities, and to the simple method as soon as this has proved itself. At this level, nearly all of the benefit is gone (@sec-edge).
 
 <!-- standards -->
 
@@ -168,13 +168,16 @@ The simple method is no straw man. It earns 0.8 million at a third of the cost, 
 | As expected | 1,323 | |
 | Availability only equal to the planners', 94% | 1,102 | Still good |
 | Waste improves by 1.0 point and not by 1.8; availability as the planners' | 478 | Still pays |
+| Store agents take over 60 more stores, and 96 remain | 698 | Still pays; see @tbl-risks |
 | Availability at **92%**, waste as expected | 218 | As much as the simple method, 212 |
 | Availability at 91.5% | 0 | Nothing is left |
 | As in spring 2027: 88%, with waste at 5.4% | −1,082 | Worse than doing nothing |
 
 : The case under other results, thousand euros a year [@fresh-assumptions] {#tbl-edge}
 
-**Why the limit is 92%.** If all stores returned, the simple method would earn as much from this level on. If a single region returns, its running cost remains, and both methods are equal at about 91.5%. The limit leaves half a point for a value that we only estimate. Should the simple method itself keep only 92% available, its advantage would be gone, and the planners would take over.
+**Why the limit is 92%.** If all stores returned, the simple method would earn as much from this level on. If a single region returns, its running cost remains. The forecast then equals the simple method at about 91.5%, and the planners' quantities at about 90.8%. The limit is therefore set above both on purpose. It leaves room for a value that we only estimate, and customers notice empty shelves before finance does.
+
+**The simple method has a limit too, and it is higher.** It saves less waste, so it can afford fewer empty shelves. Against the planners its gain of 312,000 euros a year is used up at 93.3%. It has kept 94% so far, in a small test. Below 93.3% a region is better off with the planners.
 
 The last line describes the state that our reports called the best. Its waste is the lowest in the table.
 
@@ -235,6 +238,7 @@ The first two lines are new. In January one person answered for waste, and nobod
 | :--- | :--- |
 | The estimate of demand is wrong | Compared every week with the 2% of combinations in which slightly more is ordered at random |
 | Stores differ: a good average hides a small store | Availability per store; the ten weakest are named in each report |
+| Store agents take over more stores, which then leave this calculation | At 96 stores the case still pays (@tbl-edge); each request for more agent stores names what it takes from this benefit |
 | The next blind measure | Each report answers one question: which failure would also improve this figure? |
 | Attention fades after the last step | The benefits check stays on the committee's agenda until January 2029 |
 
