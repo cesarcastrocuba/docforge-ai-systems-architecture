@@ -159,6 +159,7 @@ The panel attaches four conditions:
 ```diagram
 type: steps
 id: fig-steps
+orientation: portrait
 title: "Four steps, and what each one had to show"
 alt: "Step 1, October 2026, 12 stores: error and waste. Step 2, February 2027, 60 stores: error and waste, and this was not enough. Step 3, 13 September 2027, 120 stores: waste and availability in every region. Step 4, 18 October 2027, 180 stores: the same, and the simulation with price cuts."
 items:

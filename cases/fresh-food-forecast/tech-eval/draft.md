@@ -189,6 +189,7 @@ Use **decision trees over all stores and products**, with a **foundation model f
 ```diagram
 type: steps
 id: fig-night
+orientation: portrait
 title: "One night, with room for a second run"
 alt: "At 02:00 the sales of the day are complete. The forecast runs until 03:10. If it fails, a second run ends at 04:20; otherwise the value of the same weekday is used. The order rules take 20 minutes, and the orders leave at 05:00."
 items:

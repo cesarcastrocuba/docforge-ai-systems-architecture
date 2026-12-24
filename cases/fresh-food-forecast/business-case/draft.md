@@ -47,7 +47,7 @@ You approved this in January. We ask again because that case was wrong. It count
 
 The cause is known and corrected since 5 July. Waste now stands at 6.0% of sales against 7.8% before, and goods are available in 95% of the opening hours, against 88% in spring [@fresh-handbook-9-6]. The planners' stores reach 94% [@fresh-assumptions].
 
-On these figures, the forecast returns about **1.9 million euros a year** in all stores. Its value over the five years after the start is about 6.9 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain it would still be 5.9 million.
+On these figures, the forecast brings about **1.9 million euros a year** in all stores, or 1.6 million after its running cost. Its value over the five years after the start is about 6.9 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain it would still be 5.9 million.
 
 **One figure can end this:** if availability falls to 92% for two weeks, the stores concerned return to the simple method. At about 91.4%, the lost margin would eat up everything that the forecast brings (@sec-edge).
 
@@ -205,7 +205,7 @@ The first two lines are new. In January one person answered for waste, and nobod
 | 13 September 2027 | 60 more stores | No region below 92% availability |
 | 18 October 2027 | The last 60 stores, among them the 24 with store agents | Joint simulation passed |
 | Mid-November to early January | No change | |
-| January 2028 | Benefits check with this committee | Tables 1 and 5 with new figures |
+| January 2028 | Benefits check with this committee | @tbl-three and @tbl-edge with new figures |
 
 : Plan [@fresh-assumptions] {#tbl-plan}
 
