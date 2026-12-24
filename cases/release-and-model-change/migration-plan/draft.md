@@ -108,7 +108,7 @@ One bundle with one main model in all nine countries, if each country agrees. **
 
 The average rises by 1.1 points [@rel-handbook-23-6], from 92.0% to 93.1%. It stands here, on the third page, because it decides nothing. The gate looks at the weakest line, and that is H.
 
-**What 60 cases can show and what they cannot.** Each country has at least 40 cases, although the small ones are then over-represented. With 60 cases, a fall like that of 2028 is visible: from 54 to about 44. A fall of five points is not. We therefore do not claim that H and I are safe. The first wave has to show it.
+**What 60 cases can show and what they cannot.** Each country has at least 40 cases, although the small ones are then over-represented. With 60 cases, the larger fall of 2028 is visible: from 54 to about 44. The smaller one, from 54 to 47, would be found in little more than half of all attempts, and a fall of five points hardly ever. We therefore do not claim that H and I are safe. The first wave has to show it.
 
 Three more segments run across all countries: long messages with several questions (96 cases, 86 correct today and 89 with the successor), returns (210, 195 and 197) and lost parcels (60, 54 and 55). The sentence that repaired long messages in 2028, "List all questions before you answer", is one of the 41 rules and was tested again [@rel-handbook-23-6] [@rel-assumptions].
 
@@ -132,7 +132,7 @@ Three more segments run across all countries: long messages with several questio
 | :--- | :--- | :--- | :--- |
 | 1 Preparation | 16 April to 8 June | Nobody | Falls of about 15 points in each country |
 | 2 Shadow | 11 to 15 June | Nobody; answers are not sent | Errors in format, tools, time |
-| 3 Small countries | 18 June to 6 July | Half of the customers in G, H and I | Five to seven points in each country |
+| 3 Small countries | 18 June to 6 July | Half of the customers in G, H and I | Five to eight points in each country |
 | 4 Larger countries | 9 to 20 July | A quarter in A to D, half in E and F | Three to seven points in each; about two for all |
 | 5 Everyone | 23 July to 6 August, one country a day | All customers | Repeated contact and calls |
 | 6 The two agents | 6 to 24 August | A quarter of the new cases, then all | Wrong decisions, one by one |
@@ -140,9 +140,9 @@ Three more segments run across all countries: long messages with several questio
 
 : Waves and their power, for a false alarm in 5% and a discovery in 80% of cases [@rel-handbook-20-4] [@rel-assumptions] {#tbl-waves}
 
-**The calculation for country I:** 40 conversations a day, half of them for 19 days, give 380 in each group. To recognize five points, 690 are needed, and for seven points about 350 [@rel-handbook-20-4] [@rel-assumptions]. This needs an assessment of every conversation and not of the daily sample of 75. During waves 3 and 4, the judge therefore assesses all of them, up to 1,500 a day. We tell the head of customer service this number, and not that "nothing was noticed".
+**The calculation for country I:** 40 conversations a day, half of them for 19 days, give 380 in each group. To recognize five points, 690 are needed, and for seven points about 350 [@rel-handbook-20-4] [@rel-assumptions]. This needs an assessment of every conversation and not of the daily sample of 75. During waves 3 and 4, the judge therefore assesses all of them, up to 1,500 a day. We tell the head of customer service this number, and not that "nothing was noticed". In country H it is less favourable. The judge errs more often there, and errors of a judge make each difference look smaller. We expect to recognize about eight points in H, not five.
 
-**The two agents have a wave of their own, because they pay money.** Their mandate says that a new model sends them back to the level "with approval" until its tests are passed. The successor receives a quarter of the new cases from 6 August, about 275 refunds a week, and an employee approves each of them. The other cases stay with the present model and the present rules. On 20 August, the head of customer operations compares the decisions of both groups and signs, or does not. Only then do all new cases go to the successor, at the normal level [@rel-assumptions].
+**The two agents have a wave of their own, because they pay money.** Their mandate says that a new model sends them back to the level "with approval" until its tests are passed. The successor receives a quarter of the new cases from 6 August, about 275 refunds a week, and an employee approves each of them. The other cases stay with the present model and the present rules. The present model decides the same cases in the shadow, so that each pair can be compared. On 20 August, the head of customer operations looks at the pairs that differ and signs, or does not. Only then do all new cases go to the successor, at the normal level [@rel-assumptions].
 
 A customer stays with one model for the whole time. A conversation ends with the model with which it began.
 
@@ -165,7 +165,7 @@ No customer data move. Three things depend on the model nevertheless. Histories 
 | Wave 3 to wave 4 | **Heads of customer service in G, H and I, each for their country** | Comparison of the two halves; 30 conversations read; share of calls |
 | Wave 4 to wave 5 | The other six heads, each for their country | The same |
 | Each country in wave 5 | Release lead | The country before has been quiet for a day; no step on a Friday |
-| Agents: a quarter to all | Head of customer operations | Tests of the mandate passed; no wrong refund that the present model would have avoided; two weeks of approvals read |
+| Agents: a quarter to all | Head of customer operations | Tests of the mandate passed; the present model decides the same cases in the shadow; no wrong refund that it would have avoided; two weeks of approvals read |
 | Switching off the old model | Head of customer operations | All nine countries and both agents accepted by the rules in @sec-validation_and_acceptance |
 
 : Decisions between the waves [@rel-assumptions] {#tbl-cutover}
@@ -174,7 +174,7 @@ No customer data move. Three things depend on the model nevertheless. Histories 
 
 **What a no means depends on the country.** H and I do not use the model that ends. If they say no, they stay where they are, at 9.0 cents, until March 2030 at the latest. Nobody has to defend that.
 
-For A to G, the present model ends. After a no, we work on the cases until 10 August. If it is still no, the country receives the new model of the second provider, and not without a test: shadow from 13 to 17 August, half of the customers from 20 August to 7 September, and everyone from 10 September. For such a country, the present model is then cleaned up last, on 28 September.
+For A to G, the present model ends. Their heads of customer service decide by 20 July at the latest, so that a no still leaves time. The country then receives the new model of the second provider, and not without a test: shadow from 23 to 25 July, half of the customers from 26 July to 10 August, and everyone from 13 August. That is 48 days before the end date, and its six weeks end on 24 September. The present model stays complete until then.
 
 # Rollback {#sec-rollback}
 
@@ -187,7 +187,7 @@ For A to G, the present model ends. After a no, we work on the cases until 10 Au
 
 : The way back in each wave [@rel-assumptions] {#tbl-rollback}
 
-**The present model stays until 28 September,** two days before its end and more than seven weeks after the last country has changed. Its reserved capacity costs 900 euros a month, and we pay it for August and September on purpose. In 2028 the fault became visible after five weeks. The return was practised on 5 June, with 3 minutes 20 seconds.
+**The present model stays until 28 September,** two days before its end and more than seven weeks after the last country has changed. Its reserved capacity costs 900 euros a month, and we pay it for August and September on purpose, 1,800 euros on top of the work. In 2028 the fault became visible after five weeks. The return was practised on 5 June, with 3 minutes 20 seconds.
 
 # Validation and Acceptance {#sec-validation_and_acceptance}
 
@@ -195,11 +195,11 @@ The change is accepted when all of these hold:
 
 1. Each country is on a model that its head of customer service has signed for.
 2. No case about money, periods or other persons is lost.
-3. The present model, compared with its own week before, has not moved by more than three points during the waves [@rel-handbook-20-4].
-4. Six weeks after its change, no country has a higher share of calls than before, by more than two points.
+3. The present model, compared with its own week before, has not moved by more than three points during the waves, in all countries together [@rel-handbook-20-6].
+4. Six weeks after its change, no country has a higher share of calls than before, by more than two points in A to D and three in E to I. Smaller differences there can be chance.
 5. The evidence file says for each country and each day which bundle has answered.
 
-The last country changes on 6 August, and its six weeks end on 17 September. In 2028, five weeks were enough for the fault to appear in the calls.
+The last country changes on 6 August, and its six weeks end on 17 September. In 2028, five weeks were enough for the fault to appear in the calls. A comparison of before and after can be deceived by the holidays, so we also look at the countries that have not changed yet.
 
 # Decommissioning {#sec-decommissioning}
 

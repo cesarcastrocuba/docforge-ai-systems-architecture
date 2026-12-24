@@ -28,7 +28,7 @@ assumptions:
     why: "The handbook gives the measures."
     status: proposed
   - id: controls
-    value: "The 25 controls, their status, evidence, owners and dates; three statuses lowered; four controls tested by their effect; 21 of 33 generated facts and 9 of 13 written statements; coverage by kind of evidence; evidence valid for six months; other 36 statements compared by 20 October; statements confirmed by hand on 2 October and risk for C-02 accepted by the board; exercise of 12 September with 3 minutes 40 seconds; comparison of 26 September with nine of ten statements true; records of actions for 13 months; 75 assessed conversations a day; 38 days of work and two for each release"
+    value: "The 25 controls, their status, evidence, owners and dates; four statuses lowered; supplement to the authority of 28 September; four controls tested by their effect; 21 of 33 generated facts and 9 of 13 written statements; coverage by kind of evidence; evidence valid for six months; other 36 statements compared by 20 October; statements confirmed by hand on 2 October and risk for C-02 accepted by the board; exercise of 12 September with 3 minutes 40 seconds; comparison of 26 September with nine of ten statements true; records of actions for 13 months; 75 assessed conversations a day; 38 days of work and two for each release"
     used_in: [control-matrix]
     why: "The handbook gives 46 statements, 17 untrue, 33 generated and 13 written, and the comparison of ten statements each quarter."
     status: proposed
@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook gives an average that rose by 1.1 points, 14 lost cases, three rejected ones, two of them about politeness, and at least 40 cases for each segment."
     status: proposed
   - id: waves
-    value: "Dates and shares of the waves; what each can recognize, scaled from the table in Section 20.4; gates between the waves; weekly comparison of the share of calls with its limits; every conversation assessed by the judge in waves 3 and 4; two points after six weeks; second provider's present model offered until March 2030; way for a country that says no; wave for the two agents with a quarter of about 1,100 refunds a week; reserved capacity of 900 euros a month; exercise of 5 June with 3 minutes 20 seconds; oldest open case; quota; risks and communication"
+    value: "Dates and shares of the waves; what each can recognize, scaled from the table in Section 20.4; gates between the waves; weekly comparison of the share of calls with its limits; every conversation assessed by the judge in waves 3 and 4; two and three points after six weeks; second provider's present model offered until March 2030; limit of eight points in country H because of the judge; way and dates for a country that says no, decided by 20 July; wave for the two agents with a quarter of about 1,100 refunds a week; reserved capacity of 900 euros a month; exercise of 5 June with 3 minutes 20 seconds; oldest open case; quota; risks and communication"
     used_in: [migration-plan]
     why: "The handbook gives the table for 10, 5 and 2 points and the rule that the old model is kept until the last possible day."
     status: proposed

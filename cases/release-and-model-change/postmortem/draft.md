@@ -66,7 +66,7 @@ This review names roles and never people, with one exception that the person agr
 
 **How we found the 460.** Each trace contains the passages that an answer used. A query for answers about periods in the three countries with a passage from another country found 471. Two people read all of them and removed eleven in which the assistant had corrected itself. A second query, for all other rules that differ between countries, found 104 [@rel-assumptions].
 
-**What we did for them.** The 170 late returns were accepted. The other customers received a message with the right period. The 104 received one as well, and 61 of them got back the difference in delivery costs, 540 euros in all [@rel-assumptions]. We promised nobody more than their own statement: whoever had been told 60 days could rely on it. The legal department asked for this on 15 May, and it was the cheaper way too.
+**What we did for them.** The 170 late returns were accepted. The other customers received a message: the general period is 30 days, and for this order the promised 60 days hold. More goods can therefore come back until 13 July; the 170 and the 9,400 euros are the state of 23 June. The 104 received one as well, and 61 of them got back the difference in delivery costs, 540 euros in all [@rel-assumptions]. We promised nobody more than their own statement: whoever had been told 60 days could rely on it. The legal department asked for this on 15 May, and it was the cheaper way too.
 
 A single number hides one group. Some customers read 60 days in the second answer and 30 in the fifth, since requests and not customers had been distributed between the versions. They had done nothing wrong and had good reason to distrust both answers.
 

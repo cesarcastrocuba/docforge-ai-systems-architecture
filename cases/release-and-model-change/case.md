@@ -36,7 +36,7 @@ tell its earlier story. This case runs from May 2028 to July 2029.
 | Version | An instruction with a number; the index has a name that can move *(handbook 20.6)* |
 | Introduction | The gateway can distribute requests by share *(handbook 20.6)* |
 | Evidence | A file of 84 pages, written for version 3 *(handbook 22.6)* |
-| Evaluation | 1,100 cases, in proportion to the conversations; 11 for one of the smaller languages *(handbook 23.6)* |
+| Evaluation | 1,100 cases, without a minimum for each country; 11 for one of the smaller languages *(handbook 23.6)* |
 | Supervision | A sample every day since the winter; the file still describes a weekly meeting *(handbook 22.6)* |
 
 ## 4. The problem
@@ -113,7 +113,7 @@ that were known in December 2026, and nothing in them forecasts a later version.
 - The introduction of a version takes 16 days, and small countries see little of it in the first week.
 - Small countries are over-represented in the test cases, and the average is therefore not the average
   of the customers *(handbook 23.6)*.
-- An old model is paid for two more months although nobody uses it.
+- An old model is paid for two more months although no new conversation needs it.
 - For answers before 29 May 2028, no file of the day exists, and nobody will reconstruct one.
 
 ## What happened
