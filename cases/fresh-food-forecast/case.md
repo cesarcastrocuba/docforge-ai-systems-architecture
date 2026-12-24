@@ -4,7 +4,7 @@ summary: A forecast for fresh food reaches 60 stores with less waste and a small
 source:
   title: AI Systems Architecture Handbook
   url: https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch09-predictive-ml-solutions.qmd
-  section: "5.4, 9.1, 9.6, 14.5"
+  section: "5.4, 9.1, 9.4, 9.6"
 ---
 # Our best figures were our worst weeks
 
