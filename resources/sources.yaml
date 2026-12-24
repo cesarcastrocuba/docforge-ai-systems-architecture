@@ -89,3 +89,77 @@ sources:
     publisher: "European Parliament and Council"
     date: "2004-04-29"
     url: "https://eur-lex.europa.eu/eli/reg/2004/852/oj"
+  - id: ret-owasp-agentic
+    title: "OWASP Top 10 for Agentic Applications 2026"
+    publisher: "OWASP GenAI Security Project"
+    date: "2025-12-09"
+    url: "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+  - id: ret-handbook-8-2
+    title: "AI Systems Architecture Handbook, Section 8.2: The Model Context Protocol"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: ret-handbook-8-3
+    title: "AI Systems Architecture Handbook, Section 8.3: Gateways and Tool Registries"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: ret-handbook-8-4
+    title: "AI Systems Architecture Handbook, Section 8.4: Reaching Systems of Record"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: ret-handbook-8-5
+    title: "AI Systems Architecture Handbook, Section 8.5: Events, Asynchrony and Idempotency"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: ret-handbook-8-6
+    title: "AI Systems Architecture Handbook, Section 8.6: Worked Example — Connecting Order and Stock Systems"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: ret-handbook-10-5
+    title: "AI Systems Architecture Handbook, Section 10.5: When Not to Use an Agent"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch10-agent-architecture-patterns.qmd"
+  - id: ret-handbook-10-6
+    title: "AI Systems Architecture Handbook, Section 10.6: Worked Example — A Returns Agent with Refund Limits"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch10-agent-architecture-patterns.qmd"
+  - id: ret-handbook-11-6
+    title: "AI Systems Architecture Handbook, Section 11.6: Worked Example — One Agent or Four for Supplier Queries"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch11-multi-agent-systems-and-protocols.qmd"
+  - id: ret-handbook-12-6
+    title: "AI Systems Architecture Handbook, Section 12.6: Worked Example — Memory for the Customer Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch12-memory-and-state-architecture.qmd"
+  - id: ret-handbook-13-6
+    title: "AI Systems Architecture Handbook, Section 13.6: Worked Example — Approvals for the Returns Agent"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch13-human-ai-interaction-design.qmd"
+  - id: ret-handbook-15-6
+    title: "AI Systems Architecture Handbook, Section 15.6: Worked Example — Guardrails for Refunds"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch15-safety-and-guardrail-architecture.qmd"
+  - id: ret-handbook-16-2
+    title: "AI Systems Architecture Handbook, Section 16.2: Containing Prompt Injection"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch16-security-and-privacy-by-design.qmd"
+  - id: ret-handbook-16-6
+    title: "AI Systems Architecture Handbook, Section 16.6: Worked Example — Threat-Modelling the Returns Agent"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch16-security-and-privacy-by-design.qmd"
+  - id: ret-assumptions
+    title: "A limit is not a format: illustrative assumptions (cases/returns-agent/assumptions.yaml)"
+    publisher: "DocForge AI systems architecture examples"
+    date: "2026-12-24"

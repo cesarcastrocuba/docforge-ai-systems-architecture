@@ -1,0 +1,74 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: returns-agent
+assumptions:
+  - id: calendar
+    value: "Decision on 4 September 2026; interface 1.0 on 23 October and live on 2 November 2026; double returns from 28 December 2026, repaired on 3 January 2027; agent proposes from 1 December 2026 and acts from 1 February 2027; divided refunds found on 19 April 2027; approval of every refund above 20 euros from 7 June 2027; purchased filter in July and August 2027; wrong photos found on 27 September 2027; mandate 2.0 valid from 8 November 2027; first threat model on 10 December 2027; four more countries on 21 February 2028; slip of paper found on 30 March 2028; no changes to live systems from mid-November to early January"
+    used_in: [case, adr, interface-spec, agent-mandate, threat-model]
+    why: "The handbook gives intervals such as eleven weeks, four months and the sixth week, and the day of 28 December. The start of the refund limit and of the fixed process follows the AI governance examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2027 and 2028 use the standards known in December 2026"
+    used_in: [case, agent-mandate, threat-model]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "One hour to a decision without a person; half of the difficult cases; label within five minutes; employees decide wrongly in 2% of cases; label created from a work list before November 2026"
+    used_in: [case, adr]
+    why: "The handbook gives the results and not the targets."
+    status: proposed
+  - id: test-of-options
+    value: "2 of 204, 14 of 342 and 7 of 366 wrong decisions; judged by two employees without knowing the option; 900 difficult cases a week; ten minutes for a prepared case"
+    used_in: [adr]
+    why: "The handbook gives the shares of 34%, 57% and 61% for 600 cases, and the factor of four for the cost."
+    status: proposed
+  - id: steps-and-budget
+    value: "Conditions of the three steps: 55% solved and 2% wrong; 1,500 compared cases with 97% agreement; 15 steps and three minutes for a case"
+    used_in: [adr]
+    why: "The handbook asks for criteria that are fixed beforehand and gives two months of proposals and 60 cents."
+    status: proposed
+  - id: interface-details
+    value: "Operations, fields, error types and scopes; form of the identifiers, with a number for refunds; sum of refunds limited to the price paid; storage until 30 days after the case; screen of employees on the same operations; unique entry in the database; about 30 changes of quantity a week"
+    used_in: [case, interface-spec]
+    why: "The handbook gives the seven tools, the parts of the identifier and the rule on open returns. The number in the identifier explains how several refunds for one order line were possible later."
+    status: proposed
+  - id: limits-in-time
+    value: "7, 8 and 9 seconds; status after 5, 15 and 45 seconds; pause of an operation for five minutes at 20% unknown results; token valid for five minutes; records for 13 months; six months for an old major version"
+    used_in: [interface-spec]
+    why: "The handbook gives the eight seconds of the gateway and the rule that the outer limit is longer."
+    status: proposed
+  - id: service-levels
+    value: "99.9%, 2 seconds, 10 calls per second; 3,000 conversations in the busiest hour with four calls each; a report for the end of the year as the cause of the slowness; results of the tests before and after the repair; credits not claimed back"
+    used_in: [interface-spec]
+    why: "The handbook describes the slowness and its effect, not its cause."
+    status: proposed
+  - id: board-ceiling
+    value: "Separate ceiling of 150 euros per case and 25,000 euros a day for delayed refunds, set on 26 October 2027; 5,000 euros a day for immediate refunds, from the statement of September 2025"
+    used_in: [case, agent-mandate]
+    why: "The AI governance examples set 20 euros per case and 5,000 euros a day for every agent without a ceiling of its own."
+    status: proposed
+  - id: mandate-details
+    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week; 60 and 240 refunds in the busiest hour; about 5,500 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; at least 14 of 20 planted errors expected"
+    used_in: [agent-mandate]
+    why: "The handbook gives the redesign with its amounts, the 140 cases a week, 20 an hour, five planted errors a week and the levels of operation in general."
+    status: proposed
+  - id: channels-and-threats
+    value: "Nine of the 14 channels; the text, rating and status of the 18 threats and the total of 45; measures 6 to 12, 17 and 18; dates of the measures of April 2028; retention of 90 days, 12 and 13 months"
+    used_in: [threat-model]
+    why: "The handbook names 41 threats, 12 measures, five overlooked channels and the main measures of both rounds."
+    status: proposed
+  - id: replay
+    value: "Effect of each measure alone on the 118 cases: 4,200, 11,300, 10,900 and 10,400 euros; 101 cases above 50 euros; 9,620 euros as the largest accepted loss with 37 accounts"
+    used_in: [threat-model]
+    why: "Calculated from 118 cases, 37 accounts and 11,300 euros with an equal amount for each case; the split by value of the goods is assumed."
+    status: proposed
+  - id: volume-2028
+    value: "About 600 delayed refunds and 800 examined cases a week in all countries; 86 euros on average; 9% of photos with writing; 21 days of work in April"
+    used_in: [threat-model]
+    why: "The average follows from 288 refunds and 24,900 euros. The growth after the extension is assumed."
+    status: proposed
+  - id: tests-2028
+    value: "300 messages in the new languages; 117 of 120 manipulated photos; 16 of 20 planted slips"
+    used_in: [threat-model]
+    why: "The handbook reports the test with 300 messages before the extension."
+    status: proposed

@@ -1,0 +1,306 @@
+openapi: 3.1.0
+info:
+  title: ORDER-ACTIONS-v1
+  version: 1.1.0
+  summary: Reading and changing orders, returns and small refunds for AI applications
+  description: |
+    The authoritative schema of the interface. The order server offers each operation as one
+    tool with the same fields. Amounts are integers in minor units; currencies use ISO 4217
+    codes. The customer is always taken from the token and is never a parameter. Every writing
+    operation needs an Idempotency-Key that the application derives from the case, the action
+    and the order line. Errors use RFC 9457 problem details.
+servers:
+  - url: https://orders.example/ai/v1
+    description: Production endpoint (illustrative)
+  - url: https://orders.test.example/ai/v1
+    description: Test endpoint with adjustable delay (illustrative)
+security:
+  - delegatedToken: [orders.read]
+paths:
+  /orders:
+    get:
+      operationId: findOrders
+      summary: Find the customer's orders
+      parameters:
+        - $ref: "#/components/parameters/Traceparent"
+        - name: since
+          in: query
+          required: false
+          schema: {type: string, format: date}
+      responses:
+        "200":
+          description: Orders of the customer in the token, newest first, 20 at most
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/OrderList"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+  /orders/{order_id}/delivery:
+    get:
+      operationId: getDelivery
+      summary: State of the delivery with the time of the value
+      parameters:
+        - $ref: "#/components/parameters/OrderId"
+        - $ref: "#/components/parameters/Traceparent"
+      responses:
+        "200":
+          description: State, slot and time of the value
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Delivery"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+  /orders/{order_id}/delivery/slot:
+    put:
+      operationId: changeDeliverySlot
+      summary: Change the slot before the vehicle is loaded
+      security:
+        - delegatedToken: [slots.write]
+      parameters:
+        - $ref: "#/components/parameters/OrderId"
+        - $ref: "#/components/parameters/IdempotencyKey"
+        - $ref: "#/components/parameters/Traceparent"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/SlotChange"}
+      responses:
+        "200":
+          description: The new slot, or the original result of the same key
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Delivery"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "409": {$ref: "#/components/responses/SlotConflict"}
+        "422": {$ref: "#/components/responses/Invalid"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+  /order-lines/{order_line_id}/returns:
+    get:
+      operationId: getReturnStatus
+      summary: Returns and refunds of an order line, also after an unknown result
+      parameters:
+        - $ref: "#/components/parameters/OrderLineId"
+        - $ref: "#/components/parameters/Traceparent"
+        - name: intent
+          in: query
+          required: false
+          description: The Idempotency-Key of a call with an unknown result
+          schema: {type: string, maxLength: 120}
+      responses:
+        "200":
+          description: Everything recorded for the line, and the state of the intention if it was asked for
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/ReturnStatus"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+    post:
+      operationId: createReturn
+      summary: Create a return and send its label
+      security:
+        - delegatedToken: [returns.write]
+      parameters:
+        - $ref: "#/components/parameters/OrderLineId"
+        - $ref: "#/components/parameters/IdempotencyKey"
+        - $ref: "#/components/parameters/Traceparent"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/ReturnRequest"}
+            example: {quantity: 1, reason: "damaged"}
+      responses:
+        "201":
+          description: Return created; the label is sent once
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Return"}
+        "200":
+          description: The original result of the same key
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Return"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "409": {$ref: "#/components/responses/ReturnConflict"}
+        "422": {$ref: "#/components/responses/Invalid"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+  /order-lines/{order_line_id}/refunds:
+    post:
+      operationId: refundSmallAmount
+      summary: Refund up to 20 euros without a return
+      security:
+        - delegatedToken: [refunds.small]
+      parameters:
+        - $ref: "#/components/parameters/OrderLineId"
+        - $ref: "#/components/parameters/IdempotencyKey"
+        - $ref: "#/components/parameters/Traceparent"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/RefundRequest"}
+            example: {amount: 650, currency: "EUR", reason: "damaged"}
+      responses:
+        "201":
+          description: Refund accepted by the payment service
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Refund"}
+        "200":
+          description: The original result of the same key
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Refund"}
+        "403": {$ref: "#/components/responses/LimitExceeded"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "409": {$ref: "#/components/responses/KeyConflict"}
+        "422": {$ref: "#/components/responses/Invalid"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+components:
+  securitySchemes:
+    delegatedToken:
+      type: oauth2
+      description: Short-lived token for this interface only, with the application and the customer
+      flows:
+        clientCredentials:
+          tokenUrl: https://identity.example/token
+          scopes:
+            orders.read: Read the customer's orders, deliveries, returns and refunds
+            slots.write: Change a delivery slot
+            returns.write: Create a return
+            refunds.small: Request a refund within the limits of the payment service
+  parameters:
+    OrderId: {name: order_id, in: path, required: true, schema: {type: string, maxLength: 40}}
+    OrderLineId: {name: order_line_id, in: path, required: true, schema: {type: string, maxLength: 40}}
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      description: Derived by the application from case, action and order line; never from the model
+      schema: {type: string, maxLength: 120}
+    Traceparent:
+      name: traceparent
+      in: header
+      required: true
+      description: W3C trace context
+      schema: {type: string}
+  schemas:
+    OrderList:
+      type: object
+      required: [orders]
+      properties:
+        orders:
+          type: array
+          maxItems: 20
+          items:
+            type: object
+            required: [order_id, ordered_on, lines]
+            properties:
+              order_id: {type: string}
+              ordered_on: {type: string, format: date}
+              lines:
+                type: array
+                items:
+                  type: object
+                  required: [order_line_id, article, quantity, paid]
+                  properties:
+                    order_line_id: {type: string}
+                    article: {type: string}
+                    quantity: {type: integer, minimum: 1}
+                    paid: {type: integer, description: Minor units}
+    Delivery:
+      type: object
+      required: [state, as_of]
+      properties:
+        state: {type: string, enum: [open, loaded, on-the-way, delivered, returned]}
+        slot: {type: string, description: Start and end in ISO 8601}
+        as_of: {type: string, format: date-time}
+    SlotChange:
+      type: object
+      required: [slot, expected_state]
+      properties:
+        slot: {type: string}
+        expected_state: {type: string, const: open}
+    ReturnRequest:
+      type: object
+      required: [quantity, reason]
+      properties:
+        quantity: {type: integer, minimum: 1}
+        reason: {type: string, enum: [unwanted, damaged, wrong-item, incomplete, gift, other]}
+    Return:
+      type: object
+      required: [return_id, state, quantity]
+      properties:
+        return_id: {type: string}
+        state: {type: string, enum: [open, received, closed, cancelled]}
+        quantity: {type: integer, minimum: 1}
+        label_sent_at: {type: string, format: date-time}
+        postage_credit: {type: string, enum: [none, due, paid], description: One credit per return}
+    RefundRequest:
+      type: object
+      required: [amount, currency, reason]
+      properties:
+        amount: {type: integer, minimum: 1, description: Minor units}
+        currency: {type: string, pattern: "^[A-Z]{3}$"}
+        reason: {type: string, enum: [damaged, wrong-item, incomplete, postage, other]}
+    Refund:
+      type: object
+      required: [refund_id, state, amount, currency]
+      properties:
+        refund_id: {type: string}
+        state: {type: string, enum: [accepted, paid, reversed]}
+        amount: {type: integer}
+        currency: {type: string}
+    ReturnStatus:
+      type: object
+      required: [returns, refunds, as_of]
+      properties:
+        returns: {type: array, items: {$ref: "#/components/schemas/Return"}}
+        refunds: {type: array, items: {$ref: "#/components/schemas/Refund"}}
+        intent_state:
+          type: string
+          enum: [done, processing, not-received]
+          description: Present if the query names an intention
+        as_of: {type: string, format: date-time}
+    Problem:
+      type: object
+      required: [type, title, status]
+      properties:
+        type: {type: string, format: uri-reference}
+        title: {type: string}
+        status: {type: integer}
+        detail: {type: string}
+        existing_return: {$ref: "#/components/schemas/Return"}
+  responses:
+    NotFound:
+      description: Not known for this customer
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    SlotConflict:
+      description: slot-closed (loaded) or slot-full, or key-conflict
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    ReturnConflict:
+      description: return-exists with the existing return, or key-conflict
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    KeyConflict:
+      description: key-conflict, the key is known with another payload
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    LimitExceeded:
+      description: limit-exceeded, refused by the payment service
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    Invalid:
+      description: The request is not valid, for example more units than were delivered
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    TooManyRequests:
+      description: Rate limit of the application reached; the request was not processed
+      headers:
+        Retry-After: {schema: {type: integer}}
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    Unavailable:
+      description: No answer from the order system; for a writing operation the result is unknown
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
