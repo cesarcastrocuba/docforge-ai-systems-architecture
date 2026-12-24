@@ -95,7 +95,7 @@ The model for the answers is the same as before. The team first removed what nob
 
 The benefit in the table is the number of solved conversations times 3.10 euros. "NPV" is the present value of the cost alone, and "Payback" is counted in whole years.
 
-**The return on investment (ROI) misleads here.** It puts the small model first, because it divides by a small cost. We do not own many copies of this assistant between which we could divide the money. There is one, and the question is which design leaves most. After cost, the revised process leaves 2.15 million euros in three years, reserved capacity 2.07, the process of 2026 2.04 and the small model 1.99 million [@scc-assumptions].
+**The return on investment (ROI) misleads here.** It puts the small model first, because it divides by a small cost. We do not own many copies of this assistant between which we could divide the money. There is one, and the question is which design leaves most. After cost, the revised process leaves 2.15 million euros in three years without discounting, reserved capacity 2.07, the process of 2026 2.04 and the small model 1.99 million [@scc-assumptions].
 
 The revised process carries three single costs: 31 days for the change, four days for the correction in March, and the 11,600 euros of February [@scc-handbook-18-6]. We leave the last one in the comparison, although the other designs never had to go through a February. They would have had the same gap.
 
@@ -110,7 +110,9 @@ The revised process carries three single costs: 31 days for the change, four day
 
 : Cents for each conversation at 3.10 euros a contact, without single costs [@scc-assumptions] {#tbl-unit}
 
-The invoice is about 4% of the total, and 94% are the conversations that an employee finishes. **One part is missing:** conversations that we count as solved and that gave a wrong answer. We have no figure for each design yet. It would hardly favour the small model. Three points fewer solved conversations cost 9.3 cents, more than the 8.2 cents that the small model saves [@scc-handbook-18-6].
+The invoice is about 4% of the total, and 94% are the conversations that an employee finishes. **One part is missing:** conversations that we count as solved and that gave a wrong answer. We have no figure for each design yet. It would hardly favour the small model.
+
+A solved conversation costs more than the 3.10 euros of a contact with an employee, because it carries the unsolved ones. The fair comparison is one conversation: 310 cents without an assistant, and 175 with it. Three points fewer solved conversations cost 9.3 cents, more than the 8.2 cents that the small model saves [@scc-handbook-18-6].
 
 ```diagram
 type: stats
@@ -186,7 +188,7 @@ The hourly alert has come twice. The first time, a new version sent pictures twi
 
 : Sensitivity [@scc-assumptions] {#tbl-sensitivity}
 
-The revised process stays first in every line, and only the second place changes. The fifth and the sixth line are the ones to watch. The small model inside the revised process would cost 4.5 cents, with the agent and the limits. In the test of September 2026 it also lost three points. If it lost less than about 0.7 points, **it would come first.** We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
+The revised process stays first in every line, and only the second place changes. The fifth and the sixth line are the ones to watch. The small model inside the revised process would cost 4.5 cents, with the agent and the limits. If it lost less than about 0.7 points of solved conversations, **it would come first.** In September 2026 it lost three. In the latest test, on 11 May 2027, the present small model lost 2.5 points in 2,000 conversations judged in pairs, with a range of 1.3 to 3.7 [@scc-assumptions]. We repeat the test each quarter, and a loss below 0.7 points brings this decision back. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
 
 **Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. At 30,000 conversations a month, it would be the worst of the four designs. We have five ordinary months with all countries, and the only Christmas fell into the weeks after their start. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
 

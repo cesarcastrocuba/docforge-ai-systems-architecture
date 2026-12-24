@@ -63,7 +63,7 @@ Two parts work one after the other:
 
 **How a question finds its topic.** A small model already classifies each question while the search runs. It now also fills the fields, for example "opening hours, Eastbridge, today" [@scc-assumptions]. If the topic is unclear or one field is missing, the question goes to the main model. A prepared answer repeats its fields in the first sentence: "Our store in Eastbridge is open until 14:00 today." A customer who asked about another store sees it at once.
 
-The options were judged with the 1,200 hits that we had read. Each hit has a similarity and a verdict, so we could calculate what another rule would have let through.
+The options were judged with the 1,200 hits that we had read. Each hit has a similarity and a verdict, so we could calculate what another rule would have let through. The shares for the stricter thresholds are lower limits, because a question that misses the cache adds an answer of its own.
 
 | Option | Answered without a model | Wrong among these | Cost |
 | :--- | ---: | ---: | ---: |
@@ -120,7 +120,7 @@ A sample of 1,000 without a wrong answer still allows a true rate of about 0.3% 
 
 - Good, because it is one number in a configuration, and it could start today.
 - Bad, because Eastbridge and Westbridge are at 0.97, and article numbers that differ in one digit are closer still.
-- Bad, because at 0.99 it saves 9%, just too little for the budget, and still gives eight wrong answers in 424.
+- Bad, because at 0.99 it still gives eight wrong answers in 424. That decides, and not the budget, which it misses by a single point.
 
 ## Semantic cache for approved topics only {#sec-option-topics}
 
