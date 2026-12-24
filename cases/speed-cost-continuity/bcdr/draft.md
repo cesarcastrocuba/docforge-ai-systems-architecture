@@ -56,12 +56,6 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 **People cannot be the way through.** From the first hour on, a busy afternoon would need 60 employees [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
-**Why 500 and not 900?** On an ordinary Tuesday, a sixth of the 1,400 returns arrive in the busiest hour. In the week after Christmas 2026 it was an eighth, because people were at home all day [@scc-assumptions]. If the peak had the ordinary shape, about 670 would arrive, and at four times the usual Tuesday 900. The plan then still holds, but more slowly: the second model takes 585 of them under its new quota, the form takes the rest, and the queue for the order system grows to about an hour.
-
-**The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800, and we do not want to raise it. The order system bears 7,000 requests an hour, employees need 6,000 of them, and the rest is its reserve. Writing calls will wait in a queue instead. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
-
-A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
-
 | Volume | Returns |
 | :--- | ---: |
 | Average day in the autumn of 2027 | about 1,000 |
@@ -71,6 +65,12 @@ A label can wait for a day. After that, customers call, as we have seen. A diffi
 | Busiest hour in that week | about 500 |
 
 : Volumes of the service [@scc-handbook-19-6] [@scc-handbook-8-6] [@scc-assumptions] {#tbl-volumes}
+
+**Why 500 and not 900?** On an ordinary Tuesday, a sixth of the 1,400 returns arrive in the busiest hour. In the week after Christmas 2026 it was an eighth, because people were at home all day [@scc-assumptions]. If the peak had the ordinary shape, about 670 would arrive, and at four times the usual Tuesday 900. Every return would still reach its end, but later: the second model takes 585 of them under its new quota, the form takes the rest, and the queue for the order system grows to between 40 and 80 minutes. The promise of 30 minutes would then be broken, so the sentence to the customer takes its time from the length of the queue.
+
+**The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800, and we do not want to raise it. The order system bears 7,000 requests an hour, employees need 6,000 of them, and the rest is its reserve. Writing calls will wait in a queue instead. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
+
+A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
 
 # Risk Assessment {#sec-risk_assessment}
 
@@ -83,7 +83,9 @@ A label can wait for a day. After that, customers call, as we have seen. A diffi
 | Quota of the second model is too small | September 2026, in an exercise of the order assistant without this service | Raised quota, load test before the peak | At the first peak |
 | The shipping service sends no labels | Not yet | Labels wait in a queue, and the message says "within a day" | 15 minutes |
 | The frame fails | Not yet | Second zone; then the form | One minute |
-| A step runs twice | 21 September 2027, 14 returns | Question to the customer if a return is open | One hour |
+| Order system slow or down | 28 December 2026, 1,140 order lines with several returns | An unknown result is never repeated without a question about its state; new returns wait in the queue; "We have your return and confirm it by e-mail" | Two minutes |
+| A cloud region fails | January 2027, part of the failure of both providers | Second model in another region; the form runs in a third, without gateway and frame | One minute |
+| A step runs twice | 28 December 2026; 21 September 2027, 14 returns | Question to the customer if a return is open | One hour |
 
 : Threats and answers [@scc-handbook-19-6] [@scc-governance-16-4] [@scc-governance-18-6] [@scc-assumptions] {#tbl-threats}
 
@@ -128,7 +130,7 @@ items:
 
 **The second model works every day.** It handles 3% of all returns, about 30 a day, from the first question to the label [@scc-handbook-19-6] [@scc-assumptions]. Whoever wants to know whether it can do the work looks at yesterday. It runs with another provider and in another cloud region, since both had once been in the same one [@scc-governance-18-6].
 
-**Its quality is known in two ways.** With 600 cases it reaches 92%, against 94% for the first [@scc-handbook-19-6]. A loss of three points is permitted. These cases judge the text. The 45 tool cases judge what stands in the order system afterwards: parallel calls, empty results, a change of model in the middle. In their first run 11 of 45 failed, and since 15 October none has [@scc-handbook-19-6] [@scc-assumptions].
+**Its quality is known in two ways.** With 600 cases it reaches 92%, against 94% for the first [@scc-handbook-19-6]. A loss of three points is permitted. 600 cases show a loss of two, and they cannot exclude one of four, so the daily 3% continues the test. These cases judge the text. The 45 tool cases judge what stands in the order system afterwards: parallel calls, empty results, a change of model in the middle. In their first run 11 of 45 failed, and since 15 October none has [@scc-handbook-19-6] [@scc-assumptions].
 
 **Four rules hold for every model:**
 
@@ -139,7 +141,7 @@ items:
 
 **The limits on money do not depend on the model.** The payment service enforces them. The second model can refund no more than the first.
 
-**Level 3 shares no model, provider or frame with the others.** A form asks for order, article and reason, and code creates return and label. That covers the four fifths of returns that are simple. For a difficult case, the form accepts photo and text and promises a decision on the next working day, or within three working days in the peak.
+**Level 3 shares no model, provider, frame or region with the others.** Only the order system and the shipping service are common to all three levels. A form asks for order, article and reason, and code creates return and label. That covers the four fifths of returns that are simple. For a difficult case, the form accepts photo and text and promises a decision on the next working day, or within three working days in the peak.
 
 # Recovery Procedures {#sec-recovery_procedures}
 
@@ -225,7 +227,7 @@ All but the last must be finished before the freeze in the middle of November. T
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
-**Checked without people:** every hour, and every five minutes during level 2, code counts returns that need a label and have none after 15 minutes, second returns for one order line that nobody confirmed, and promised refunds that the payment service does not know. More than two of any kind raise an alarm. In September, this count would have reported the fault before half past two.
+**Checked without people:** every hour, and every five minutes during level 2, code counts returns that need a label and have none after 15 minutes, second returns for one order line that nobody confirmed, promised refunds that the payment service does not know, and requests that we accepted in a conversation, by form or into the queue and that are no return after 30 minutes. The last count is new and is tried on 4 November. More than two of any kind raise an alarm. In September, this count would have reported the fault before half past two.
 
 **Tested at each release:** the 600 cases and the 45 tool cases, for both models. A change of the frame is a change for the second model too, whoever asked for it.
 
