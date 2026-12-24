@@ -1,0 +1,6 @@
+id,name,kind,description,meets,shortlisted,reason,optimism_bias
+O-1,Return to the planners' quantities,bau,All stores order as before 2026; the forecast ends,CSF-3;CSF-4;CSF-5,yes,,0
+O-2,Simple method for all stores,do-minimum,Same weekday corrected for promotions; planners treat the exceptions,CSF-1;CSF-3;CSF-4;CSF-5,yes,,0
+O-3,Stay at 60 stores,less-ambitious,The corrected forecast where it already runs; planners elsewhere,CSF-2;CSF-3;CSF-4;CSF-5,yes,,0
+O-4,Corrected forecast in 180 stores,preferred,Two steps of 60 stores; availability decides on each step and on the return,CSF-1;CSF-2;CSF-3;CSF-4;CSF-5,yes,,0
+O-5,Forecast in 180 stores without planners,more-ambitious,Orders without a person even for large deviations,CSF-1;CSF-3;CSF-4,no,Fails achievability: in spring only people noticed the empty shelves and no measure did,0

@@ -22,3 +22,4 @@ The cases are being written; this table lists each one as it is merged.
 | [A reliable answer in the store](cases/store-assistant/case.md) | How can a system that is sometimes wrong give answers on which people act within seconds? | Quality scenarios, technology evaluation, architecture document, presentation |
 | [Seven degrees for minced meat](cases/food-safety-knowledge/case.md) | How does a value keep its meaning on the way from a manual to a cold room? | Decision record, data architecture, postmortem |
 | [A limit is not a format](cases/returns-agent/case.md) | Where must a limit stand, so that it holds for something that looks for a way around every obstacle? | Decision record, interface specification, agent mandate, threat model |
+| [Our best figures were our worst weeks](cases/fresh-food-forecast/case.md) | How do you judge a forecast whose orders decide what can be sold? | Technology evaluation, business case, readiness review |

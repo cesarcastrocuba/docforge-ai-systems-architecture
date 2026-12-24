@@ -1,0 +1,69 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: fresh-food-forecast
+assumptions:
+  - id: calendar
+    value: "Comparison on the 26 weeks from 21 April to 19 October 2025, weights on 17 October, approved on 14 November 2025; quantities calculated for all stores from 12 January 2026; list of promotions closed at 18:00 since September 2026; pilot of 12 stores from 5 October 2026 to mid-January 2027; 60 stores from 1 February 2027; exercise on 25 May; letter on 1 June; corrections live on 5 July; results of eight weeks to 29 August; 120 stores on 13 September and 180 on 18 October 2027; no changes from mid-November to early January"
+    used_in: [case, tech-eval, business-case, readiness]
+    why: "The handbook gives four steps from 12 to 180 stores and four months in 60 stores, without dates. The start on 12 January 2026 and the stores supplied by planners at that time follow the AI governance examples."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2027 use the standards known in December 2026"
+    used_in: [case, business-case, readiness]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: targets
+    value: "6.5% waste as the first target; 95% availability since July 2027; planners' routine work under a third"
+    used_in: [case, business-case]
+    why: "The handbook gives the results and not the targets. The target of 15% for the error comes from the AI governance examples."
+    status: proposed
+  - id: comparison-details
+    value: "Definition of the error; errors in promotion weeks and for new products; errors by product group except three values for the bakery; run times of the options except the 70 minutes; weights, anchors and scores; one week of calculation and four of preparation; 40 new products a month; eight weeks as the limit of a new product"
+    used_in: [tech-eval]
+    why: "The handbook gives the errors of 22%, 21%, 18% and 15% and, for the bakery, 22%, 24% and 17%. The other groups were chosen so that their weighted average gives the handbook's totals."
+    status: proposed
+  - id: promotions-known-too-early
+    value: "Final promotions used in the comparison; a third of the promotions changed after the evening's plan; the resulting error of 17% in 2026"
+    used_in: [case, tech-eval]
+    why: "The handbook says that correct data on promotions brought 2.4 points, and the AI governance examples show 17% in September 2026. The cause that connects the two is ours."
+    status: proposed
+  - id: corrected-comparison
+    value: "25% and 21% for the simple method and the foundation model against estimated demand; 4% as the error of the estimate"
+    used_in: [tech-eval, readiness]
+    why: "The handbook gives the 16% of the chosen method."
+    status: proposed
+  - id: money
+    value: "Sales of 150 million euros a year in the goods concerned, the same in every store; purchase price at 60% of the sales price; avoided waste of 240,000 euros in four months and 60 stores; 230,000 euros for two and a half people; 100,000 euros for the last two steps; gain of 0.4 points of waste with the simple method, and its cost"
+    used_in: [business-case]
+    why: "The handbook gives 340,000 euros of lost margin, more than the waste avoided, 520,000 euros of development and 6,000 euros a month. The sales were chosen so that the avoided waste stays below the lost margin."
+    status: proposed
+  - id: planners-availability
+    value: "94% availability in stores supplied by planners, and in the 60 stores before February 2027; 4% of combinations sold out early there, and 3% after the correction; error of 14% against sales after the correction"
+    used_in: [business-case, readiness]
+    why: "The handbook gives 88% and 95% for the stores with the forecast and no comparison."
+    status: proposed
+  - id: value-of-availability
+    value: "The lost margin of 340,000 euros belongs to the six points between 88% and 94%, which gives 510,000 euros a year for one point in all stores; estimated gains counted by half and losses in full"
+    used_in: [business-case, readiness]
+    why: "The handbook gives the sum without its basis."
+    status: proposed
+  - id: footnote
+    value: "Availability in a footnote of version 1.0.0; the answer in the minutes; two days of an analyst for the missing comparison; correction of the confirmed benefit by finance"
+    used_in: [business-case]
+    why: "The handbook says that empty shelves were estimated but not measured."
+    status: proposed
+  - id: organization
+    value: "Roles and owners; the contracts with the weather service and the cloud; budget payers; review of the benefits in January 2028"
+    used_in: [case, business-case, readiness]
+    why: "The handbook names the planners, the team and the store manager."
+    status: proposed
+  - id: review-details
+    value: "Panel and dates; availability by store; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
+    used_in: [readiness]
+    why: "The handbook gives the corrections and the results after them, and the AI governance examples the 24 stores with agents and their event in May 2027."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [tech-eval, business-case, readiness]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

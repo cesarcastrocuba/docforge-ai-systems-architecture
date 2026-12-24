@@ -163,3 +163,65 @@ sources:
     title: "A limit is not a format: illustrative assumptions (cases/returns-agent/assumptions.yaml)"
     publisher: "DocForge AI systems architecture examples"
     date: "2026-12-24"
+  - id: fresh-handbook-5-4
+    title: "AI Systems Architecture Handbook, Section 5.4: Data Quality, Lineage and Versioning"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch05-data-architecture-for-ai-systems.qmd"
+  - id: fresh-handbook-5-6
+    title: "AI Systems Architecture Handbook, Section 5.6: Worked Example — The Data Flows of Two AI Systems"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch05-data-architecture-for-ai-systems.qmd"
+  - id: fresh-handbook-9-1
+    title: "AI Systems Architecture Handbook, Section 9.1: Forecasting Architecture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch09-predictive-ml-solutions.qmd"
+  - id: fresh-handbook-9-6
+    title: "AI Systems Architecture Handbook, Section 9.6: Worked Example — Demand Forecasting for Fresh Food"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch09-predictive-ml-solutions.qmd"
+  - id: fresh-assumptions
+    title: "Our best figures were our worst weeks: illustrative assumptions (cases/fresh-food-forecast/assumptions.yaml)"
+    publisher: "DocForge AI systems architecture examples"
+    date: "2026-12-24"
+  - id: fresh-governance-7-4
+    title: "Enterprise AI Governance Handbook, Section 7.4: Customer and Partner Impact"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch07-ai-in-the-business-architecture.qmd"
+  - id: fresh-governance-7-5
+    title: "Enterprise AI Governance Handbook, Section 7.5: Business Continuity Without AI"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch07-ai-in-the-business-architecture.qmd"
+  - id: fresh-governance-8-3
+    title: "Enterprise AI Governance Handbook, Section 8.3: Task and Job Redesign"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch08-workforce-skills-and-change.qmd"
+  - id: fresh-governance-12-6
+    title: "Enterprise AI Governance Handbook, Section 12.6: Worked Example — Classifying Forty-Seven AI Uses"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch12-ai-inventory-and-risk-tiering.qmd"
+  - id: fresh-governance-17-2
+    title: "Enterprise AI Governance Handbook, Section 17.2: Data Products and Data Contracts"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch17-data-and-knowledge-foundations.qmd"
+  - id: fresh-governance-19-6
+    title: "Enterprise AI Governance Handbook, Section 19.6: Worked Example — Registering the First Store Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: fresh-m5
+    title: "Makridakis, S., Spiliotis, E. and Assimakopoulos, V.: M5 Accuracy Competition: Results, Findings, and Conclusions"
+    publisher: "International Journal of Forecasting, 38(4)"
+    date: "2022"
+  - id: fresh-chronos
+    title: "Ansari, A. F. et al.: Chronos: Learning the Language of Time Series"
+    publisher: "Transactions on Machine Learning Research"
+    date: "2024"
