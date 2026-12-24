@@ -225,3 +225,8 @@ sources:
     title: "Ansari, A. F. et al.: Chronos: Learning the Language of Time Series"
     publisher: "Transactions on Machine Learning Research"
     date: "2024"
+  - id: fresh-chronos2
+    title: "Ansari, A. F. et al.: Chronos-2: From Univariate to Universal Forecasting"
+    publisher: "arXiv:2510.15821"
+    date: "2025-10"
+    url: "https://arxiv.org/abs/2510.15821"

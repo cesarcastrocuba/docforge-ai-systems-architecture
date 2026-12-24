@@ -33,7 +33,7 @@ document_control:
     - version: "1.1.0"
       date: "2027-08-20"
       author: "Solution architect of the forecast"
-      changes: "Section 7 added: what the comparison could not see. Two triggers and two risks added in Sections 8 and 9. Sections 1 to 6 stay as approved in November 2025"
+      changes: "Section 7 added: what the comparison could not see. In Sections 8 and 9, everything marked \"added\" is new. Sections 1 to 6 stay as approved in November 2025"
 ---
 
 # Context and Question {#sec-context_and_question}
@@ -48,6 +48,7 @@ The question comes from the order and not from the model [@fresh-handbook-9-1]:
 | :--- | :--- |
 | A quantity per store, product and day | Work at that level; a good total for a region is of no use |
 | Goods for the next three days | Look three days ahead |
+| Bread by 22:00 of the evening before | Be good enough one day earlier, from the run of the night before [@fresh-governance-7-4] |
 | A decision at 05:00 on sales complete at 02:00 | Finish within three hours, with time for a second run |
 | Fewer goods than demand on some days, more on others | Give a range and not one number |
 
@@ -60,11 +61,11 @@ That makes 2,000 products, 180 stores and three days: about 1.1 million quantiti
 # Evaluated Options {#sec-options}
 
 - **Same weekday, corrected.** Last week's sales of the same weekday, corrected for promotions. It costs almost nothing. It is the benchmark, and it will supply the quantities whenever a model fails.
-- **Foundation model for time series.** A model trained by others on many series, used without training of our own [@fresh-chronos].
+- **Foundation model for time series.** A model trained by others on many series, used without training of our own. We tested one published in 2024 [@fresh-chronos]. It reads the series alone.
 - **Decision trees.** One model over all stores and products, trained on three years of sales, weather and promotions. In the M5 competition with data of a large retailer, methods of this family won. Most teams there did not beat the best simple benchmark [@fresh-m5] [@fresh-handbook-9-1].
 - **Decision trees, foundation model for new products.** The same, but a product without eight weeks of history gets its forecast from the foundation model.
 
-Three families did not enter the comparison. A statistical model per series would mean 360,000 models to look after. **Neural networks** came within 0.6 points of the decision trees in an early experiment [@fresh-handbook-9-1], and we have nobody with experience in operating them. A general language model is no calculator for quantities [@fresh-handbook-9-1].
+Three families did not enter the comparison. A statistical model per series would mean 360,000 models to look after. **Neural networks** came within 0.6 points of the decision trees in an early experiment on bakery goods [@fresh-handbook-9-1] [@fresh-assumptions], and we have nobody with experience in operating them. A general language model is no calculator for quantities [@fresh-handbook-9-1].
 
 # Criteria and Weights {#sec-criteria_and_weights}
 
@@ -72,9 +73,9 @@ Three families did not enter the comparison. A statistical model per series woul
 
 | Criterion | Weight | Score 1 | Score 3 | Score 5 |
 | :--- | ---: | :--- | :--- | :--- |
-| Error on normal days | 30% | As the planners, 22% | About 18% | Under 12% |
+| Error in normal weeks | 30% | As the planners, 20% | About 16% | Under 12% |
 | Error in promotion weeks | 25% | 35% and more | About 25% | Under 15% |
-| New products | 10% | Over 35% | About 30% | Under 20% |
+| New products | 10% | About 35% and more | About 30% | Under 20% |
 | Cost and run time | 10% | No second run possible | Second run just possible | Minutes |
 | Reason for a quantity | 10% | None | Influences can be listed | One sentence suffices |
 | Effort to operate | 15% | Own research group | A shared specialist | None beyond a report |
@@ -85,17 +86,19 @@ The weights were agreed with the demand planning lead on 17 October 2025, before
 
 # The Comparison {#sec-comparison}
 
-**Period:** the 26 weeks from 21 April to 19 October 2025. For each week, a method was trained on what lay before it. **Measure:** the sum of all differences between forecast and sales on the first day, divided by all sales. **Effort:** one week of calculation after four weeks of preparing data [@fresh-assumptions].
+**Period:** the 26 weeks from 21 April to 19 October 2025. For each week, a method was trained on what lay before it. **Measure:** the sum of all differences between forecast and sales on the first day, divided by all sales. Days 2 and 3 and the range follow in @tbl-horizon. **Effort:** one week of calculation after four weeks of preparing data [@fresh-assumptions].
 
-| Option | Error, all goods | Promotion weeks | New products | Run |
-| :--- | ---: | ---: | ---: | ---: |
-| *Planners, for comparison* | *22%* | *30%* | *36%* | |
-| Same weekday, corrected | 21% | 31% | 38% | 4 min |
-| Foundation model | 18% | 29% | 27% | 100 min |
-| Decision trees | **15%** | 20% | 34% | 65 min |
-| Trees, foundation model for new products | **15%** | 20% | 27% | 70 min |
+| Option | All weeks | Normal weeks | Promotion weeks | New products | Run |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| *Planners, for comparison* | *22%* | *20%* | *30%* | *36%* | |
+| Same weekday, corrected | 21% | 19% | 31% | 38% | 4 min |
+| Foundation model | 18% | 16% | 29% | 27% | 100 min |
+| Decision trees | **15%** | 14% | 20% | 34% | 65 min |
+| Trees, foundation model for new products | **15%** | 14% | 20% | 27% | 70 min |
 
-: Results over 26 weeks. The errors for all goods and the 70 minutes come from the handbook [@fresh-handbook-9-6], the rest is ours [@fresh-assumptions] {#tbl-results}
+: Results over 26 weeks. The errors for all weeks and the 70 minutes come from the handbook [@fresh-handbook-9-6], the rest is ours [@fresh-assumptions] {#tbl-results}
+
+Promotion weeks make up about 17% of the quantities [@fresh-assumptions].
 
 The benchmark deserves respect. A method with one line of arithmetic is one point better than fourteen people with spreadsheets. Whoever compares a model only with the planners would credit it with seven points. **Six of them belong to the model.**
 
@@ -112,7 +115,19 @@ The benchmark deserves respect. A method with one line of arithmetic is one poin
 
 The order of the methods is the same in every group but one: in the bakery, the planners beat the simple method. They know which day a fair takes place.
 
-The foundation model is weak on promotions because it sees the series and not our calendar of promotions [@fresh-handbook-9-6]. It is the best choice where there is no series of our own.
+The foundation model is weak on promotions [@fresh-handbook-9-6], because it does not see our calendar of promotions. It is the best choice where there is no series of our own.
+
+| Option | Error on day 1 | Day 2 | Day 3 | Sales at or below the 50%, 65% and 80% quantile |
+| :--- | ---: | ---: | ---: | :--- |
+| Same weekday, corrected | 21% | 21% | 21% | No range |
+| Foundation model | 18% | 19% | 20% | 48%, 60%, 72% |
+| Trees, foundation model for new products | 15% | 16% | 17% | 51%, 64%, 78% |
+
+: Three days and the range [@fresh-assumptions] {#tbl-horizon}
+
+A good range is as important as a small error, because we order at a quantile. The trees come within two points of what they promise. The foundation model is too sure of itself: its 80% quantile suffices on 72% of days.
+
+**Bread needs day 2.** Bakeries receive a firm order at 22:00, and may decline a change of up to 10% at midnight [@fresh-governance-7-4]. The quantity therefore comes from the run of the night before. The error for bakery goods is then 18% and not 17% [@fresh-assumptions].
 
 # Scoring Matrix {#sec-scoring_matrix}
 
@@ -120,10 +135,10 @@ The foundation model is weak on promotions because it sees the series and not ou
 
 | Criterion | Same weekday | Foundation | Trees | Trees and foundation |
 | :--- | :--- | :--- | :--- | :--- |
-| Normal days | 2: just better than the planners | 3: 18% | 4: 15% | 4: 15% |
+| Normal weeks | 2: 19%, just better than the planners | 3: 16% | 4: 14% | 4: 14% |
 | Promotions | 2: 31% | 2: 29% | 4: 20% | 4: 20% |
-| New products | 1: 38% | 4: 27% | 2: 34% | 4: 27% |
-| Cost and run time | 5: four minutes | 2: 100 minutes, no second run with the rules | 4: 65 minutes | 3: 70 minutes, two parts |
+| New products | 1: 38% | 4: 27% | 1: 34% | 4: 27% |
+| Cost and run time | 5: four minutes | 1: 100 minutes, no second run with the rules | 4: 65 minutes | 3: 70 minutes, two parts |
 | Reason | 5: "as last Tuesday" | 2: no influences | 3: list of influences | 3: the same for almost all goods |
 | Effort | 5: a report | 4: no training | 2: training, data checks | 2: the same and one interface more |
 
@@ -135,12 +150,12 @@ The foundation model misses the second condition. Two runs of 100 minutes and 20
 
 | Weighting | Same weekday | Foundation | Trees | Trees and foundation |
 | :--- | ---: | ---: | ---: | ---: |
-| As agreed | 2.95 | 2.80 | 3.40 | **3.50** |
-| All criteria equal | **3.33** | 2.83 | 3.17 | **3.33** |
-| Promotions at 40% | 2.76 | 2.64 | 3.52 | **3.60** |
-| Normal days at 45% | 2.75 | 2.84 | 3.53 | **3.61** |
-| New products without weight | 3.17 | 2.67 | **3.56** | 3.44 |
-| Effort at 30% | **3.31** | 3.01 | 3.15 | 3.24 |
+| As agreed | 2.95 | 2.70 | 3.30 | **3.50** |
+| All criteria equal | **3.33** | 2.67 | 3.00 | **3.33** |
+| Promotions at 40% | 2.76 | 2.56 | 3.44 | **3.60** |
+| Normal weeks at 45% | 2.75 | 2.76 | 3.45 | **3.61** |
+| New products without weight | 3.17 | 2.56 | **3.56** | 3.44 |
+| Effort at 30% | **3.31** | 2.93 | 3.07 | 3.24 |
 
 : Totals under other weightings [@fresh-assumptions] {#tbl-sensitivity}
 
@@ -168,17 +183,19 @@ For 9% of all combinations of store and product, the last piece had regularly be
 
 This was visible in 2025. The planners' shelves were also empty on some evenings, and the brief said that empty shelves were not measured. Nobody asked what that meant for the measure in @tbl-results.
 
-We repeated the comparison over 26 weeks to the middle of August 2027, against *estimated demand*. Where goods were sold out, demand is estimated from the course of comparable days [@fresh-handbook-9-6].
+We repeated the comparison for the 60 stores over the 26 weeks from 8 February to 8 August 2027, with promotions as known at 18:00. Each method was judged twice: against sales and against *estimated demand*. Where goods were sold out, demand is estimated from the course of comparable days [@fresh-handbook-9-6].
 
-| Option | Against sales, 2025 | Against demand, 2027 |
+| Option | Against sales | Against estimated demand |
 | :--- | ---: | ---: |
-| Same weekday, corrected | 21% | 25% |
-| Foundation model | 18% | 21% |
-| Trees, foundation model for new products | 15% | 16% |
+| Same weekday, corrected | 20% | 25% |
+| Foundation model | 17% | 21% |
+| Trees, foundation model for new products | 13% | 16% |
 
-: The same methods with the corrected yardstick; 16% is the value in operation [@fresh-handbook-9-6], the two others are ours [@fresh-assumptions] {#tbl-demand}
+: The same weeks, stores and methods, with two yardsticks [@fresh-assumptions] {#tbl-demand}
 
-**Would we decide the same today?** Yes. The order remains, and the distances have grown. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average [@fresh-assumptions].
+The last line agrees with the two values from operation: 13% against sales in spring and 16% with corrected data since July [@fresh-handbook-9-6].
+
+**Would we decide the same today?** Yes. The order remains, and the distance between the simple method and the trees grows from seven to nine points. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average [@fresh-assumptions].
 
 The choice of the method was never the problem. All four would have learned from the same empty shelves, the simple one included.
 
@@ -205,22 +222,24 @@ items:
 
 - the benchmark comes within three points of the model for four weeks;
 - a third of the products is new within a year;
-- a foundation model reads our calendar of promotions;
+- a foundation model that can read our calendar of promotions becomes available for our environment;
 - the time from complete sales to the order becomes shorter than two hours;
 - *added in 2027:* a product group falls below 90% availability for four weeks;
 - *added in 2027:* the estimate of demand is more than 10% wrong where slightly more was ordered.
+
+*Added in 2027:* the third event had happened before this document was approved. A foundation model that accepts influences beside the series was published on 17 October 2025, before our first run [@fresh-chronos2]. We learned of it in spring 2026 and did not repeat the comparison, because the pilot had priority. That was a decision nobody took. The repetition is now booked for January 2028, with this model against the trees [@fresh-assumptions].
 
 # Risks and Mitigations {#sec-risks}
 
 | Risk | Mitigation | Owner |
 | :--- | :--- | :--- |
-| A field changes its meaning and all checks pass | Contract on the meaning of nine fields, three weeks' notice [@fresh-governance-17-2] | Merchandising |
 | The run fails | Second run, then the same weekday; planners informed at 04:20 | Forecasting team |
 | The weather service delivers an old forecast | Age checked before use; without weather, quantiles become wider | Forecasting team |
-| Planners change what they do not understand | Reason required; 81% of interventions with a reason helped, 58% of all [@fresh-handbook-9-1] | Demand planning lead |
+| Planners change what they do not understand | Each change needs a reason, and we measure whether it helped | Demand planning lead |
+| *Added:* a field changes its meaning and all checks pass | Contract on the meaning of nine fields, three weeks' notice [@fresh-governance-17-2] | Merchandising |
 | *Added:* the system learns from its own empty shelves | Sold-out periods marked; availability beside every error | Forecasting team |
 | *Added:* goods sold out after a price cut look like high demand | Sales at reduced prices are marked and count less | Forecasting team |
 
 : Risks of the recommended solution [@fresh-assumptions] {#tbl-risks}
 
-The field in the first line is no invention. In March 2026, promotions were suddenly recorded with the day of planning and no longer with the day of start. Every field was filled correctly, the forecast worsened by a third, and it took five days to find the cause [@fresh-governance-17-2].
+*Added in 2027.* Of the planners' changes, 58% helped, and 81% of those with a stated reason [@fresh-handbook-9-1]. The field that changes its meaning is no invention. In March 2026, promotions were suddenly recorded with the day of planning and no longer with the day of start. Every field was filled correctly, the forecast worsened by a third, and it took five days to find the cause [@fresh-governance-17-2].

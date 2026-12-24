@@ -126,9 +126,11 @@ review are illustrative; `assumptions.yaml` lists them.
 - **1 June 2027.** A store manager wrote about rye bread. The forecast was 22 and the sales were 22
   *(handbook 9.6; date assumed)*.
 - **5 July 2027.** Three corrections went live. Availability rose from 88% to 95%, and the forecast
-  "was better than ever" with a larger error *(handbook 9.6; date assumed)*.
+  "was better than ever" with a larger error *(handbook 9.6; date assumed)*. Between the letter and that day,
+  planners set the critical quantities by hand *(assumed)*.
 - **Afterwards.** The step to 120 stores began on 13 September 2027 and the step to 180 on 18 October
-  *(assumed)*. In the quarterly report the team wrote: "Our best figures were our worst weeks"
+  *(assumed)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
+  still against sales and without the note that the readiness review had asked for *(assumed)*. In its own quarterly report the team wrote: "Our best figures were our worst weeks"
   *(handbook 9.6)*.
 
 ## Provenance

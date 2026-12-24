@@ -18,7 +18,7 @@ assumptions:
     why: "The handbook gives the results and not the targets. The target of 15% for the error comes from the AI governance examples."
     status: proposed
   - id: comparison-details
-    value: "Definition of the error; errors in promotion weeks and for new products; errors by product group except three values for the bakery; run times of the options except the 70 minutes; weights, anchors and scores; one week of calculation and four of preparation; 40 new products a month; eight weeks as the limit of a new product"
+    value: "Definition of the error; errors in normal and promotion weeks, their share of 17%, and errors for new products; errors on days 2 and 3 and the share of days per quantile; neural networks tested on bakery goods only; errors by product group except three values for the bakery; run times of the options except the 70 minutes; weights, anchors and scores; one week of calculation and four of preparation; 40 new products a month; eight weeks as the limit of a new product"
     used_in: [tech-eval]
     why: "The handbook gives the errors of 22%, 21%, 18% and 15% and, for the bakery, 22%, 24% and 17%. The other groups were chosen so that their weighted average gives the handbook's totals."
     status: proposed
@@ -28,17 +28,17 @@ assumptions:
     why: "The handbook says that correct data on promotions brought 2.4 points, and the AI governance examples show 17% in September 2026. The cause that connects the two is ours."
     status: proposed
   - id: corrected-comparison
-    value: "25% and 21% for the simple method and the foundation model against estimated demand; 4% as the error of the estimate"
+    value: "The repeated comparison from 8 February to 8 August 2027 with all its values, chosen so that 13% and 16% agree with operation; 4% as the error of the estimate; the comparison with a newer foundation model, missed in 2026 and booked for January 2028"
     used_in: [tech-eval, readiness]
-    why: "The handbook gives the 16% of the chosen method."
+    why: "The handbook gives the 13% and the 16% of the chosen method in operation."
     status: proposed
   - id: money
-    value: "Sales of 150 million euros a year in the goods concerned, the same in every store; purchase price at 60% of the sales price; avoided waste of 240,000 euros in four months and 60 stores; 230,000 euros for two and a half people; 100,000 euros for the last two steps; gain of 0.4 points of waste with the simple method, and its cost"
+    value: "Sales of 150 million euros a year in the goods concerned, the same in every store; purchase price at 60% of the sales price; avoided waste of 240,000 euros in four months and 60 stores; 230,000 euros for two and a half people; 100,000 euros for the last two steps; gain of 0.4 points of waste with the simple method, and its cost; 75,000 and 30,000 euros less in the first year; 20% added to costs; 40,000 euros of avoided waste and 50,000 of lost margin from 1 June to 4 July"
     used_in: [business-case]
     why: "The handbook gives 340,000 euros of lost margin, more than the waste avoided, 520,000 euros of development and 6,000 euros a month. The sales were chosen so that the avoided waste stays below the lost margin."
     status: proposed
   - id: planners-availability
-    value: "94% availability in stores supplied by planners, and in the 60 stores before February 2027; 4% of combinations sold out early there, and 3% after the correction; error of 14% against sales after the correction"
+    value: "94% availability in the 96 stores supplied by planners, in the 48 new stores before February 2027 and with the simple method; 91% in the pilot stores in January 2027; quantities set by hand from 9 June to 4 July 2027 with 92% availability; 4% of combinations sold out early there, and 3% after the correction; error of 14% against sales after the correction"
     used_in: [business-case, readiness]
     why: "The handbook gives 88% and 95% for the stores with the forecast and no comparison."
     status: proposed
@@ -58,7 +58,7 @@ assumptions:
     why: "The handbook names the planners, the team and the store manager."
     status: proposed
   - id: review-details
-    value: "Panel and dates; availability by store; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
+    value: "Panel and dates; availability by store and by region; the day with the simple method on 7 September; the 36 stores left as comparison; the board report without the note; the items, evidence and dates of the checklist; levels of the signals; conditions and the objection; five calls a week; spreadsheets kept in use; no store of the first two steps with store agents"
     used_in: [readiness]
     why: "The handbook gives the corrections and the results after them, and the AI governance examples the 24 stores with agents and their event in May 2027."
     status: proposed

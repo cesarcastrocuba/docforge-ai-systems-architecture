@@ -45,11 +45,11 @@ The committee is asked to continue the introduction of the fresh-food forecast f
 
 You approved this in January. We ask again because that case was wrong. It counted the waste that we avoid and not the sales that we lose. In the first four months, 60 stores avoided waste worth 240,000 euros and lost a margin of 340,000 [@fresh-handbook-9-6] [@fresh-assumptions]. **What we reported in May as the best project of the portfolio had cost us money.**
 
-The cause is known and corrected since 5 July. Waste now stands at 6.0% of sales against 7.8% before, and goods are available in 95% of the opening hours, against 88% in spring [@fresh-handbook-9-6]. The planners' stores reach 94% [@fresh-assumptions].
+The cause is known and corrected since 5 July. Waste now stands at 6.0% of sales against 7.8% before, and goods are available in 95% of the opening hours, against 88% in spring [@fresh-handbook-9-6]. The stores of the planners reach 94% [@fresh-assumptions].
 
-On these figures, the forecast brings about **1.9 million euros a year** in all stores, or 1.6 million after its running cost. Its value over the five years after the start is about 6.9 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain it would still be 5.9 million.
+On these figures, the forecast brings about **1.9 million euros a year** in all stores, or 1.6 million after its running cost. Its value over the five years after the start is about 6.6 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain, 5.5 million would remain.
 
-**One figure can end this:** if availability falls to 92% for two weeks, the stores concerned return to the simple method. At about 91.4%, the lost margin would eat up everything that the forecast brings (@sec-edge).
+**One figure can end this:** if availability falls below 92% for two weeks, the stores concerned return to the simple method. At this level, the forecast is worth no more than one line of arithmetic (@sec-edge).
 
 <!-- standards -->
 
@@ -119,7 +119,7 @@ The goods in the forecast have sales of about 150 million euros a year. They are
 
 : Value of one percentage point in thousand euros [@fresh-assumptions] {#tbl-points}
 
-The six points are the distance between 88% in the stores with the forecast and 94% in the stores of the planners. The same 60 stores also stood at 94% in January, reconstructed from the times of the last sale [@fresh-assumptions].
+The six points are the distance between 88% in the stores with the forecast and 94% in the 96 stores that planners supply. The 24 stores with store agents belong to neither group. The 48 stores that joined in February had also stood at 94% in January, reconstructed from the times of the last sale. **The twelve pilot stores had already fallen to 91% by then** [@fresh-assumptions].
 
 A point of availability is worth less than a point of sales, because the shelf is mostly empty in the evening and some customers take another product. This value is an estimate. The one for waste comes from the ledger.
 
@@ -147,9 +147,13 @@ The cost hardly depends on the number of stores. That is why staying at 60 store
 
 Three planners have moved to other tasks, and the remaining eleven treat the exceptions [@fresh-handbook-9-6]. **We claim no saving for this.** The three still work for us. The eleven found more errors in promotions than fourteen did before, since they have time to look [@fresh-governance-8-3].
 
+In the first year, the benefit is 75,000 euros smaller: the last 60 stores join in the middle of October, and each new store needs about a month. The simple method would start a month later.
+
 <!-- economic-appraisal -->
 
-The simple method is no straw man. It earns 1.3 million with almost no cost, and it is what each store falls back to.
+The appraisal adds 20% to every cost of the three active options, because our first case was too sure of itself. We add nothing for the benefits there. They rest on eight summer weeks in 60 stores, and @sec-edge shows what happens if they turn out smaller.
+
+The simple method is no straw man. It earns 1.2 million with almost no cost, nearly as much as staying at 60 stores, and it is what each store falls back to.
 
 ## Where the case breaks {#sec-edge}
 
@@ -158,8 +162,8 @@ The simple method is no straw man. It earns 1.3 million with almost no cost, and
 | As expected | 1,573 | |
 | Availability only equal to the planners', 94% | 1,318 | Still good |
 | Waste improves by 1.0 point and not by 1.8; availability as the planners' | 598 | Still pays |
-| Availability at 92%, waste as expected | 298 | Limit for the return to the simple method |
-| Availability at **91.4%** | 0 | Nothing is left |
+| Availability at **92%**, waste as expected | 298 | As much as the simple method, 300: limit for the return |
+| Availability at 91.4% | 0 | Nothing is left |
 | As in spring 2027: 88%, with waste at 5.4% | −1,202 | Worse than doing nothing |
 
 : The case under other results, thousand euros a year [@fresh-assumptions] {#tbl-edge}
@@ -183,7 +187,17 @@ Two agreements are inside the company. Merchandising closes the list of promotio
 
 The 100,000 euros pay for training in 120 stores, the connection of their tills and the simulation with the store agents.
 
-**A correction in the accounts.** Finance had confirmed 240,000 euros of avoided waste for February to May. That was right, as a figure about waste. Since July the lost margin of 340,000 euros stands beside it, marked as an estimate. The benefit of the forecast in this period is reported as **minus 100,000 euros**, before running cost [@fresh-assumptions].
+**A correction in the accounts.** Finance had confirmed 240,000 euros of avoided waste for February to May. That was right, as a figure about waste. Since July the lost margin stands beside it, marked as an estimate.
+
+| Period, 60 stores | Avoided waste | Lost margin | Result |
+| :--- | ---: | ---: | ---: |
+| 1 February to 31 May | 240 | −340 | −100 |
+| 1 June to 4 July | 40 | −50 | −10 |
+| **Before the correction** | **280** | **−390** | **−110** |
+
+: The benefit before the correction, thousand euros, without running cost [@fresh-assumptions] {#tbl-accounts}
+
+From 9 June to 4 July, planners set the quantities by hand for the 9% of combinations that had sold out early. This brought availability to 92% within a week and cost the eleven planners almost all their time for exceptions [@fresh-assumptions].
 
 # Management Case {#sec-management_case}
 
@@ -218,4 +232,4 @@ The first two lines are new. In January one person answered for waste, and nobod
 
 : Main risks [@fresh-assumptions] {#tbl-risks}
 
-**What we would do differently.** The pilot had twelve stores with the forecast and 168 without. The comparison we needed was there from the first day. It would have taken an analyst two days, and we asked for it only when the letter had arrived [@fresh-assumptions].
+**What we would do differently.** The pilot had twelve stores with the forecast and 168 without. The comparison we needed was there from the first day, and in January it would have shown 91% against 94%. It would have taken an analyst two days, and we asked for it only when the letter had arrived [@fresh-assumptions].

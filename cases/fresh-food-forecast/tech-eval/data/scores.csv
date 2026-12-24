@@ -1,7 +1,7 @@
 criterion,group,weight,"Same weekday, corrected",Foundation model for time series,Decision trees,"Decision trees, foundation model for new products"
-Error on normal days,Functional Suitability,30,2,3,4,4
+Error in normal weeks,Functional Suitability,30,2,3,4,4
 Error in promotion weeks,Functional Suitability,25,2,2,4,4
-New products,Functional Suitability,10,1,4,2,4
-Cost and run time,Performance Efficiency,10,5,2,4,3
+New products,Functional Suitability,10,1,4,1,4
+Cost and run time,Performance Efficiency,10,5,1,4,3
 Reason for a quantity,Usability,10,5,2,3,3
 Effort to operate,Maintainability,15,5,4,2,2

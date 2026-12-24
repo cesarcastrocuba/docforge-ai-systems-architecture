@@ -90,7 +90,7 @@ relations:
 
 # Review Method {#sec-review_method}
 
-The panel met on 8 and 10 September. It read the results of eight weeks and stood in two bakeries at five in the afternoon. It asked for one night to be repeated from the stored inputs. The six pillars of the Well-Architected Framework give the order. For each measure, the panel asked one additional question: **which failure would also improve it?**
+The panel met on 8 and 10 September. It read the results of eight weeks and stood at two bakery counters at five in the afternoon. On 7 September, it followed the day on which one region ordered by the simple method. It asked for one night to be repeated from the stored inputs. The six pillars of the Well-Architected Framework give the order. For each measure, the panel asked one additional question: **which failure would also improve it?**
 
 | Measure | A failure that improves it | Measure that stands beside it |
 | :--- | :--- | :--- |
@@ -106,7 +106,7 @@ No single line of @tbl-flattering is new to anybody on the panel. In May, we had
 
 ## Results since 5 July {#sec-results}
 
-| | Planners' stores | 60 stores, February to May | 60 stores, 5 July to 29 August |
+| | 96 stores of the planners | 60 stores, February to May | 60 stores, 5 July to 29 August |
 | :--- | ---: | ---: | ---: |
 | Waste, share of sales | 7.8% | 5.4% | **6.0%** |
 | Error against sales | 22% | 13% | 14% |
@@ -116,7 +116,19 @@ No single line of @tbl-flattering is new to anybody on the panel. In May, we had
 
 : Results; the figures of the 60 stores except the second and the last cell of the last column are the handbook's [@fresh-handbook-9-6], the others ours [@fresh-assumptions] {#tbl-results}
 
-Eight weeks in summer are a short time. Strawberries and barbecue meat behave differently from soup vegetables. The step of 13 September therefore keeps 60 stores with the planners as a comparison until 18 October.
+The 24 stores with store agents are in no column, because their agents place orders themselves.
+
+| Region (stores) | Availability | Waste |
+| :--- | ---: | ---: |
+| A (14) | 96% | 5.8% |
+| B (12) | 95% | 6.1% |
+| C (13) | 95% | 5.9% |
+| D (11) | 95% | 6.0% |
+| E (10) | 94% | 6.3% |
+
+: The 60 stores by region, 5 July to 29 August; every region is above the 92% that the business case demands [@fresh-assumptions] {#tbl-regions}
+
+Eight weeks in summer are a short time. Strawberries and barbecue meat behave differently from soup vegetables. After the step of 13 September, 36 stores without forecast and without agents remain with the planners. They are the comparison until 18 October.
 
 ## The stores behind the average {#sec-stores}
 
@@ -135,7 +147,9 @@ In a store that sells three pieces of a product a day, one piece more is a third
 
 <!-- readiness-summary -->
 
-**Reliability** passes with evidence from a real exercise. On Tuesday, 25 May, the forecast was switched off in one region, and only the regional manager knew. After forty minutes a store called. The planners used the values of last week, and nobody had thought of the public holiday on Thursday. The stores had 6% more waste on that day, and the substitute has had a rule for holidays since [@fresh-governance-7-5] [@fresh-assumptions].
+**Reliability** passes with evidence from two real days. On Tuesday, 25 May, the forecast was switched off in one region, and only the regional manager knew. After forty minutes a store called. The planners used the values of last week, and nobody had thought of the public holiday on Thursday. The stores had 6% more waste on that day, and the substitute has had a rule for holidays since [@fresh-governance-7-5] [@fresh-assumptions].
+
+On Tuesday, 7 September, the same region ordered by the simple method on purpose, for the first time with estimated demand. The orders left at 04:35. Availability was 94% and waste 7.2% [@fresh-assumptions]. The substitute costs money and no trust.
 
 **Operational excellence** depends on a contract that has already failed once. In March 2026, merchandising recorded promotions with the day of planning. All checks passed, and the forecast became worse by a third [@fresh-governance-17-2]. Meaning now belongs to the contract. The check of distributions has also proved itself: it found 14 stores with a doubled share of days without bread sales, where a bakery was being renovated [@fresh-handbook-5-4].
 
@@ -145,14 +159,13 @@ In a store that sells three pieces of a product a day, one piece more is a third
 
 <!-- readiness-open-items -->
 
-The panel attaches four conditions:
+The panel attaches three conditions:
 
 1. **PE-03, small stores.** In stores with fewer than five pieces a day for most products, planners set the smallest order. The step of 13 September contains nine such stores, and they start with this rule.
 2. **OE-04, price cuts.** Goods sold out after a price cut must not look like high demand. In May, two store agents built exactly this loop with salmon [@fresh-governance-19-6]. Sales at reduced prices have been marked since June. Whether the new estimate respects the mark is tested in a simulation with six months of data, **before 18 October**. The 24 stores with agents belong to the last step for this reason.
-3. **PE-05, the board's figure.** The quarterly report counts the error against sales, for all fresh goods in all stores, including those that planners supply. It will show an improvement for July to September. The panel asks the AI governance office to add availability and to change the definition from the next quarter on. The two errors must not be compared.
-4. **RE-04, the substitute.** The simple method has been calculated on estimated demand since August and has never supplied a real store in this form. One region runs on it for a day before 30 September.
+3. **PE-05, the board's figure.** The quarterly report counts the error against sales, for all fresh goods in all stores, including those that planners supply. It will show an improvement for July to September, because the calculated quantities have become better in the 120 stores that do not order by them. In our 60 stores, the same figure rose from 13% to 14%. The panel asks the AI governance office for a note in the October report, and for availability beside the error from the next quarter on.
 
-**An objection on the record.** The store manager who had written the letter asked for four more weeks, until autumn goods are on the shelves. The panel did not follow. In 120 stores, planners' quantities cause more waste each week, and no more availability. We answer the objection with the comparison group and with a lower barrier for stopping.
+**An objection on the record.** The store manager who had written the letter asked for four more weeks, until autumn goods are on the shelves. The panel did not follow. In the stores that wait, the planners' quantities cause more waste each week, and no more availability. We answer the objection with the comparison group and with a lower barrier for stopping.
 
 # When a Store Goes Back {#sec-steps}
 
@@ -180,7 +193,7 @@ items:
 
 : Signals and their consequences [@fresh-assumptions] {#tbl-signals}
 
-The 92% is not a round number by accident. At about 91.4%, the margin of lost sales would use up all savings, as the business case calculates.
+The 92% is not a round number by accident. The simple method keeps shelves as full as the planners do, at 94%. At 92%, the forecast loses so much margin that it is worth no more than this method, as the business case calculates.
 
 **Rollback.** One switch per store, region or all. The change takes effect with the next run, and the planners' spreadsheets are kept in use for one product group each week [@fresh-governance-8-3] [@fresh-assumptions].
 
@@ -193,9 +206,9 @@ The 92% is not a round number by accident. At about 91.4%, the margin of lost sa
 | Head of supply chain | Go for 120 stores; 18 October decided on 14 October |
 | Head of store operations | Go; stops a region without asking anybody |
 | Demand planning lead | Go; PE-03 owned |
-| Forecasting team lead | Go; OE-04 and RE-04 owned |
+| Forecasting team lead | Go; OE-04 owned |
 | Finance partner | Go; gain in availability counted by half |
-| AI platform team | Go |
+| AI platform team | Go; rollback shown on 7 September |
 | Store managers | One go; one objection to the date, recorded above |
 
 : Decisions on 10 September 2027 {#tbl-signoff}
