@@ -44,7 +44,7 @@ On 21 December 2026, an employee held a tray of cream cakes and asked the store 
 
 **Nothing had failed.** The record was right, the citation was right, and the model did what it was told. For the system, it was one conversation. For the store, it was two people [@fsk-handbook-7-6].
 
-In four weeks, about 190 answers were built on somebody else's question [@fsk-handbook-7-6]. We know of no harm to health.
+In four weeks, an estimated 190 answers were built on somebody else's question [@fsk-handbook-7-6]. We know of no harm to health.
 
 <!-- postmortem-metrics -->
 
@@ -61,29 +61,30 @@ This review names roles and never people. It does not ask who held the device, a
 | Follow-up questions in four weeks | About 75,000 of 250,000 questions |
 | With more than ten minutes and a new subject in between | 1,725, or 2.3% |
 | Answered with somebody else's context | About 190; between 140 and 260 |
-| Of these, on food safety | 31, counted and not estimated |
+| Of these, on food safety | 28, counted and not estimated |
 | Less strict than the correct rule | 4 |
 | Known harm | None |
 
 : Impact from 23 November to 20 December 2026; share and estimate from the handbook [@fsk-handbook-7-6], the rest assumed [@fsk-assumptions] {#tbl-impact}
 
-**How we arrived at 190.** A script found the follow-up questions with a gap of more than ten minutes. The large model marked those with a new subject. Two people read 300 of the 1,725 with the complete context, and 33 had received the wrong subject. That is 11%, and 11% of 1,725 is 190. We read all 214 suspicious questions on food safety, since an estimate was not enough there [@fsk-assumptions].
+**How we arrived at 190.** A script found the follow-up questions with a gap of more than ten minutes. The large model marked those with a new subject. Two people read 300 of the 1,725 with the complete context, and 33 had received an answer on the earlier subject. That is 11%, and 11% of 1,725 is 190. We read all 196 suspicious questions on food safety, since an estimate was not enough there [@fsk-assumptions].
 
-The number is probably too low. A quick change of hands, two minutes after the last question, is not in it.
+**What we saw and what we concluded.** The traces show a wrong subject. That a second person asked is our inference, since the traces contain no person. One employee who returns after a break with a new question looks the same, and receives the same wrong answer. A quick change of hands, two minutes after the last question, is missing from the number.
 
 **The four answers.** We called the four stores on 23 December. In three, the goods had been thrown away or cooled in time, as the employees remembered it. In the fourth, nobody could remember, and the goods had long been sold. No customer had complained by 15 January [@fsk-assumptions]. We cannot say more than that.
 
-In our scheme for AI incidents, this is class 2, "limited", which corresponds to severity 3 on the cover. The specialist argued for class 3 because of the fourth store. We kept class 2 and treated the topic as if it were class 3: a decision within two hours, and the board informed on the same day.
+In our scheme for AI incidents, this is class 2, "limited", which corresponds to severity 3 on the cover. On 23 December, after the calls, the specialist argued for class 3 because of the fourth store. We kept class 2, because no systematic harm was found, and we did one thing that belongs to class 3: the AI governance board was informed on the same day.
 
 # Contributing Factors {#sec-contributing_factors}
 
 | Factor | What we knew before | Why it did not help |
 | :--- | :--- | :--- |
 | Shared devices | Six per store, up to 14 people a day | It stood in the brief as a reason for having no personal log, and nobody connected it with the history |
-| Signing off | Employees sign in at the start of a shift and hand the device over without signing off | Known to every store manager, and to nobody in the team |
+| Signing off | Employees sign in to the store account at the start of a shift and hand the device over without signing off | Known to every store manager, and to nobody in the team |
 | End of a conversation | Sign-off, or eight hours without a question | Eight hours were the default of the component that we use |
-| Evaluation | 72 cases with follow-up questions | Each was written at a desk by one person |
+| Evaluation | 72 cases with follow-up questions | The first question came from notes on telephone calls; the second was added at a desk by one person |
 | Data catalogue | "Conversation history: until the conversation ends" | Reviewed twice, and nobody asked what ends it |
+| Weekly sample | Two people read 40 answers, and the specialist reads those on food safety | The form shows question, answer and source. The earlier questions were not on it |
 | Reports from stores | Three reports of "this is wrong" since October with the same pattern | Each was closed as a single wrong answer |
 
 : Factors and the information available [@fsk-handbook-7-6] [@fsk-assumptions] {#tbl-factors}
@@ -157,7 +158,7 @@ We had two chances before. Three reports with the same pattern had arrived since
 ## What went well {#sec-went_well}
 
 - The context of the answer could be rebuilt from its trace within two hours.
-- The specialist had the right to close the topic. This made the search for a better solution fast and honest.
+- The specialist had the right to close the topic. The better solution was therefore found within the same meeting.
 - The works council agreed to a longer retention within a day, because the purpose, the end and the person who deletes were named.
 
 ## What went wrong {#sec-went_wrong}
@@ -182,4 +183,4 @@ We had two chances before. Three reports with the same pattern had arrived since
 - Architecture document of the store assistant, version 1.1, and data architecture for food safety, version 1.1.
 - Forty evaluation cases with two people and one device, written with employees of three stores.
 
-**One question remains open.** Four other assistants of the group keep a history. Two of them run on personal devices, one belongs to a customer's session, and one is used at a counter by whoever stands there [@fsk-assumptions]. FS-07 begins with the last one.
+**One question remains open.** Four other assistants of the group keep a history. Two of them run on personal devices, one belongs to a customer's session, and one is used at a counter by whoever stands there [@fsk-assumptions]. For the last one, we did not wait: its history has been switched off since 23 December (FS-11).

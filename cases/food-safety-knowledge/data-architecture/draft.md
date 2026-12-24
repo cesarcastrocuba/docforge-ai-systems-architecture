@@ -51,29 +51,32 @@ The food safety specialist owns the content and has one day a week for it [@fsk-
 
 # Conceptual Model {#sec-conceptual_model}
 
-The centre is the **table record**. It carries one rule and everything needed to understand it alone. Its **approval** names a person and a date. A **manual page** contains tables and prose; prose becomes **rule passages** along the headings. A **citation** in an answer points to one version of a record or a passage. An **evaluation case** names the records that a correct answer must use.
+The centre is the **table record**. It carries one rule and everything needed to understand it alone. An **approval** names a person and a date, and it can be revoked. A **manual page** contains tables and prose; prose becomes **rule passages** along the headings, and the owner approves it with the page. A **citation** in an answer points to one version of a record or a passage. An **expected source** names what a correct answer must use. A case without one expects a refusal.
 
 ```diagram
 type: er-diagram
 id: fig-record-model
 title: "One value and what it needs"
-alt: "A manual page contains table records and rule passages. A table record names one product group and has at most one approval. Citations point to a record or a passage. Evaluation cases expect records."
+alt: "A manual page contains table records and rule passages. A table record names one product group and has no, one or several approvals over time. Citations point to a record or a passage. An evaluation case has no, one or several expected sources, and each points to a record or a passage."
 entities:
-  - {id: page, name: manual_page, attributes: ["PK page_id", "PK version", "valid_from", "valid_to [0..1]"], at: [0, 1]}
+  - {id: page, name: manual_page, attributes: ["PK page_id", "PK version", "owner, language", "approved_at", "valid_from", "valid_to [0..1]"], at: [0, 1]}
   - {id: term, name: product_group, attributes: ["PK group_id", "name", "synonyms per language"], at: [0, 0]}
-  - {id: rec, name: table_record, attributes: ["PK record_id", "PK version", "FK group_id", "process", "limit: at most, at least", "value, unit", "condition [0..1]", "country", "source cell", "valid_from", "valid_to [0..1]"], at: [1, 1]}
-  - {id: appr, name: approval, attributes: ["PK approval_id", "FK record_id, version", "approver", "approved_at", "reason"], at: [1, 0]}
-  - {id: pass, name: rule_passage, attributes: ["PK passage_id", "FK page_id, version", "heading path", "country"], at: [1, 2]}
+  - {id: rec, name: table_record, attributes: ["PK record_id", "PK version", "FK page_id, page version", "FK group_id", "process, country", "limit, value, unit", "condition [0..1]", "source cell", "state", "valid_from", "valid_to [0..1]", "withdrawn_at [0..1]"], at: [1, 1]}
+  - {id: appr, name: approval, attributes: ["PK approval_id", "FK record_id, version", "approver", "approved_at", "revoked_at [0..1]", "reason"], at: [1, 0]}
+  - {id: pass, name: rule_passage, attributes: ["PK passage_id", "FK page_id, version", "heading path", "country, language", "state"], at: [1, 2]}
   - {id: cite, name: citation, attributes: ["PK trace_id, position", "FK record_id [0..1]", "FK passage_id [0..1]", "version"], at: [2, 2]}
-  - {id: ecase, name: evaluation_case, attributes: ["PK case_id", "question", "language", "FK record_ids"], at: [2, 1]}
+  - {id: exp, name: expected_source, attributes: ["PK case_id, position", "FK record_id [0..1]", "FK passage_id [0..1]", "version"], at: [2, 1]}
+  - {id: ecase, name: evaluation_case, attributes: ["PK case_id", "question", "language", "expects refusal"], at: [2, 0]}
 relations:
   - {from: page, to: rec, from_cardinality: one, to_cardinality: zero-or-many, label: contains, identifying: false}
-  - {from: page, to: pass, from_cardinality: one, to_cardinality: zero-or-many, label: is divided into}
+  - {from: page, to: pass, from_cardinality: one, to_cardinality: zero-or-many, label: is divided into, identifying: false}
   - {from: term, to: rec, from_cardinality: one, to_cardinality: zero-or-many, label: is named by, identifying: false}
-  - {from: rec, to: appr, from_cardinality: one, to_cardinality: zero-or-one, label: is approved by}
+  - {from: rec, to: appr, from_cardinality: one, to_cardinality: zero-or-many, label: is approved by, identifying: false}
   - {from: rec, to: cite, from_cardinality: zero-or-one, to_cardinality: zero-or-many, label: supports, identifying: false}
   - {from: pass, to: cite, from_cardinality: zero-or-one, to_cardinality: zero-or-many, label: supports, identifying: false}
-  - {from: rec, to: ecase, from_cardinality: one-or-many, to_cardinality: zero-or-many, label: is expected by, identifying: false}
+  - {from: rec, to: exp, from_cardinality: zero-or-one, to_cardinality: zero-or-many, label: is expected in, identifying: false}
+  - {from: pass, to: exp, from_cardinality: zero-or-one, to_cardinality: zero-or-many, label: is expected in, identifying: false}
+  - {from: ecase, to: exp, from_cardinality: one, to_cardinality: zero-or-many, label: requires}
 ```
 
 A record looks like this:
@@ -96,9 +99,9 @@ A record looks like this:
 
 | Kind of rule | Records |
 | :--- | ---: |
-| Storage temperature | 214 |
-| Holding time | 168 |
-| Storage period | 136 |
+| Storage temperature | 206 |
+| Holding time | 174 |
+| Storage period | 138 |
 | Core temperature | 92 |
 | **Total from 46 tables** | **610** |
 
@@ -115,20 +118,25 @@ type: dataflow
 id: fig-flow
 title: "From the manual to an answer, with a wall before the test"
 orientation: portrait
-alt: "The food safety specialist changes the manual and approves records. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and passages, runs the checks and fills the knowledge index. The answer service reads the index and writes traces. Evaluation reads the evaluation cases and asks the answer service. The publication compares new passages with the evaluation cases and stops if they resemble each other."
+alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and passages, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other."
 elements:
-  - {id: spec, kind: external, label: "Food safety specialist", at: [0, 0]}
-  - {id: conv, kind: process, label: "1. Conversion", at: [0, 1]}
-  - {id: reg, kind: store, label: "D1 Record register", at: [0, 2]}
-  - {id: pub, kind: process, label: "2. Publication", at: [1, 2]}
-  - {id: idx, kind: store, label: "D2 Knowledge index", at: [1, 1]}
-  - {id: ans, kind: process, label: "3. Answer service", at: [1, 0]}
-  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [2, 2]}
-  - {id: eval, kind: process, label: "4. Evaluation", at: [2, 1]}
-  - {id: tr, kind: store, label: "D4 Traces", at: [2, 0]}
+  - {id: emp, kind: external, label: "Store employee", at: [1, 2]}
+  - {id: spec, kind: external, label: "Food safety specialist", at: [0, 1]}
+  - {id: conv, kind: process, label: "1. Conversion", at: [0, 0]}
+  - {id: reg, kind: store, label: "D1 Record register", at: [1, 0]}
+  - {id: pub, kind: process, label: "2. Publication", at: [2, 0]}
+  - {id: idx, kind: store, label: "D2 Knowledge index", at: [2, 1]}
+  - {id: ans, kind: process, label: "3. Answer service", at: [2, 2]}
+  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [3, 0]}
+  - {id: eval, kind: process, label: "4. Evaluation", at: [3, 1]}
+  - {id: tr, kind: store, label: "D4 Traces", at: [3, 2]}
 relations:
   - {from: spec, to: conv, label: "changed page"}
   - {from: conv, to: reg, label: "draft records"}
+  - {from: spec, to: reg, label: "approvals"}
+  - {from: emp, to: ans, label: "question"}
+  - {from: ans, to: emp, label: "answer"}
+  - {from: ans, to: eval, label: "answer"}
   - {from: reg, to: pub, label: "approved records"}
   - {from: pub, to: idx, label: "sentences, passages"}
   - {from: idx, to: ans, label: "five best"}
@@ -140,7 +148,7 @@ relations:
 
 ## Lineage in both directions {#sec-lineage}
 
-**Backwards**, from an answer: trace, citation, version of the record, source cell, approval. **Forwards**, from a value: which answers of the last 30 days used it, and which stores received them? Both questions are queries, and we rehearsed the second one. For one withdrawn record, the list of 41 answers in 23 stores was ready after six minutes [@fsk-assumptions].
+**Backwards**, from an answer: trace, citation, version of the record, source cell, approval. **Forwards**, from a value: which answers of the last 30 days used it, and which stores received them? Both questions are queries, and we rehearsed the second one. The topic is not open yet, so we used test questions under the codes of the twelve pilot stores. For one withdrawn record, the list of 41 answers in nine stores was ready after six minutes [@fsk-assumptions].
 
 There is a limit that belongs to the design. A trace names the store and no person, and it is deleted after 30 days. We can warn a store and never an individual.
 
@@ -148,7 +156,7 @@ There is a limit that belongs to the design. A trace names the store and no pers
 
 The team of the order assistant had added 1,200 confirmed answers to its index. Its test rose from 88% to 97%, and nothing improved for customers. Of its 1,100 test cases, 760 stood in the index with their answers [@fsk-handbook-5-6].
 
-We had the same plan. Store employees confirm answers every day, and the best of them would have become passages. We dropped it, and three rules replace it:
+We had the same plan for the stores [@fsk-assumptions]. Store employees confirm answers every day, and the best of them would have become passages. We dropped it, and three rules replace it:
 
 1. Each data set carries its role as an attribute. The publication accepts only the role "knowledge".
 2. The publication compares each new passage with all evaluation cases. If one resembles a case too closely, it stops, and a person decides.
@@ -171,7 +179,7 @@ The second step is the better one, because the specialist then approves once and
 
 **Names.** Employees ask in their words, and the assistant receives questions in 24 languages. The product database owns the 73 product groups, and our list adds synonyms for each language. "Mince", "ground meat" and "Hackfleisch" lead to the same group. A question that fits two groups receives a question back.
 
-**Contradictions.** If a passage and a record disagree, the record wins and the passage is reported. If two records are valid for the same group, process and country, the publication stops. In the first conversion this happened five times. In all five, the manual itself had contradicted itself on two pages [@fsk-assumptions].
+**Contradictions.** If a passage and a record disagree, the record wins and the passage is reported. If two records are valid for the same group, process, kind of limit, unit, condition and country, the publication stops. Without the kind of limit and the unit in this key, every pair of limits from @sec-conceptual_model would be reported. The first conversion found five such contradictions, and in all five the manual disagreed with itself on two pages [@fsk-assumptions].
 
 # Data Quality {#sec-data_quality}
 
@@ -180,7 +188,7 @@ The routine check of the spring counted documents, passages and characters. All 
 | Dimension | Check | Threshold | If it fails |
 | :--- | :--- | :--- | :--- |
 | Completeness | All fields of a record are filled; every numeric cell of a table has a record or a stated reason | 100% | Publication stops |
-| Accuracy | Second script compares the numbers per table with the manual | No difference | Publication stops |
+| Accuracy | Second script compares each value with its source cell in the manual | No difference | Publication stops |
 | Accuracy | Sentence read and approved by the specialist or a deputy | 100% | Record stays a draft |
 | Understandable alone | 20 random passages per new document; an expert reads the doubtful ones | None unclear | Passages are repaired, and 20 more are drawn |
 | Plausibility | Value within the usual range of its process, for example −30 to 8 degrees for storage | None outside | Specialist confirms or corrects |
@@ -188,13 +196,13 @@ The routine check of the spring counted documents, passages and characters. All 
 
 : Checks at each publication [@fsk-handbook-6-6] [@fsk-assumptions] {#tbl-quality}
 
-The fourth check exists since 10 August. In its first run across all areas, it found **58 damaged passages** that no other check had seen. One was the bonus table for returns [@fsk-handbook-6-6], which twelve pilot stores had been using for five weeks. We told the owners of the topic on the same day, and 31 answers were examined. Four had been wrong, all of them in favour of the customer [@fsk-assumptions].
+The fourth check has existed since 10 August. In its first run across all areas, it found **58 damaged passages** that no other check had seen. One was the bonus table for returns [@fsk-handbook-6-6], which twelve pilot stores had been using for five weeks. We told the owners of the topic on the same day, and examined the 38 answers that the traces of 30 days still showed. Five had been wrong, all of them in favour of the customer [@fsk-assumptions].
 
 The plausibility check would not have helped in May. Seven degrees for minced meat lies within the usual range. A range finds typing errors, and only a person finds a wrong line.
 
 # Metadata {#sec-metadata}
 
-Every record and passage carries owner, version, validity, country, language and source. Three of these are **filters before the search**: country, validity and the state "approved". Similarity knows no dates and no borders [@fsk-handbook-6-1]. A rule that begins on 1 January is found from 1 January, without a run on New Year's Eve.
+Every record and passage carries owner, version, validity, country, language and source. Three of these are **filters before the search**: country, validity and the state "valid". A passage receives this state from the approval of its page, a record from its own. Similarity knows no dates and no borders [@fsk-handbook-6-1]. A rule that begins on 1 January is found from 1 January, without a run on New Year's Eve.
 
 The number of the index state stands in every trace, beside the number of the release. An answer can therefore be repeated with the knowledge of its day.
 
@@ -206,7 +214,9 @@ The content is internal and not secret. **The risk is a wrong value, and the pro
 | :--- | :--- | :--- | :--- | :--- |
 | Food safety specialist, two deputies | Draft, withdraw | Give, revoke | Read | Read own topic |
 | Knowledge architect | Draft | None | Read | Read |
-| Data team | Run the pipeline | None | None | None |
+| Data team | Operate the pipeline, no access to values | None | None | None |
+| Pipeline (own identity) | Read approved, set to withdrawn | Read | Compare only | None |
+| Store assistant team | Read | None | Read | Read, administer |
 | Evaluation lead | Read | None | Write | Read |
 | Answer service | Read approved ones | None | None | Write |
 
@@ -214,7 +224,7 @@ The content is internal and not secret. **The risk is a wrong value, and the pro
 
 Nobody can draft and approve the same record. When the specialist drafts, a deputy approves. Text from outside, such as a supplier's leaflet, never becomes a record without passing through the manual.
 
-Approvals contain names, since the law asks for documents that show how limits are set and applied [@fsk-reg-852]. The names belong to three people who know about it, and the assistant never shows them.
+The law asks for documents and records on critical limits [@fsk-reg-852]. It does not ask for names. We record them by our own choice, because a value with a name is checked more carefully. The three people know about it, and the assistant never shows them.
 
 # Retention and Lifecycle {#sec-retention_and_lifecycle}
 
@@ -222,7 +232,7 @@ Approvals contain names, since the law asks for documents that show how limits a
 type: state-machine
 id: fig-lifecycle
 title: "The life of a record"
-alt: "A record starts as a draft. An approval makes it valid from its date. A changed cell or a report withdraws it. A corrected version starts as a new draft. A record that is replaced expires and is kept for five years."
+alt: "A record starts as a draft. An approval makes it valid from its date. A changed cell or a report withdraws it. A corrected version starts as a new draft. A withdrawn record that is not corrected, or a valid one that is replaced, expires and is kept for five years."
 states:
   - {id: start, kind: start, at: [0, 0]}
   - {id: draft, label: "Draft", at: [0, 1]}
@@ -236,10 +246,11 @@ transitions:
   - {from: valid, to: out, label: "cell changed or error reported"}
   - {from: out, to: draft, label: "corrected"}
   - {from: valid, to: old, label: "replaced"}
+  - {from: out, to: old, label: "not needed"}
   - {from: old, to: end, label: "after five years"}
 ```
 
-**Withdrawal is fast, and return is slow.** A changed cell takes its record out of the search within ten minutes. The new value waits for an approval, on most days for a few hours. In between, the assistant says that this rule is being changed and offers the telephone. A gap is an inconvenience. An old limit may be a danger.
+**Withdrawal is fast, and return is slow.** A changed cell takes its record out of the search within ten minutes. The new value waits for an approval, on most days for a few hours. In between, the assistant says that this rule is being changed and offers the telephone. A change with a future date is the exception: the present value stays valid until that day, and the new one is approved in advance. A gap is an inconvenience. An old limit may be a danger.
 
 A page that contains no tables follows the usual path: within 60 minutes, the new text is in the answers [@fsk-handbook-2-6].
 
@@ -256,4 +267,4 @@ A page that contains no tables follows the usual path: within 60 minutes, the ne
 
 We took contracts, checks and lineage from the data platform. For two other systems, this common part replaced 22 weeks of separate work with 14 [@fsk-handbook-5-6]. Only the conversion of tables is our own.
 
-**Open points.** Records exist for one country group so far, and the values of the others are in work until the topic opens there. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.
+**Open points.** Records exist for one country group so far, and the values of the others are in preparation; the topic stays closed there until they are approved. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.

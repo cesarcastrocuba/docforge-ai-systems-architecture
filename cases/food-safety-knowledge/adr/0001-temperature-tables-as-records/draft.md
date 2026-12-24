@@ -60,12 +60,12 @@ Three options were tested with the same 116 cases between 17 and 30 June, with t
 | :--- | ---: | ---: | :--- |
 | As in May, for comparison | 76 (66%) | 7 | Lost headings |
 | Larger model, more passages | 86 (74%) | 5 | Six times the cost, and the headings are still missing |
-| Tables as images | 102 (88%) | 2 | Slow, and a citation can only name the page |
+| Tables as images | 102 (88%) | 2 | 4.6 seconds until the first words, and a citation can only name the page |
 | **Tables as records** | **114 (98%)** | **0** | **Two refusals, no wrong answer** |
 
-: Results with 116 cases; shares and reasons from the handbook [@fsk-handbook-6-6], dangerous answers and the first line assumed [@fsk-assumptions] {#tbl-results}
+: Results with 116 cases; shares and reasons from the handbook [@fsk-handbook-6-6], dangerous answers, seconds and the first line assumed [@fsk-assumptions] {#tbl-results}
 
-The numbers are small, and we say what they can bear. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. The distance to the second-best option is far larger than this range. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
+The numbers are small, and we say what they can bear. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
 
 **The test was not entirely fair, and it favoured the winner.** For the records, we converted only the 27 tables that the 116 cases need, by hand and with great care [@fsk-assumptions]. The run is repeated when all 46 are converted by the normal process.
 
@@ -98,7 +98,7 @@ items:
 Four checks run at each publication [@fsk-assumptions]:
 
 1. Each record has product, process, value, unit, kind of limit, source cell and approver. One empty field stops the publication.
-2. A second script reads the numbers of the manual's tables and compares them with the records. The counts and the sums per table must agree.
+2. A second script reads the numbers of the manual's tables and compares them with the records. The comparison goes cell by cell, with the address of the source. A sum would not notice two exchanged rows.
 3. The 116 cases run. One dangerous answer, or fewer than 113 correct ones, keeps the topic closed.
 4. For each new document, 20 passages are drawn at random, and a model answers one question: "Can this be understood without the rest?" An expert reads those with doubts [@fsk-handbook-6-6].
 
@@ -115,7 +115,7 @@ Four checks run at each publication [@fsk-assumptions]:
 
 - Good, because the table stays as the specialist drew it, with its headings.
 - Good, because a changed page needs no conversion.
-- Bad, because the answers come too slowly for a cold room.
+- Bad, because the first words need 4.6 seconds, and three are allowed [@fsk-assumptions].
 - Bad, because the citation is imprecise, and code cannot compare a value with a picture.
 
 ## Repeat the headings in each part of a divided table {#sec-option-headings}
@@ -135,8 +135,10 @@ Four checks run at each publication [@fsk-assumptions]:
 
 # More Information {#sec-more}
 
-The specialist's veto on the third option is recorded here because it was no result of a test. Their reason: "I can sign a sentence. I cannot sign a table that somebody else cuts."
+The specialist's veto on the third option is recorded here because it did not result from a test. Their reason: "I can sign a sentence. I cannot sign a table that somebody else cuts."
 
 **Note added on 4 August 2026.** The conversion ended on 31 July with 610 records from 46 tables. The run of 3 August repeated the result: 114 correct answers and two refusals. The right passage was among the first five in 99% of the cases, up from 68% [@fsk-handbook-6-6] [@fsk-assumptions].
+
+**Note added on 28 August 2026.** The larger sample is complete: 392 of 400 answers were correct and none was dangerous. The topic may open on 31 August [@fsk-assumptions].
 
 We would decide again if a model reads tables from images as reliably and as fast as records, if more than a tenth of the rules no longer fit the fields, or if the food safety manual moves to a system that delivers structured values itself. The data architecture of this case describes the record, its owner and its versions.

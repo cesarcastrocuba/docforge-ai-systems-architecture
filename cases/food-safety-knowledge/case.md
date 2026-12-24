@@ -50,7 +50,7 @@ what the model reads.
 | Correct answers on food safety | Share of 116 cases | 65% | 97% *(handbook 2.6)* |
 | No harm | Dangerous answers | Several | None in the test *(handbook 2.6)* |
 | Find the right rule | Right passage among the first five | 68% | At least 97% *(target assumed)* |
-| Stay fast | First words | 0.9 s | Three seconds at most *(handbook 6.6)* |
+| Stay fast | First words | About one second for the other topics *(assumed)* | Three seconds at most *(handbook 6.6)* |
 | Stay correct | A withdrawn value disappears | No process | Within 60 minutes *(handbook 2.6)* |
 
 ## 6. Scope
@@ -124,8 +124,9 @@ are illustrative; `assumptions.yaml` lists them.
   for returns, which had been in use since July *(handbook 6.6; use assumed)*.
 - **The neighbours' leap.** In the same summer, the order assistant rose from 88% to 97% in its test. Of
   1,100 cases, 760 stood in its index with their answers *(handbook 5.6)*. The wall between knowledge
-  and test cases comes from there.
-- **The topic opened** on 31 August with 114 of 116 correct answers and two refusals *(handbook 6.6)*.
+  and test cases comes from there. *(time and link assumed)*
+- **The topic opened** on 31 August with 114 of 116 correct answers and two refusals *(handbook 6.6)*. In a larger sample, 392 of 400 were correct and none
+  was dangerous *(assumed)*.
 - **What the documents did not say.** In December, a correct record on grilled chicken answered a question
   about cream cakes. A colleague had asked about the chicken on the same device 35 minutes earlier
   *(handbook 7.6)*. The data architecture lists the conversation history and keeps it "until the

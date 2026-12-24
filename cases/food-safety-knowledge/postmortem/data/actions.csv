@@ -6,6 +6,8 @@ FS-04,"Display the completed question above the answer; verified with employees 
 FS-05,"Add the 40 cases of two people to the evaluation, with an owner; verified by a release that fails without them",detect,p1,Evaluation lead,2027-01-22,open,ASK-315
 FS-06,"Count follow-up questions with a gap and a new subject every week, without persons; verified with the extract of December",detect,p1,Store assistant team,2027-01-29,open,ASK-316
 FS-07,"Add the question ""Who might be holding the device?"" to the template for context budgets; verified by its use in two further systems",process,p1,Enterprise AI architect,2027-01-29,open,ASK-317
-FS-08,"Give every entry of a data catalogue an event that ends it, in place of a phrase; verified by a review of the five assistants",process,p1,Knowledge architect,2027-02-26,open,ASK-318
+FS-08,"Give every entry of a data catalogue an event that ends it, in place of a phrase; verified by a review of all five assistants",process,p1,Knowledge architect,2027-02-26,open,ASK-318
 FS-09,"Read reports of ""this is wrong"" together once a week and look for patterns; verified with the three reports of autumn",detect,p2,Store operations,2027-01-22,open,ASK-319
+FS-11,"Switch off the history of the counter assistant until its end of a conversation has been designed; verified by two people asking in turn",mitigate,p0,AI platform team,2026-12-23,done,ASK-310
+FS-12,"Show the earlier questions in the form of the weekly sample; verified by placing three known cases in the sample",detect,p1,Evaluation lead,2027-01-22,open,ASK-321
 FS-10,Delete the extract of four weeks and confirm it to the works council,process,p1,Data protection officer,2027-01-29,open,ASK-320

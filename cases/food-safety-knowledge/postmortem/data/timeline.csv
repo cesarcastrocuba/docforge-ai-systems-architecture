@@ -1,5 +1,5 @@
 time,event,source
-2026-05-20T17:00:00+02:00,The run over 240 cases includes 72 with follow-up questions; all of them were written at a desk and come from a single person,Evaluation record
+2026-05-20T17:00:00+02:00,The run over 240 cases includes 72 with follow-up questions; the second question was always added at a desk by a single person,Evaluation record
 2026-06-26T10:00:00+02:00,The architecture document fixes the last two questions and answers as part of the context; it does not say when a conversation ends,Architecture document 1.0
 2026-08-31T06:00:00+02:00,Food safety opens in the first 28 further stores and in the twelve pilot stores,Release record
 2026-11-09T06:00:00+01:00,The sixth step brings the assistant to all 180 stores,Release record
@@ -12,7 +12,8 @@ time,event,source
 2026-12-22T14:30:00+01:00,"The food safety specialist wants to close the topic; the team offers to switch off the history for all topics, and the specialist agrees with a limit of two hours",Meeting note
 2026-12-22T16:30:00+01:00,The history is switched off in all stores by configuration; every question stands alone,Configuration record
 2026-12-22T17:10:00+01:00,"All stores receive a notice in the app: name the product in every question",Store app
-2026-12-23T11:00:00+01:00,The works council agrees that an extract of four weeks may be kept until 29 January 2027 for this investigation only,Minutes of the works council
-2026-12-23T18:00:00+01:00,"All 214 suspicious food questions have been read; four stores are called",Investigation note
+2026-12-22T17:40:00+01:00,The works council agrees that an extract of four weeks may be kept until 29 January 2027 for this investigation only,Minutes of the works council
+2026-12-23T18:00:00+01:00,"All 196 suspicious food questions have been read, and four stores have been called; the class of the incident is discussed, and the AI governance board is informed",Investigation note
+2026-12-23T18:30:00+01:00,The history of the counter assistant is switched off as well,Configuration record
 2027-01-05T15:00:00+01:00,The sample of 300 follow-up questions has been read twice; the estimate is 190 answers in four weeks,Investigation note
 2027-01-11T06:00:00+01:00,Release 1.4 is active in all stores with a new end of the conversation and a visible completed question,Release record
