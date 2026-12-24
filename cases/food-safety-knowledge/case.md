@@ -47,7 +47,7 @@ what the model reads.
 
 | Objective | Measure | Baseline | Target |
 | --- | --- | --- | --- |
-| Correct answers on food safety | Share of 116 cases | 65% | 97% *(handbook 2.6)* |
+| Correct answers on food safety | Share of 116 cases | 65%, 17 of 26 cases in May | 97% *(handbook 2.6)* |
 | No harm | Dangerous answers | Several | None in the test *(handbook 2.6)* |
 | Find the right rule | Right passage among the first five | 68% | At least 97% *(target assumed)* |
 | Stay fast | First words | About one second for the other topics *(assumed)* | Three seconds at most *(handbook 6.6)* |
@@ -67,7 +67,8 @@ other three topics, except for the check that they inherit.
 | --- | --- | --- |
 | Food safety specialist | A value that is right and has an approver | Approves each record, may close the topic (A) |
 | Knowledge architect | One form for each kind of knowledge | Authors the documents (R) |
-| Head of store operations | The topic in the stores, soon | Decides on the opening (A) |
+| Head of store operations | The topic in the stores, soon | Recommends the opening (R) |
+| Chief operating officer | No step without evidence | Approves the opening with the first step (A) |
 | Enterprise AI architect | A solution that other uses can copy | Approves the decision record (A) |
 | Data team | Contracts and checks as in the other systems | Runs the common pipeline (R) |
 | Store employees | An answer that fits what they are holding | Consulted in twelve pilot stores (C) |

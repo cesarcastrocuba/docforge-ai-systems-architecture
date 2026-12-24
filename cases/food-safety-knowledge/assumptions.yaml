@@ -8,7 +8,7 @@ assumptions:
     why: "The handbook gives durations and intervals. The dates follow the case on the store assistant and the six steps of the governance examples."
     status: proposed
   - id: test-of-options
-    value: "76 of 116 correct as in May; 7, 5, 2 and 0 dangerous answers; medium model wherever possible; 27 tables converted by hand for the test; 4.6 seconds until the first words with images; interval of 81% to 93% for 102 of 116; interval of 94% to more than 99% for 114 of 116 (Wilson, 95%); upper limit of 2.6% for zero in 116 (one-sided 95%)"
+    value: "76 of 116 correct as in May; 7, 5, 2 and 0 dangerous answers; medium model wherever possible; 27 tables converted by hand for the test; first words after 1.4, 2.9, 4.6 and 1.4 seconds and 1.6, 9.6, 3.2 and 1.6 cents a question; interval of 81% to 93% for 102 of 116; interval of 94% to more than 99% for 114 of 116 (Wilson, 95%); upper limit of 2.6% for zero in 116 (one-sided 95%)"
     used_in: [adr]
     why: "The handbook gives the shares of 74%, 88% and 98%. The counts agree with them after rounding."
     status: proposed
@@ -58,7 +58,7 @@ assumptions:
     why: "The handbook gives 60 minutes for a changed rule in general."
     status: proposed
   - id: extent-of-the-incident
-    value: "250,000 questions in four weeks; sample of 300 with 33 wrong contexts (11%; 7.9% to 15.0%); 196 food questions read, 28 with the earlier subject, four less strict; four calls to stores"
+    value: "250,000 questions in four weeks; sample of 300 with 33 wrong contexts (11%; 7.9% to 15.0%); 990 questions on food safety a day (11% of 9,000); 196 food questions read, 28 with the earlier subject, four less strict; four calls to stores"
     used_in: [postmortem]
     why: "The handbook gives 30% follow-up questions, 2.3% of them suspicious, and an estimate of 190. The sample shows one way to such an estimate."
     status: proposed

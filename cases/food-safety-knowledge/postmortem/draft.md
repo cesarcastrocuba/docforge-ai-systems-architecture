@@ -44,7 +44,7 @@ On 21 December 2026, an employee held a tray of cream cakes and asked the store 
 
 **Nothing had failed.** The record was right, the citation was right, and the model did what it was told. For the system, it was one conversation. For the store, it was two people [@fsk-handbook-7-6].
 
-In four weeks, an estimated 190 answers were built on somebody else's question [@fsk-handbook-7-6]. We know of no harm to health.
+In four weeks, an estimated 190 answers were built on somebody else's question [@fsk-handbook-7-6]. We know of no harm to health. The reported answer and those of 21 and 22 December are not in this number, since the evaluation ends on 20 December.
 
 <!-- postmortem-metrics -->
 
@@ -61,7 +61,7 @@ This review names roles and never people. It does not ask who held the device, a
 | Follow-up questions in four weeks | About 75,000 of 250,000 questions |
 | With more than ten minutes and a new subject in between | 1,725, or 2.3% |
 | Answered with somebody else's context | About 190; between 140 and 260 |
-| Of these, on food safety | 28, counted and not estimated |
+| Of these, on food safety | At least 28, counted and not estimated |
 | Less strict than the correct rule | 4 |
 | Known harm | None |
 
@@ -69,7 +69,7 @@ This review names roles and never people. It does not ask who held the device, a
 
 **How we arrived at 190.** A script found the follow-up questions with a gap of more than ten minutes. The large model marked those with a new subject. Two people read 300 of the 1,725 with the complete context, and 33 had received an answer on the earlier subject. That is 11%, and 11% of 1,725 is 190. We read all 196 suspicious questions on food safety, since an estimate was not enough there [@fsk-assumptions].
 
-**What we saw and what we concluded.** The traces show a wrong subject. That a second person asked is our inference, since the traces contain no person. One employee who returns after a break with a new question looks the same, and receives the same wrong answer. A quick change of hands, two minutes after the last question, is missing from the number.
+**What we saw and what we concluded.** The traces show a wrong subject. That a second person asked is our inference, since the traces contain no person. One employee who returns after a break with a new question looks the same, and receives the same wrong answer. The number is a lower limit. A quick change of hands after two minutes is not in it. Nor are most questions that name no product, like the reported one, because no trace can show what the person meant.
 
 **The four answers.** We called the four stores on 23 December. In three, the goods had been thrown away or cooled in time, as the employees remembered it. In the fourth, nobody could remember, and the goods had long been sold. No customer had complained by 15 January [@fsk-assumptions]. We cannot say more than that.
 

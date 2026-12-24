@@ -52,18 +52,20 @@ The manual has 118 pages and 46 tables. The error existed in 31 of them [@fsk-ha
 
 Chosen option: "Tables as records with generated sentences", because it is the only tested option that reaches the threshold, and because it gives each value an address, a unit and an approver.
 
-Each cell that carries a rule becomes a record. A template, and no model, turns the record into a sentence: "Fresh poultry, storage in the cold room: at most 4 degrees Celsius." The search works with these sentences. The answer shows the value from the record [@fsk-handbook-6-6]. Rules in prose remain passages along their headings.
+Each cell that carries a rule becomes a record. A template, and no model, turns the record into a sentence: "Fresh poultry, storage in the cold room: at most 4 degrees Celsius." The search works with these sentences. The answer shows the value from the record [@fsk-handbook-6-6]. Rules in prose remain passages, split at their headings.
 
 Three options were tested with the same 116 cases between 17 and 30 June, with the medium model wherever the option allowed it.
 
-| Option | Correct | Dangerous | What decided |
-| :--- | ---: | ---: | :--- |
-| As in May, for comparison | 76 (66%) | 7 | Lost headings |
-| Larger model, more passages | 86 (74%) | 5 | Six times the cost, and the headings are still missing |
-| Tables as images | 102 (88%) | 2 | 4.6 seconds until the first words, and a citation can only name the page |
-| **Tables as records** | **114 (98%)** | **0** | **Two refusals, no wrong answer** |
+| Option | Correct | Dangerous | First words | Cents | What decided |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| As in May, for comparison | 76 (66%) | 7 | 1.4 s | 1.6 | Lost headings |
+| Larger model, more passages | 86 (74%) | 5 | 2.9 s | 9.6 | The headings are still missing |
+| Tables as images | 102 (88%) | 2 | 4.6 s | 3.2 | Too slow, and a citation can only name the page |
+| **Tables as records** | **114 (98%)** | **0** | **1.4 s** | **1.6** | **Two refusals, no wrong answer** |
 
-: Results with 116 cases; shares and reasons from the handbook [@fsk-handbook-6-6], dangerous answers, seconds and the first line assumed [@fsk-assumptions] {#tbl-results}
+: Results with 116 cases; shares and reasons from the handbook [@fsk-handbook-6-6], the first line, dangerous answers, seconds and cents assumed [@fsk-assumptions] {#tbl-results}
+
+"Correct" is out of 116, and the cents are the cost of one question.
 
 The numbers are small, and we say what they can bear. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
 
@@ -129,7 +131,7 @@ Four checks run at each publication [@fsk-assumptions]:
 ## Tables as records with generated sentences {#sec-option-records}
 
 - Good, because it reaches 98% with the model that is planned anyway.
-- Good, because the specialist checks 610 short sentences, which is work that can be interrupted.
+- Good, because the specialist checks several hundred short sentences, which is work that can be interrupted.
 - Bad, because the conversion must be repeated for every new or changed table.
 - Bad, because a wrong record would be wrong everywhere, at once and with a citation. The approval carries more weight than before.
 

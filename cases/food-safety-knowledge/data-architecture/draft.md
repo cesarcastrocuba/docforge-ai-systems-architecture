@@ -59,9 +59,9 @@ id: fig-record-model
 title: "One value and what it needs"
 alt: "A manual page contains table records and rule passages. A table record names one product group and has no, one or several approvals over time. Citations point to a record or a passage. An evaluation case has no, one or several expected sources, and each points to a record or a passage."
 entities:
-  - {id: page, name: manual_page, attributes: ["PK page_id", "PK version", "owner, language", "approved_at", "valid_from", "valid_to [0..1]"], at: [0, 1]}
+  - {id: page, name: manual_page, attributes: ["PK page_id", "PK version", "owner, language", "approver, approved_at", "valid_from", "valid_to [0..1]"], at: [0, 1]}
   - {id: term, name: product_group, attributes: ["PK group_id", "name", "synonyms per language"], at: [0, 0]}
-  - {id: rec, name: table_record, attributes: ["PK record_id", "PK version", "FK page_id, page version", "FK group_id", "process, country", "limit, value, unit", "condition [0..1]", "source cell", "state", "valid_from", "valid_to [0..1]", "withdrawn_at [0..1]"], at: [1, 1]}
+  - {id: rec, name: table_record, attributes: ["PK record_id", "PK version", "FK page_id, page version", "FK group_id", "process, country", "limit, value, unit", "condition [0..1]", "source cell", "state", "valid from, to [0..1]", "withdrawn_at [0..1]", "sentence (generated)"], at: [1, 1]}
   - {id: appr, name: approval, attributes: ["PK approval_id", "FK record_id, version", "approver", "approved_at", "revoked_at [0..1]", "reason"], at: [1, 0]}
   - {id: pass, name: rule_passage, attributes: ["PK passage_id", "FK page_id, version", "heading path", "country, language", "state"], at: [1, 2]}
   - {id: cite, name: citation, attributes: ["PK trace_id, position", "FK record_id [0..1]", "FK passage_id [0..1]", "version"], at: [2, 2]}
@@ -118,20 +118,23 @@ type: dataflow
 id: fig-flow
 title: "From the manual to an answer, with a wall before the test"
 orientation: portrait
-alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and passages, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other."
+alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and the prose of the manual, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other."
 elements:
-  - {id: emp, kind: external, label: "Store employee", at: [1, 2]}
-  - {id: spec, kind: external, label: "Food safety specialist", at: [0, 1]}
-  - {id: conv, kind: process, label: "1. Conversion", at: [0, 0]}
-  - {id: reg, kind: store, label: "D1 Record register", at: [1, 0]}
-  - {id: pub, kind: process, label: "2. Publication", at: [2, 0]}
+  - {id: emp, kind: external, label: "Store employee", at: [1, 0]}
+  - {id: spec, kind: external, label: "Food safety specialist", at: [0, 0]}
+  - {id: man, kind: store, label: "D0 Food safety manual", at: [0, 1]}
+  - {id: conv, kind: process, label: "1. Conversion", at: [0, 2]}
+  - {id: reg, kind: store, label: "D1 Record register", at: [1, 2]}
+  - {id: pub, kind: process, label: "2. Publication", at: [1, 1]}
   - {id: idx, kind: store, label: "D2 Knowledge index", at: [2, 1]}
-  - {id: ans, kind: process, label: "3. Answer service", at: [2, 2]}
-  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [3, 0]}
+  - {id: ans, kind: process, label: "3. Answer service", at: [2, 0]}
+  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [2, 2]}
   - {id: eval, kind: process, label: "4. Evaluation", at: [3, 1]}
-  - {id: tr, kind: store, label: "D4 Traces", at: [3, 2]}
+  - {id: tr, kind: store, label: "D4 Traces", at: [3, 0]}
 relations:
-  - {from: spec, to: conv, label: "changed page"}
+  - {from: spec, to: man, label: "changed page"}
+  - {from: man, to: conv, label: "tables"}
+  - {from: man, to: pub, label: "prose"}
   - {from: conv, to: reg, label: "draft records"}
   - {from: spec, to: reg, label: "approvals"}
   - {from: emp, to: ans, label: "question"}
@@ -175,9 +178,9 @@ A record and its case may use the same words, since both speak about poultry in 
 
 : Master per period [@fsk-assumptions] {#tbl-master}
 
-The second step is the better one, because the specialist then approves once and in one place. It was not possible before the opening. The manual is printed for inspections, and its layout needs a template.
+The second step is the better one, because the specialist then approves once and in one place. It has a price. The script that compares records with the manual would then compare the register with its own output and always agree. From that day it only tests the generation, and a new control takes its place: a second person approves each new or changed value against the origin of the limit, which is a law, a supplier's specification or a measurement of our own. The step was not possible before the opening. The manual is printed for inspections, and its layout needs a template.
 
-**Names.** Employees ask in their words, and the assistant receives questions in 24 languages. The product database owns the 73 product groups, and our list adds synonyms for each language. "Mince", "ground meat" and "Hackfleisch" lead to the same group. A question that fits two groups receives a question back.
+**Names.** Employees ask in their words, and the assistant receives questions in 24 languages. The product database owns the 73 product groups, and our list adds synonyms for each language. "Mince", "ground meat" and "Hackfleisch" lead to the same group. A question that fits two groups is answered with a clarifying question.
 
 **Contradictions.** If a passage and a record disagree, the record wins and the passage is reported. If two records are valid for the same group, process, kind of limit, unit, condition and country, the publication stops. Without the kind of limit and the unit in this key, every pair of limits from @sec-conceptual_model would be reported. The first conversion found five such contradictions, and in all five the manual disagreed with itself on two pages [@fsk-assumptions].
 
@@ -187,8 +190,8 @@ The routine check of the spring counted documents, passages and characters. All 
 
 | Dimension | Check | Threshold | If it fails |
 | :--- | :--- | :--- | :--- |
-| Completeness | All fields of a record are filled; every numeric cell of a table has a record or a stated reason | 100% | Publication stops |
-| Accuracy | Second script compares each value with its source cell in the manual | No difference | Publication stops |
+| Completeness | All mandatory fields of a record are filled; every numeric cell of a table has a record or a stated reason | 100% | Publication stops |
+| Accuracy | Second script compares each value with its source cell in the manual (from October: second approval against the origin of the limit) | No difference | Publication stops |
 | Accuracy | Sentence read and approved by the specialist or a deputy | 100% | Record stays a draft |
 | Understandable alone | 20 random passages per new document; an expert reads the doubtful ones | None unclear | Passages are repaired, and 20 more are drawn |
 | Plausibility | Value within the usual range of its process, for example −30 to 8 degrees for storage | None outside | Specialist confirms or corrects |
@@ -215,8 +218,8 @@ The content is internal and not secret. **The risk is a wrong value, and the pro
 | Food safety specialist, two deputies | Draft, withdraw | Give, revoke | Read | Read own topic |
 | Knowledge architect | Draft | None | Read | Read |
 | Data team | Operate the pipeline, no access to values | None | None | None |
-| Pipeline (own identity) | Read approved, set to withdrawn | Read | Compare only | None |
-| Store assistant team | Read | None | Read | Read, administer |
+| Pipeline (own identity) | Write drafts, read approved, set to withdrawn | Read | Compare only | None |
+| Store assistant team | Read | None | Propose | Read, administer |
 | Evaluation lead | Read | None | Write | Read |
 | Answer service | Read approved ones | None | None | Write |
 
@@ -259,7 +262,7 @@ A page that contains no tables follows the usual path: within 60 minutes, the ne
 | Partner | Contract | If it is broken |
 | :--- | :--- | :--- |
 | Food safety manual | Event for each changed page; tables with a heading row; two weeks' notice before a new layout | Topic keeps the last approved state for one day, then closes |
-| Product database | Product groups each night until 04:30; notice before a group is divided | Synonyms of the previous day |
+| Product database | Product groups each night by 04:30; notice before a group is divided | Synonyms of the previous day |
 | Common data platform | Checks, lineage and contracts as for the other AI systems | Publication waits |
 | Evaluation service | Cases by topic and language, in versions | Publication waits |
 
