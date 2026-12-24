@@ -35,6 +35,8 @@ How can the assistant answer frequent questions without a model, if two question
 
 <!-- standards -->
 
+"Without a model" means here: without the main model, which reads sources and writes the answer. A small model that classifies the question runs in every case.
+
 # Decision Drivers {#sec-drivers}
 
 - The first word within two seconds in 95% of cases, for all questions together.

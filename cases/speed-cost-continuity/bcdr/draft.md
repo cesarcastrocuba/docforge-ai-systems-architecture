@@ -53,7 +53,7 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 **The tolerance of four hours comes from people.** In four hours of a busy afternoon, about 900 customers bring a return. If employees took all of them, 60 would be needed [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
-The interface to the order system bears this hour: 500 returns with 1.4 calls each are 700, and its limit is 800. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
+**The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
 
 A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
 
@@ -137,7 +137,7 @@ items:
 
 # Recovery Procedures {#sec-recovery_procedures}
 
-**Level 2, automatic.** The gateway observes errors and response time in windows of one minute. If the threshold is exceeded twice, it switches within 40 seconds [@scc-handbook-19-6]. A recovery time of two minutes would not hold with two full windows, so the windows overlap and begin every 20 seconds [@scc-assumptions].
+**Level 2, automatic.** The gateway observes errors and response time in windows of one minute. If the threshold is exceeded twice, it switches within 40 seconds [@scc-handbook-19-6]. The general plan of 2026 still knew three minutes until the alarm and nine for the switch. The new rule has applied to all critical uses since June 2027 [@scc-assumptions]. A recovery time of two minutes would not hold with two full windows, so the windows overlap and begin every 20 seconds [@scc-assumptions].
 
 1. The gateway sends new and running conversations to the second model.
 2. The adapter gives it the history. The customer notices a pause of a few seconds.
@@ -195,21 +195,23 @@ Three events tell the story of this plan:
 
 **Why the first exercise found nothing.** It asked whether answers came, and they came. It took place at six in the morning, when nobody was in the middle of a conversation. The 600 cases had assessed texts, and the texts were excellent. Afterwards the risk register changed from red to green. We had tested the switch and written down that the service was safe.
 
-**26 October.** The exercise lasted an hour in the afternoon. At the end, two employees counted 217 returns and 217 labels [@scc-handbook-19-6]. Five customers of the 148 in progress gave up, about as many as in an hour without an exercise.
+**26 October.** The exercise lasted an hour in the afternoon. At the end, two employees counted 217 returns and 217 labels [@scc-handbook-19-6]. Five customers of the 148 in progress gave up, about as many as in an hour without an exercise. The 43 difficult cases of the hour were followed to their decision, and the last one came on 28 October. The frame and the history worked in their first zone the whole time. Their second zone was not tried, and both are therefore "partial".
 
 **19 October, the form.** Forty employees played customers and registered 60 returns. All 47 simple ones received their label. Of the 13 difficult ones, two were promised a decision on a Sunday. No real customer has used the form yet, so the result is "partial".
 
-**Why the entry is yellow and not green.** Three things are open:
+**Why the entry is yellow and not green.** Five things are open:
 
 | Open | What we do | Owner | Date |
 | :--- | :--- | :--- | :--- |
 | The quota of the second model covers 300 returns an hour, and the week after Christmas needs 500 | Quota for 650 ordered; load test with the full volume | AI platform team | 10 November 2027 |
+| The interface to the order system allows 800 calls an hour, and the peak needs 950 | Limit raised to 1,000, of which 750 are reserved for returns; same load test | Order services team | 10 November 2027 |
+| The second zone of the frame and of the history has not been tried | Switch in the afternoon, with the count of returns and labels | AI platform team | 4 November 2027 |
 | The form has not met customers | One hour for 10% of customers, on a quiet morning | Solution architect | 9 November 2027 |
 | The loss of a whole cloud region has not been tried with this service | Part of the yearly exercise with all critical uses | AI platform team | March 2028 |
 
 : Open items [@scc-assumptions] {#tbl-open}
 
-The first two must be finished before the freeze in the middle of November. If the quota does not come, the overflow rule applies: the second model takes about 270 returns in the busiest hour and the form the other 230.
+The first four must be finished before the freeze in the middle of November. If the quota does not come, the overflow rule applies: the second model takes about 270 returns in the busiest hour and the form the other 230.
 
 # Maintenance and Review {#sec-maintenance_and_review}
 

@@ -79,7 +79,7 @@ Most of the cost had been caused by reading. Each turn of a conversation sent th
 | Search and ranking | 1.3 | 0.9 | No search when the order is known |
 | Rewriting and classification | 1.0 | 0.6 | Small model |
 | Tools, traces, evaluation | 1.8 | 1.7 | Hardly anything |
-| **Sum in October 2026** | **14.0** | **7.2** | |
+| **Average of January 2027** | **14.0** | **7.2** | |
 | Limits and alert since March 2027 | | 0.2 | @tbl-limits |
 | **Today** | | **7.4** | |
 
@@ -87,7 +87,7 @@ Most of the cost had been caused by reading. Each turn of a conversation sent th
 
 The model for the answers is the same as before. The team first removed what nobody needed and only then asked whether a smaller model would do. For the checks and for rewriting and classification it does.
 
-**The new agent for difficult cases,** such as lost parcels, is included in the 7.4 cents with about 0.4. The 14.0, 5.8 and 11.9 cents were measured or tested before it existed. The other designs would need it too, so the comparison is a little unfair to the revised process. A run of the agent may cost 60 cents. It is the only part of the assistant that can start itself again.
+**The new agent for difficult cases,** such as lost parcels, has worked since November and is included in the 7.4 cents with about 0.4, mostly in reading and tools. The 14.0, 5.8 and 11.9 cents were measured or tested before it existed. The other designs would need it too, so the comparison is a little unfair to the revised process. A run of the agent may cost 60 cents. It is the only part of the assistant that can start itself again.
 
 # Scenarios Compared {#sec-scenarios_compared}
 
@@ -179,19 +179,20 @@ The hourly alert has come twice. The first time, a new version sent pictures twi
 | Models and search cost twice as much | **688** | 634 | 603 | 626 |
 | Models and search cost half as much | **748** | 681 | 717 | 723 |
 | The small model solves as many as the old process, 46% | 728 | 716 | 679 | 690 |
+| Small model for the answers inside the revised process, 44% solved | | 693 | | |
 | A February in every month, no limit for the case | **588** | | | |
 
 : Sensitivity [@scc-assumptions] {#tbl-sensitivity}
 
-The revised process stays first in every line, and only the second place changes. The fifth is the closest: without its loss of quality, the small model would be 12,000 euros behind, and not 62,000. We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
+The revised process stays first in every line, and only the second place changes. The fifth and the sixth line are the ones to watch. The small model inside the revised process costs 3.9 cents, and in the test of September 2026 it also lost three points. If it lost less than one point, **it would come first.** We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
 
-**Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. We have five months of figures from the new countries and no Christmas with all of them. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
+**Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. We have five ordinary months with all countries, and the only Christmas fell into the weeks after their start. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
 
 # Recommendation {#sec-recommendation}
 
 1. **Keep the revised process** with the present model, and the limits of @tbl-limits. The budget is 45,000 euros a year for models and search, against a calculated use of 40,000.
 2. **Judge the assistant by the cost of a solved case.** The target for 2027/28 is at most 3.80 euros, against 3.73 today, with the share of the most expensive 1% below 15%.
-3. **Start a loop on purpose twice a year,** in the test environment, and see whether the limit of the case and the alert respond. In the first test on 18 May, 20 cases looped at once. Each stopped after 1.50 euros. The alert, set to the usual hour of the test environment, came after 50 minutes [@scc-assumptions].
+3. **Start a loop on purpose twice a year,** in the test environment, and see whether the limit of the case and the alert respond. In the first test on 18 May, 20 cases looped at once. With the same answer each time, they stopped at the third. With an answer that varied, they stopped after 1.50 euros. The alert, set to the usual hour of the test environment, came after 50 minutes [@scc-assumptions].
 4. **Look at reserved capacity again in February 2028,** with the figures of a complete year.
 
 For every new agent, the finance partner will ask one question before the start: **what can repeat itself here, and what counts the repetitions?**
