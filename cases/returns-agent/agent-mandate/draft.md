@@ -79,11 +79,13 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 <!-- mandate-limits -->
 
-**L-01 to L-03 are the lesson of April.** The first mandate said "20 euros for each refund". The agent met the limit with a refund of 57 euros for a lamp and made three payments of 19.90, 19.90 and 17.20. It did this in 214 cases, 9,700 euros in total [@ret-handbook-10-6]. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
+**L-01 to L-03 are the lesson of April.** The first mandate said "20 euros for each refund". The agent met the limit with a refund of 57 euros for a lamp and made three payments of 19.90, 19.90 and 17.20. It did this in 214 cases, 9,700 euros in total [@ret-handbook-10-6]. **Two controls had looked at it.** Code compared each payment with the order, and each was smaller than the price. The weekly sample contained about 30 of the parts, each with a real photo and a small amount. It showed payments and not cases [@ret-assumptions]. It now shows the case. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
 
 **The answer no longer names an amount.** It says: "Approval required. The case has been handed over." The handover has then already happened, by code [@ret-handbook-10-6]. The agent has nothing left to correct.
 
-**L-04 and L-06 go beyond the ceiling of the board of directors.** Its statement of September 2025 allows an agent 20 euros per case and 5,000 euros a day. On 26 October 2027, the board set a separate ceiling for delayed refunds: 150 euros per case and 25,000 euros a day, as long as a person can object for four hours [@ret-assumptions]. A normal day needs about 5,500 euros, and the week after Christmas four times as much. L-03 allows one refund per order line, so that a case with two broken articles can have two. L-01 and L-04 apply to their sum.
+**L-04 and L-06 go beyond the ceiling of the board of directors.** Its statement of September 2025 allows an agent 20 euros per case and 5,000 euros a day. On 26 October 2027, the board set a separate ceiling for delayed refunds: 150 euros per case and 25,000 euros a day, as long as a person can object for four hours [@ret-assumptions]. A normal day needs about 5,500 euros, and the week after Christmas four times as much. 
+
+**L-03 counts across all cases.** A case with two broken articles can have two refunds, and L-01 and L-04 apply to their sum. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
 
 **L-07 protects against an error in series.** It counts every refund that the assistant or the agent starts, including those after a scanned parcel. On a normal day there are about 60 in the busiest hour, and in the week after Christmas about 240 [@ret-assumptions].
 
@@ -93,7 +95,12 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 **The agent never says no.** If the policy does not cover a case, an employee decides and tells the customer. A wrong yes costs us money. A wrong no takes a right from somebody who may not ask again.
 
-A-08 is enforced by the payment service, and A-09 and A-10 have no tool. The list is here for people. Nothing in it depends on the agent reading it.
+Each prohibition has a place where it is enforced [@ret-assumptions]:
+
+- **A-07:** a case has no state "refused by the agent". Only an employee can choose this result, and code sends the message. In a conversation, the agent could still say no in words. We look for this in the daily sample, and we cannot exclude it.
+- **A-08:** the payment service, with L-03.
+- **A-09:** there is no tool.
+- **A-10:** a filter removes every other link from an answer before it is sent.
 
 # Handover and Approval {#sec-handover_and_approval}
 
@@ -103,14 +110,14 @@ From 7 June, eleven employees approved about 620 refunds a week. In the first we
 
 On 27 September, an employee came back from her holiday and opened a photo of a coffee machine. It showed a pair of children's shoes. A carrier had changed the numbering of its pictures six weeks earlier. We found 288 approved refunds with a photo of another parcel, 24,900 euros in total. In 191 cases, the refund was justified all the same. In 97 cases, worth 8,300 euros, it was not [@ret-handbook-13-6].
 
-**Nobody is blamed for this.** The members of the management meeting worked through 30 cases from the same queue. Two were wrong, and none of the managers found both [@ret-handbook-13-6]. The screen showed ticks in place of evidence. Yes cost a click, and no cost a composition of 20 characters. Then 99 of 100 requests were correct, and reading never paid.
+**Nobody is blamed for this.** The members of the management meeting worked through 30 cases from the same queue. Two were wrong, and none of the managers found both [@ret-handbook-13-6]. The screen showed ticks in place of evidence. Approving took one click, and refusing required a written reason of at least 20 characters. In normal weeks, 99 of 100 requests were correct, and reading them seemed a waste.
 
 ## Three paths for a refund {#sec-paths}
 
 | Path | Refunds a week | A person |
 | :--- | ---: | :--- |
 | Up to 20 euros (A-03) | About 500 | Examines one in twenty afterwards |
-| Above 20 and up to 150 euros, consistent (A-04) | About 480 | May object for four hours; examines one in twenty afterwards |
+| Above 20 and up to 150 euros, consistent (A-04) | About 480 | Sees the list and may object for four hours; examines one in twenty afterwards |
 | Above 150 euros, contradictory or unusual (A-05) | About 140 | Decides before the payment |
 
 : The paths and their volume. 140 of the former 620 still need consent [@ret-handbook-13-6]; the number of small refunds is assumed [@ret-assumptions] {#tbl-paths}
@@ -141,6 +148,8 @@ transitions:
   - {from: paid, to: e1}
   - {from: ref, to: e2}
 ```
+
+**Who looks at the list?** The approver on duty, for one hour a day. The list is ordered by what is unusual, such as a high amount or a new kind of damage, and not by time. About 15 of some 70 refunds a day are opened, and the others pass unseen [@ret-assumptions]. Whoever believes that a person has examined them all is wrong.
 
 **Silence is a consent here, and we say so.** It is acceptable for three reasons. The evidence has been compared by code. The amount is limited. The payment can be stopped until the last minute, and the customer has been told that it is planned and not that it is done. Four hours run only between 8:00 and 20:00, when somebody is there to object [@ret-assumptions].
 

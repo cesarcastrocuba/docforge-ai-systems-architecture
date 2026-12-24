@@ -1,4 +1,4 @@
-summary: "Six operations for an assistant that repeats itself. What a timeout means, and why a rule belongs in the system and not in its description."
+summary: "Seven operations for an assistant that repeats itself. What a timeout means, and why a rule belongs in the system and not in its description."
 section: "8.2 to 8.6"
 shows:
   - "An OpenAPI contract with an identifier for every intention"

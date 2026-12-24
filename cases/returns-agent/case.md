@@ -33,7 +33,7 @@ from September 2026 to May 2028.
 
 | Area | September 2026 |
 | --- | --- |
-| Assistant | Answers questions and writes a return request to a work list *(assumed)* |
+| Assistant | Answers questions and accepts returns; an employee releases each label from a work list *(assumed)* |
 | Label | Sent after eleven hours on average *(handbook 8.6)* |
 | Order system | 14 years old, with a stable service interface *(handbook 8.6)* |
 | Refunds | An employee approves each one. From October, the assistant may refund up to 20 euros alone if a comparison of 4,000 cases confirms it *(date from the governance case)* |
@@ -68,6 +68,7 @@ its own project *(handbook 12.6)*; the agents that order goods for stores.
 | --- | --- | --- |
 | Head of customer operations | Quick decisions that hold | Owner of the agent, answers for each refund (A) |
 | Solution architect of customer service | One place for each limit | Writes the decision record (R) |
+| Enterprise AI architect | A form that other agents can copy | Approves the decision record with the head of customer operations (A) |
 | Order services team | A system that survives the peak | Provider of the interface (A) |
 | Payments team | Totals that are right | Enforces the limits on money (R) |
 | Security architecture | Money that leaves on the word of a model | Authors the threat model (R) |
@@ -129,6 +130,8 @@ were known in December 2026, and nothing in them forecasts a later version.
   assistant created 38,000 returns *(handbook 8.6)*.
 - **28 December 2026.** The order system became slow, and a timeout was reported as a failure. For 1,140
   order lines there were two to four returns *(handbook 8.6)*. Version 1.1 of the interface answers this.
+- **From February 2027**, the agent acted. A decision without a person took four minutes in place of 26 hours, and a
+  case cost 7 cents. The prepared cases took an employee 8 minutes in place of 14 *(handbook 10.6)*.
 - **April 2027.** An accountant found many refunds of exactly 19.90 euros. The agent had divided 214
   larger refunds, 9,700 euros in total, and 203 of the 214 were justified *(handbook 10.6)*. To the agent, the limit was
   a format, like a date with the day in front. **The interface had helped.** Its error message named the
@@ -136,7 +139,8 @@ were known in December 2026, and nothing in them forecasts a later version.
   with care, for a reader who would stop.
 - **From June to September 2027**, an employee approved every refund above 20 euros. In the fourth month,
   an approval took four seconds. 288 refunds had been approved with a photo of another parcel
-  *(handbook 13.6)*. Mandate 2.0 answers this.
+  *(handbook 13.6)*. Mandate 2.0 answers this. In the first month after it, the approvers found 17 of 20 planted
+  errors, and with the old screen it had been three *(handbook 13.6)*.
 - **In the summer of 2027**, a purchased filter ended conversations that sounded dangerous. 63 customers
   who reported a defective kettle were among them, 17 of them injured *(handbook 15.6)*. Since then, a
   finding of the filter is a signal, and a report of an injury reaches a person within 15 minutes.

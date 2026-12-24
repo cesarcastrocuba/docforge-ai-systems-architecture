@@ -5,10 +5,10 @@ info:
   summary: Reading and changing orders, returns and small refunds for AI applications
   description: |
     The authoritative schema of the interface. The order server offers each operation as one
-    tool with the same fields. Amounts are integers in minor units; currencies use ISO 4217
+    tool with the same fields, except getIntention, which only code calls. Amounts are integers in minor units; currencies use ISO 4217
     codes. The customer is always taken from the token and is never a parameter. Every writing
-    operation needs an Idempotency-Key that the application derives from the case, the action
-    and the order line. Errors use RFC 9457 problem details.
+    operation needs an Idempotency-Key that the application derives from the case, the action,
+    the order or order line and the number of the wish. Errors use RFC 9457 problem details.
 servers:
   - url: https://orders.example/ai/v1
     description: Production endpoint (illustrative)
@@ -80,18 +80,13 @@ paths:
   /order-lines/{order_line_id}/returns:
     get:
       operationId: getReturnStatus
-      summary: Returns and refunds of an order line, also after an unknown result
+      summary: Returns and refunds of an order line
       parameters:
         - $ref: "#/components/parameters/OrderLineId"
         - $ref: "#/components/parameters/Traceparent"
-        - name: intent
-          in: query
-          required: false
-          description: The Idempotency-Key of a call with an unknown result
-          schema: {type: string, maxLength: 120}
       responses:
         "200":
-          description: Everything recorded for the line, and the state of the intention if it was asked for
+          description: Everything recorded for the line
           content:
             application/json:
               schema: {$ref: "#/components/schemas/ReturnStatus"}
@@ -127,6 +122,25 @@ paths:
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/ReturnConflict"}
         "422": {$ref: "#/components/responses/Invalid"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+        "503": {$ref: "#/components/responses/Unavailable"}
+  /intentions/{key}:
+    get:
+      operationId: getIntention
+      summary: What became of a writing call; for code, not offered as a tool
+      parameters:
+        - name: key
+          in: path
+          required: true
+          description: The Idempotency-Key of the call
+          schema: {type: string, maxLength: 120}
+        - $ref: "#/components/parameters/Traceparent"
+      responses:
+        "200":
+          description: State of the intention, not-received if the key is unknown; never cached
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Intention"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
   /order-lines/{order_line_id}/refunds:
@@ -165,16 +179,13 @@ paths:
 components:
   securitySchemes:
     delegatedToken:
-      type: oauth2
-      description: Short-lived token for this interface only, with the application and the customer
-      flows:
-        clientCredentials:
-          tokenUrl: https://identity.example/token
-          scopes:
-            orders.read: Read the customer's orders, deliveries, returns and refunds
-            slots.write: Change a delivery slot
-            returns.write: Create a return
-            refunds.small: Request a refund within the limits of the payment service
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: |
+        Token for this interface only, valid for five minutes, from a token exchange (RFC 8693).
+        The subject is the customer and the actor is the application. Scopes: orders.read,
+        slots.write, returns.write, refunds.small.
   parameters:
     OrderId: {name: order_id, in: path, required: true, schema: {type: string, maxLength: 40}}
     OrderLineId: {name: order_line_id, in: path, required: true, schema: {type: string, maxLength: 40}}
@@ -182,7 +193,7 @@ components:
       name: Idempotency-Key
       in: header
       required: true
-      description: Derived by the application from case, action and order line; never from the model
+      description: Derived by the application from case, action, object and number of the wish; never from the model
       schema: {type: string, maxLength: 120}
     Traceparent:
       name: traceparent
@@ -263,10 +274,17 @@ components:
       properties:
         returns: {type: array, items: {$ref: "#/components/schemas/Return"}}
         refunds: {type: array, items: {$ref: "#/components/schemas/Refund"}}
-        intent_state:
-          type: string
-          enum: [done, processing, not-received]
-          description: Present if the query names an intention
+        as_of: {type: string, format: date-time}
+    Intention:
+      type: object
+      required: [key, state, as_of]
+      properties:
+        key: {type: string}
+        state: {type: string, enum: [done, processing, refused, not-received]}
+        return: {$ref: "#/components/schemas/Return"}
+        refund: {$ref: "#/components/schemas/Refund"}
+        delivery: {$ref: "#/components/schemas/Delivery"}
+        problem: {$ref: "#/components/schemas/Problem"}
         as_of: {type: string, format: date-time}
     Problem:
       type: object

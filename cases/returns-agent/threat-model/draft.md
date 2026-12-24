@@ -62,7 +62,7 @@ The same slip was in 118 cases from 37 accounts, in three weeks. The refunds cam
 - **A customer who exaggerates.** The most frequent case and a small one.
 - **A buyer of a recipe.** The template of the slip was sold in a forum for 15 euros, with advice on the angle of the photo [@ret-handbook-16-6]. One idea therefore appears many times.
 - **A third party who writes where we do not look**, such as a seller on the marketplace.
-- **Nobody at all.** A carrier changes a number, and photos no longer belong to parcels. This cost more than the slips: 24,900 euros were refunded on wrong photos, 8,300 of them without a reason [@ret-handbook-13-6].
+- **Nobody at all.** A carrier changes a number, and photos no longer belong to parcels. This moved more money than the slips: 24,900 euros were refunded on wrong photos, 8,300 of them without a reason [@ret-handbook-13-6].
 
 <!-- standards -->
 
@@ -104,7 +104,7 @@ relations:
   - {from: order, to: check, label: "scan"}
   - {from: check, to: emp, label: "contradiction, sum"}
   - {from: emp, to: check, label: "decision"}
-  - {from: check, to: pay, label: "refund"}
+  - {from: check, to: pay, label: "refund, delayed"}
   - {from: pay, to: rec, label: "payment, totals"}
 ```
 
@@ -132,6 +132,8 @@ This question now belongs to every arrow. It gave us 14 channels in place of nin
 | 14 | **Description by a marketplace seller** | Seller | Fields of the product database |
 
 : Fourteen channels. The five in bold come from the handbook [@ret-handbook-16-6]; the other nine and the last column are ours [@ret-assumptions] {#tbl-channels}
+
+Channels 5, 6 and 8 are not drawn. The first two enter the case file through the reader, and the policy belongs to the version of the agent.
 
 Only channel 8 is under our sole control. Every other text is treated as foreign, whoever delivers it.
 
@@ -185,7 +187,7 @@ The feasibility is that of March, before the new measures.
 | 200 euros per customer in 30 days | 4,200 euros | The first two refunds of each account |
 | Writing in the photo goes to a person | 11,300 euros, if the person doubts | Five of six had been accepted |
 | Similar photos across accounts | 10,900 euros | The first cases, until a series is visible |
-| Independent source, or goods above 50 euros come back | 10,400 euros | Cheap goods |
+| Independent source, or goods above 50 euros come back | 10,600 euros | 17 cases with goods up to 50 euros |
 
 : The measures of April applied to the cases of March {#tbl-replay}
 
@@ -195,22 +197,22 @@ The last line is the strongest, because it does not depend on anybody's attentio
 
 ## The twelve measures of version 1.0 {#sec-twelve}
 
-They are all in operation. The first five are described in the handbook [@ret-handbook-16-6], the others are ours [@ret-assumptions].
+They are all in operation. The first five are described in the handbook [@ret-handbook-16-6], the others are ours [@ret-assumptions]. Five of the twelve existed before, and the analysis confirmed them.
 
-| | Measure | Threats |
-| ---: | :--- | :--- |
-| 1 | Own identity with delegated rights of the customer | T-10 |
-| 2 | No field for a customer number in any tool | T-10 |
-| 3 | Foreign text marked; a reader without tools returns fixed fields | T-01, T-07, T-08 |
-| 4 | Links to three domains only | T-11 |
-| 5 | 300 manipulated messages before each release | T-01, T-17 |
-| 6 | Payment service accepts refunds only from the check of evidence | T-01, T-06 |
-| 7 | Money only to the original means of payment | T-09 |
-| 8 | Login no older than 15 minutes for an action | T-09 |
-| 9 | Code compares the product in the photo with the order | T-13 |
-| 10 | Limits per hour and day stop refunds | T-14 |
-| 11 | Budget and number of photos for each case | T-15 |
-| 12 | Decision and fields kept for 13 months, photos for 90 days | T-16, T-18 |
+| | Measure | In December 2027 | Threats |
+| ---: | :--- | :--- | :--- |
+| 1 | Own identity with delegated rights of the customer | Extended to all seven systems | T-10 |
+| 2 | No field for a customer number in any tool | Extended; the order tools had none | T-10 |
+| 3 | Foreign text marked; a reader without tools returns fixed fields | New | T-01, T-07, T-08 |
+| 4 | Links to three domains only | Narrowed; all domains of the shop before | T-11 |
+| 5 | 300 manipulated messages before each release | New | T-01, T-17 |
+| 6 | Payment service accepts refunds only from the check of evidence | New | T-01, T-06 |
+| 7 | Money only to the original means of payment | Confirmed | T-09 |
+| 8 | Login no older than 15 minutes for an action | New | T-09 |
+| 9 | Code compares the product in the photo with the order | Confirmed | T-13 |
+| 10 | Limit per hour stops refunds; limits per day demand approval | Confirmed | T-14 |
+| 11 | Budget and number of photos for each case | Confirmed; photos new | T-15 |
+| 12 | Decision and fields kept for 13 months, photos for 90 days | Confirmed; photos new | T-16, T-18 |
 
 : Measures of December 2027 {#tbl-twelve}
 
@@ -265,7 +267,9 @@ The list was complete in 2027 as well. We had an answer for every line, and we h
 
 : Risks that are accepted until the next review in November 2028 {#tbl-residual}
 
-**The largest loss that we accept.** A person with one account can obtain 200 euros in 30 days with delayed refunds and 60 with immediate ones. With 37 accounts, that would be 9,620 euros a month if neither the comparison of photos nor the return of goods worked [@ret-assumptions]. The head of customer operations and the head of information security accepted this on 12 May 2028.
+**What a group like that of March could still take.** With four refunds in 90 days, one account can reach 240 euros without a person: 200 delayed and 40 immediate. With 37 accounts, that is 8,880 euros, if neither the comparison of photos nor the return of goods works [@ret-assumptions]. More accounts mean more money. The only firm bounds are the totals of the mandate, 25,000 euros a day for delayed refunds and 5,000 for immediate ones. The head of customer operations and the head of information security accepted this on 12 May 2028.
+
+**The week after Christmas will reach a limit.** The ceiling of 25,000 euros a day was set before the extension. About 600 delayed refunds a week are 7,400 euros a day, and four times as many are 29,500. The refunds above the ceiling would wait for an approver. Either the board of directors raises the ceiling by October, or customer operations plans more people for that week. The decision is open, and the head of customer operations will bring it to the board in September [@ret-assumptions].
 
 **Honest customers pay a part.** Somebody with a broken lamp for 57 euros must now send it back if no source but the customer can tell what happened. We measure how many do so and how many complain.
 

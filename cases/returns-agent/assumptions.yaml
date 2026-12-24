@@ -28,7 +28,7 @@ assumptions:
     why: "The handbook asks for criteria that are fixed beforehand and gives two months of proposals and 60 cents."
     status: proposed
   - id: interface-details
-    value: "Operations, fields, error types and scopes; form of the identifiers, with a number for refunds; sum of refunds limited to the price paid; storage until 30 days after the case; screen of employees on the same operations; unique entry in the database; about 30 changes of quantity a week"
+    value: "Operations, fields, error types and scopes; form of the identifiers, with a number for each wish; an intention written before the action; a separate operation for its state; postage credit attached to the label before; sum of refunds limited to the price paid; storage until 30 days after the case; screen of employees on the same operations; unique entry in the database; about 30 changes of quantity a week"
     used_in: [case, interface-spec]
     why: "The handbook gives the seven tools, the parts of the identifier and the rule on open returns. The number in the identifier explains how several refunds for one order line were possible later."
     status: proposed
@@ -38,9 +38,9 @@ assumptions:
     why: "The handbook gives the eight seconds of the gateway and the rule that the outer limit is longer."
     status: proposed
   - id: service-levels
-    value: "99.9%, 2 seconds, 10 calls per second; 3,000 conversations in the busiest hour with four calls each; a report for the end of the year as the cause of the slowness; results of the tests before and after the repair; credits not claimed back"
+    value: "99.9% and 2 seconds; a report for the end of the year as the cause of the slowness; results of the tests before and after the repair; credits not claimed back"
     used_in: [interface-spec]
-    why: "The handbook describes the slowness and its effect, not its cause."
+    why: "The handbook gives the load, the limit of 800 calls an hour and the effect of the slowness, not its cause."
     status: proposed
   - id: board-ceiling
     value: "Separate ceiling of 150 euros per case and 25,000 euros a day for delayed refunds, set on 26 October 2027; 5,000 euros a day for immediate refunds, from the statement of September 2025"
@@ -48,7 +48,7 @@ assumptions:
     why: "The AI governance examples set 20 euros per case and 5,000 euros a day for every agent without a ceiling of its own."
     status: proposed
   - id: mandate-details
-    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week; 60 and 240 refunds in the busiest hour; about 5,500 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; at least 14 of 20 planted errors expected"
+    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week; 60 and 240 refunds in the busiest hour; about 5,500 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; the approver on duty opens about 15 of 70 waiting refunds a day; places of enforcement for the prohibitions; about 30 parts of divided refunds in the weekly samples; at least 14 of 20 planted errors expected"
     used_in: [agent-mandate]
     why: "The handbook gives the redesign with its amounts, the 140 cases a week, 20 an hour, five planted errors a week and the levels of operation in general."
     status: proposed
@@ -58,12 +58,12 @@ assumptions:
     why: "The handbook names 41 threats, 12 measures, five overlooked channels and the main measures of both rounds."
     status: proposed
   - id: replay
-    value: "Effect of each measure alone on the 118 cases: 4,200, 11,300, 10,900 and 10,400 euros; 101 cases above 50 euros; 9,620 euros as the largest accepted loss with 37 accounts"
+    value: "Effect of each measure alone on the 118 cases: 4,200, 11,300, 10,900 and 10,600 euros; 101 cases with goods above 50 euros; 8,880 euros with four refunds for each of 37 accounts"
     used_in: [threat-model]
-    why: "Calculated from 118 cases, 37 accounts and 11,300 euros with an equal amount for each case; the split by value of the goods is assumed."
+    why: "Calculated from 118 cases, 37 accounts and 11,300 euros, or 96 euros on average. The 17 cases with goods up to 50 euros are assumed to come to 700 euros."
     status: proposed
   - id: volume-2028
-    value: "About 600 delayed refunds and 800 examined cases a week in all countries; 86 euros on average; 9% of photos with writing; 21 days of work in April"
+    value: "About 600 delayed refunds and 800 examined cases a week in all countries; 86 euros on average; 9% of photos with writing; 21 days of work in April; the open decision on the daily ceiling"
     used_in: [threat-model]
     why: "The average follows from 288 refunds and 24,900 euros. The growth after the extension is assumed."
     status: proposed

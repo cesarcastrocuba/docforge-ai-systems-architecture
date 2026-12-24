@@ -64,7 +64,7 @@ We tested three options with 600 real cases from the 18% that do not fit [@ret-h
 
 : Test with 600 difficult cases. Shares from the handbook [@ret-handbook-10-6]; errors assumed [@ret-assumptions] {#tbl-test}
 
-**The four points between 57% and 61% do not decide.** With 600 cases, such a difference can be chance. Two other results do. The agent for everything costs four times as much and makes the simple cases slower [@ret-handbook-10-6]. It also makes more errors in cases that five branches of code solve reliably.
+**The four points between 57% and 61% do not decide.** With 600 cases, such a difference can be chance. Two other results do. The agent for everything costs four times as much and makes the simple cases slower [@ret-handbook-10-6]. It also made twice as many errors, 14 against 7. That is an indication and no proof with such small numbers.
 
 **The workflow is part of the winner.** Its branches solve 204 of the 600 cases. The agent solves 162 of the remaining 396, or 41%. The other 234 go to an employee with a prepared summary.
 

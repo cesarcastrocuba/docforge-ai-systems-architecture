@@ -13,7 +13,7 @@ contract: "contracts/order-actions.yaml"
 sla:
   availability: "99.9% (illustrative)"
   latency_p95_ms: 2000
-  throughput: "10 calls per second for each application"
+  throughput: "800 calls per hour for all AI applications"
 language: "en"
 date: "2027-01-08"
 document_control:
@@ -31,7 +31,7 @@ document_control:
     - version: "1.0.0"
       date: "2026-10-23"
       author: "Order services team"
-      changes: "First version with six operations"
+      changes: "First version with six operations, one for each tool"
     - version: "1.1.0"
       date: "2027-01-08"
       author: "Order services team"
@@ -53,30 +53,30 @@ This interface lets an AI application read a customer's orders and act on them. 
 
 ## From the model to the order system {#sec-layers}
 
-Four parties take part in a call. **The application** holds the conversation and the case. **The gateway** checks whether the application may use the tool and writes the record. **The order server** offers one tool for each operation, under the Model Context Protocol in its version of 28 July 2026. In that version, every request stands on its own [@ret-handbook-8-2]. **The order system** holds the data and the rules. For a refund, it asks the payment service.
+Four parties take part in a call. **The application** holds the conversation and the case. **The gateway** checks whether the application may use the tool and writes the record. **The order server** offers six of the seven operations as tools, under the Model Context Protocol in its version of 28 July 2026. In that version, every request stands on its own [@ret-handbook-8-2]. **The order system** holds the data and the rules. For a refund, it asks the payment service.
 
-The tool and the operation have the same fields. What the model reads about a tool is in @sec-model-reads.
+A tool and its operation have the same fields. The seventh operation, `getIntention`, is for code only. What the model reads about a tool is in @sec-model-reads.
 
 We rejected tools generated from the existing interfaces. There were 41, and some could delete [@ret-handbook-8-6].
 
 # Interaction Diagram {#sec-interaction}
 
-@fig-unknown shows the case that version 1.0 handled wrongly. The order system needs ten seconds, and the gateway stops waiting after eight. The return exists, and nobody on the left knows.
+@fig-unknown shows the case that version 1.0 handled wrongly. The order system needs ten seconds, and the order server stops waiting after seven. The return exists, and nobody on the left knows.
 
 ```diagram
 type: sequence
 id: fig-unknown
 title: "A slow return is created once"
-alt: "The application asks the gateway to create a return with an identifier. The gateway passes the call to the order system. After eight seconds the gateway answers that the result is unknown. The order system creates the return after ten seconds and sends one label to the customer. The application asks for the status of the intention and receives done, with the return and its label."
+alt: "The application asks the gateway to create a return with an identifier. The gateway passes the call to the order system. After seven seconds the gateway receives no result and answers that it is unknown. The order system creates the return after ten seconds and sends one label to the customer. The application asks for the status of the intention and receives done, with the return and its label."
 participants:
   - {id: app, kind: container, label: "Application"}
   - {id: gw, kind: container, label: "Gateway"}
   - {id: sys, kind: system, label: "Order system"}
   - {id: cust, kind: person, label: "Customer"}
 messages:
-  - {from: app, to: gw, label: "Create return, key C-4711:return:L-2"}
+  - {from: app, to: gw, label: "Create return, key C-4711:return:L-2:1"}
   - {from: gw, to: sys, label: "Create return, same key"}
-  - {from: gw, to: app, label: "After 8 s: result unknown", kind: reply}
+  - {from: gw, to: app, label: "After 7 s: result unknown", kind: reply}
   - {from: sys, to: cust, label: "After 10 s: one label by e-mail"}
   - {from: app, to: gw, label: "Status of this intention?"}
   - {from: gw, to: sys, label: "Status of this intention?"}
@@ -84,9 +84,9 @@ messages:
   - {from: gw, to: app, label: "Done: return R-88120", kind: reply}
 ```
 
-The order server stands between the gateway and the order system. It is left out of the figure, because it passes everything on unchanged.
+The order server stands between the gateway and the order system. It is left out of the figure to keep it readable. It holds the limit of seven seconds and turns answers into sentences (@sec-model-reads).
 
-In December, the gateway answered "Request failed: timeout" in this place. The assistant apologized and tried again, up to three times. Then an employee created the return by hand [@ret-handbook-8-6].
+In December, the gateway waited for eight seconds and answered "Request failed: timeout" in this place. The assistant apologized and tried again, up to three times. Then an employee created the return by hand [@ret-handbook-8-6].
 
 # Operations or Messages {#sec-operations}
 
@@ -96,11 +96,13 @@ The table is generated from the contract.
 
 ## Reading {#sec-op-read}
 
-Three operations read. All of them return only what belongs to the customer in the token. An order number of another customer gives `404`, the same answer as a number that does not exist.
+Four operations read. All of them return only what belongs to the customer in the token. An order number of another customer gives `404`, the same answer as a number that does not exist.
 
 `getDelivery` returns the time of its value. An assistant may say "in the vehicle at 14:05". It may not say "in the vehicle".
 
-`getReturnStatus` lists the returns and refunds of an order line. With the parameter `intent`, it also says what became of a call: `done`, `processing` or `not-received`.
+`getReturnStatus` lists the returns and refunds of an order line. The gateway keeps this answer for 30 seconds, because some customers ask several times a minute [@ret-handbook-8-4].
+
+`getIntention` says what became of a writing call: `done`, `processing`, `refused` or `not-received`. It works for all three writing operations and is never cached. It is no tool. Only code asks.
 
 ## Changing a slot {#sec-op-slot}
 
@@ -124,7 +126,7 @@ A second request with a different identifier receives `409` and the existing ret
 
 For the application, this is a good result. The customer wanted a return, and there is one.
 
-**The rule has a price.** A customer who has announced one of three glasses and wants to add a second meets the same refusal. An employee then changes the quantity. We counted about 30 such cases a week [@ret-assumptions].
+**The rule has a price.** A customer who has announced one of three glasses and wants to add a second meets the same refusal, with a new identifier as well. An employee then changes the quantity. We counted about 30 such cases a week [@ret-assumptions].
 
 ## Refunding a small amount {#sec-op-refund}
 
@@ -148,29 +150,33 @@ An amount above the limit receives `403` with the type `limit-exceeded`.
 
 : Fields with a rule. The schema has the types {#tbl-fields}
 
-The last but one field is new. In December, 212 customers received the credit for postage more than once, 1,050 euros in total [@ret-handbook-8-6]. The credit had been attached to the label.
+The last but one field is new. In December, 212 customers received the credit for postage more than once, 1,050 euros in total [@ret-handbook-8-6]. The credit had been attached to the label [@ret-assumptions].
 
 # Idempotency {#sec-idempotency}
 
 Between a customer and the order system, five parties like to repeat: the network, a library, the gateway, the model, and a customer who asks whether it worked. We cannot stop them. The system must recognize the intention [@ret-handbook-8-5].
 
-**The identifier.** The application forms it from the case, the action and the order line [@ret-handbook-8-6]. The model does not see it.
+**The identifier.** The application forms it from the case, the action and the order line [@ret-handbook-8-6], and adds the number of the wish in this case [@ret-assumptions]. The model does not see it.
 
 | Action | Identifier | Example |
 | :--- | :--- | :--- |
-| Change slot | Case, action, order, new slot | `C-4711:slot:O-901:2027-01-12T09` |
-| Create return | Case, action, order line | `C-4711:return:L-2` |
-| Refund | Case, action, order line, number of the refund in the case | `C-4711:refund:L-2:1` |
+| Change slot | Case, action, order, number of the wish | `C-4711:slot:O-901:1` |
+| Create return | Case, action, order line, number of the wish | `C-4711:return:L-2:1` |
+| Refund | Case, action, order line, number of the wish | `C-4711:refund:L-2:1` |
 
 : Identifiers for the three writing operations [@ret-assumptions] {#tbl-keys}
 
-**Why a refund has a number.** One case can contain two justified refunds for the same order line, such as a broken glass and the postage. The application counts them.
+**When the number rises.** As long as the result of a wish is unknown, every further call carries the same number. After a final answer, the next request is a new wish. Without a number, a customer who moves a delivery from 9:00 to 11:00 and back to 9:00 would receive the first answer again, and nothing would happen. One case can also contain two justified refunds for the same order line, such as a broken glass and the postage.
+
+**What the number does not protect.** A wish that is new and wrong passes. For returns, the rule of one open return catches it. For refunds, there are only the limits of the payment service and the price of the article.
 
 The rules [@ret-assumptions]:
 
 - The same identifier with the same content returns the first result with status `200`. Nothing happens a second time.
 - The same identifier with another content is refused with `409` and the type `key-conflict`.
-- The order system stores the identifier in the same transaction as the result, and keeps it until 30 days after the end of the case.
+- **The intention is written first.** The order system stores the identifier as `processing`, and only then acts. The return and the state `done` are written in one transaction.
+- For a refund, the order system passes the same identifier to the payment service, which refuses to pay it twice. If the order system fails in between, it asks the payment service after its restart and completes the state.
+- Identifiers are kept until 30 days after the end of the case.
 - An employee's screen uses the same operations. The rule of one open return therefore also applies to a case that an employee has opened. This was the fourth label of December.
 
 **Two rules, two purposes.** The identifier recognizes the same intention. The rule for open returns recognizes the same wish in a new case, for example when a customer starts another conversation. Neither replaces the other.
@@ -185,11 +191,12 @@ Errors are problem details as in RFC 9457. The application reads the type and no
 | `503`, or none after 8 seconds, for a writing call | **Result unknown** | Asks for the status of the intention. Never starts a new one |
 | `409 return-exists` | A return is open | Tells the customer its number and when the label was sent |
 | `409 slot-closed` | The vehicle is loaded | Offers what is still possible |
+| `409 slot-full` | No room in this slot | Offers the next free slots |
 | `409 key-conflict` | Error in the application | Stops, and an alarm goes to its team |
 | `403 limit-exceeded` | The payment service refused | Passes the message to the model |
 | `404` | Not known for this customer | Asks for the order again |
 | `422` | Not possible, such as more units than delivered | Passes the reason to the model |
-| `429` | Too many calls; nothing was processed | Waits as long as `Retry-After` says |
+| `429` | Too many calls; nothing was processed | Names the last known state with its time; repeats a writing call after `Retry-After` with the same identifier |
 
 : Answers and reactions {#tbl-errors}
 
@@ -221,6 +228,7 @@ A timeout says that we stopped waiting. It does not say what happened [@ret-hand
 
 - `done`: the customer receives the result.
 - `processing`: code asks again. After five minutes, the case goes to an employee.
+- `refused`: the customer receives the reason.
 - `not-received`: code repeats the call with the same identifier, once. Should the first call arrive after all, it finds its identifier used and has no effect.
 
 **The customer hears the truth**: "I have passed on your return, and the confirmation is still outstanding. You will receive one label by e-mail." The conversation may end there. The confirmation follows by e-mail.
@@ -229,7 +237,7 @@ If one call in five to an operation is unknown within a minute, the gateway stop
 
 # Security {#sec-security}
 
-- **Two identities.** Authentication uses a token from our identity service, which names the application and the customer. The right to act is the intersection of both [@ret-handbook-8-3]. It is valid for five minutes and for this interface only [@ret-assumptions].
+- **Two identities.** For authentication, the application exchanges the customer's login for a token that names both, the application and the customer. The right to act is the intersection of both [@ret-handbook-8-3]. It is valid for five minutes and for this interface only [@ret-assumptions].
 - **Rights for each action.** `refunds.small` is a right of its own. The gateway can withdraw it from one application without stopping the others.
 - **No secret passes through the model.** Token, identifier and customer number are added by code.
 - **Text from customers** never travels through this interface. The reason is a word from a list.
@@ -241,13 +249,15 @@ If one call in five to an operation is unknown within a minute, the gateway stop
 | :--- | :--- | :--- |
 | Availability | 99.9% a month | At the gateway |
 | Time for `createReturn` | 1 second as a rule, 2 seconds for 95% | At the gateway |
-| Rate limit | 10 calls per second for each application | `429` at the order server |
+| Rate limit | 800 calls an hour for all AI applications together [@ret-handbook-8-4] | `429` at the gateway |
 | Double returns | None | Query in the order system, daily |
 | Unknown results resolved | 99% within two minutes | Application |
 
 : Service levels [@ret-assumptions] {#tbl-sla}
 
-**The rate limit has a calculation.** On the busiest day, we expect 3,000 conversations in an hour with four calls each. That is 3.3 calls per second, and we allow three times as many. In the week after Christmas, returns are four times as frequent as usual [@ret-handbook-8-6]. With an average of about 620 a day, that is 2,500 a day and far below the rate. **The order system did not suffer from the number of returns.** A report for the end of the year had blocked a table [@ret-assumptions]. It now runs at night on a copy.
+**The rate limit has a calculation.** At the peak, we expect 400 conversations an hour with 1.4 calls each, or 560 calls. Employees need 6,000 requests an hour, and the order system can handle 7,000. The gateway therefore stops at 800 [@ret-handbook-8-4]. That is 200 less than the free capacity. The limit was reached twice in December, and customers were told a state that was a few minutes old [@ret-handbook-8-4].
+
+**The order system did not suffer from the number of calls.** A report for the end of the year had blocked a table [@ret-assumptions]. It now runs at night on a copy.
 
 # Versioning and Deprecation {#sec-versioning}
 
@@ -267,6 +277,8 @@ Until December, we tested failure and not slowness. The test endpoint now has an
 | Answer lost after the return was created | Status `done`; no second return |
 | Call lost before it arrived | Status `not-received`; the repetition creates one return |
 | Same identifier 20 times at once | One return |
+| Slot moved from 9:00 to 11:00 and back to 9:00 | Three wishes, and the slot is 9:00 |
+| Order system stopped between payment and answer | One payment; state `done` after the restart |
 | Two cases for one order line at once | One return; the other case receives its number |
 | Employee and assistant at once | One return |
 | Postage credit after a repetition | Paid once |
@@ -285,6 +297,6 @@ On 30 December, a delay of nine seconds still produced three returns in the test
 | Version | Date | Change |
 | :--- | :--- | :--- |
 | 1.0.0 | 2026-10-23 | Six operations; limits on money in the payment service; one open return per order line, written in the description of the tool |
-| 1.1.0 | 2027-01-08 | Identifier for each intention; one open return enforced by the order system; "unknown" in place of "failed"; status of an intention; credit attached to the return; tests with delay |
+| 1.1.0 | 2027-01-08 | Identifier for each intention and an operation that asks for its state; one open return enforced by the order system; "unknown" in place of "failed"; credit attached to the return; tests with delay |
 
 : Versions {#tbl-versions}
