@@ -66,7 +66,7 @@ We tested three options with 600 real cases from the 18% that do not fit [@ret-h
 
 **The four points between 57% and 61% do not decide.** With 600 cases, such a difference can be chance. Two other results do. The agent for everything costs four times as much and makes the simple cases slower [@ret-handbook-10-6]. It also made twice as many errors, 14 against 7. That is an indication and no proof with such small numbers.
 
-**The workflow is part of the winner.** Its branches solve 204 of the 600 cases. The agent solves 162 of the remaining 396, or 41%. The other 234 go to an employee with a prepared summary. **It also flatters the agent.** If the branches made their 2 errors here too, the agent made 5 errors in 162 cases, or 3.1%. The true value may lie between 1% and 7% [@ret-assumptions]. The process as a whole meets our condition, and the agent alone may not. We therefore watch it separately.
+**The workflow is part of the winner.** Its branches solve 204 of the 600 cases. The agent solves 162 of the remaining 396, or 41%. The other 234 go to an employee with a prepared summary. **It also flatters the agent.** If the branches made their 2 errors here too, the agent made 5 errors in 162 cases, or 3.1%. The true value may lie between 1% and 7% [@ret-assumptions]. The process as a whole has 1.9%, with a range of 1% to 4%. It is as good as the employees, as far as 600 cases can show. The agent alone may not be. We therefore watch it separately.
 
 The diagram shows who decides the next step in each of the tested options.
 
@@ -88,7 +88,7 @@ items:
 
 **What the agent does not get.** Changing an address and blocking an account do not exist as tools [@ret-handbook-10-6]. An instruction not to use them would be weaker.
 
-**It keeps no memory.** The state of a case is stored until 30 days after its end. The agent remembers nothing about a customer from one case to the next. In our examination of the order assistant, about two thirds of the benefit expected from a memory came from better access to existing systems [@ret-handbook-12-6]. Earlier returns are in the order system, where they are correct and can be deleted.
+**It keeps no memory.** The working state of a case is stored until 30 days after its end. The record of its decision is kept longer, and the agent cannot read it. The agent remembers nothing about a customer from one case to the next. In our examination of the order assistant, about two thirds of the benefit expected from a memory came from better access to existing systems [@ret-handbook-12-6]. Earlier returns are in the order system, where they are correct and can be deleted.
 
 ## Consequences {#sec-consequences}
 
@@ -105,8 +105,8 @@ The introduction has steps, and the criteria are fixed now [@ret-assumptions]:
 
 | Step | Period | The agent | Condition for the next step |
 | :--- | :--- | :--- | :--- |
-| Build and test | September to 13 November 2026 | Works on past cases | At least 55% solved and at most 2% wrong with 600 new cases |
-| Propose | 1 December 2026 to 31 January 2027 | Proposes; an employee decides without seeing the proposal | At least 1,500 compared cases of the agent alone, 97% agreement, no serious error |
+| Build and test | September to 13 November 2026 | Works on past cases | At least 55% solved and at most 3% wrong with 600 new cases |
+| Propose | 1 December 2026 to 31 January 2027 | Proposes; an employee decides without seeing the proposal | At least 1,500 compared cases of the agent alone, 95% agreement, no serious error. Employees err too, and more cannot be expected |
 | Act | From 1 February 2027 | Acts within its mandate | One in twenty refunds is examined |
 
 : Three steps with conditions {#tbl-steps}

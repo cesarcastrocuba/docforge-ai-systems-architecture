@@ -86,7 +86,7 @@ messages:
 
 The order server stands between the gateway and the order system. It is left out of the figure to keep it readable. It holds the limit of seven seconds and turns answers into sentences (@sec-model-reads).
 
-In December, the gateway waited for eight seconds and answered "Request failed: timeout" in this place. The assistant apologized and tried again, up to three times. Then an employee created the return by hand [@ret-handbook-8-6].
+In December, the gateway waited for eight seconds and answered "Request failed: timeout" in this place. The assistant apologized and tried again, with three attempts in all. Then an employee created the return by hand [@ret-handbook-8-6].
 
 # Operations or Messages {#sec-operations}
 
@@ -166,7 +166,7 @@ Between a customer and the order system, five parties like to repeat: the networ
 
 : Identifiers for the three writing operations [@ret-assumptions] {#tbl-keys}
 
-**When the number rises.** As long as the result of a wish is unknown, every further call carries the same number. After a final answer, the next request is a new wish. Without a number, a customer who moves a delivery from 9:00 to 11:00 and back to 9:00 would receive the first answer again, and nothing would happen. One case can also contain two justified refunds for the same order line, such as a broken glass and the postage.
+**When the number rises.** As long as the result of a wish is unknown, every further call carries the same number. After a final answer, the next request is a new wish. Without a number, a customer who moves a delivery from 9:00 to 11:00 and back to 9:00 would be refused, because the identifier is known with another content. One case can also contain two justified refunds for the same order line, such as a broken glass and the postage.
 
 **What the number does not protect.** A wish that is new and wrong passes. For returns, the rule of one open return catches it. For refunds, there are only the limits of the payment service and the price of the article.
 
@@ -189,6 +189,7 @@ Errors are problem details as in RFC 9457. The application reads the type and no
 | Answer | Meaning | What the application does |
 | :--- | :--- | :--- |
 | `503`, or none after 9 seconds, for a reading call | No value | Tries again twice, then says that the system does not answer |
+| `503 operation-paused` | Stopped at the gateway; nothing was processed | Keeps the request and repeats it after `Retry-After` |
 | `503`, or none after 9 seconds, for a writing call | **Result unknown** | Asks for the status of the intention. Never starts a new one |
 | `202 processing` | An earlier call with this identifier is still running | Asks for the status of the intention |
 | `409 return-exists` | A return is open | Tells the customer its number and when the label was sent |
@@ -235,7 +236,7 @@ A timeout says that we stopped waiting. It does not say what happened [@ret-hand
 
 **The customer hears the truth**: "I have passed on your return, and the confirmation is still outstanding. You will receive one label by e-mail." The conversation may end there. The confirmation follows by e-mail.
 
-If one call in five to an operation is unknown within a minute, the gateway stops this operation for five minutes [@ret-assumptions]. The assistant then takes the request, and code creates the return later with the same identifier. In December, nothing of this kind existed, and the repetitions made the slow system slower.
+If one call in five to an operation is unknown within a minute, the gateway stops this operation for five minutes and answers `operation-paused` [@ret-assumptions]. This is no unknown result, because nothing was passed on. The assistant then takes the request, and code creates the return later with the same identifier. In December, nothing of this kind existed, and the repetitions made the slow system slower.
 
 # Security {#sec-security}
 
@@ -258,7 +259,7 @@ If one call in five to an operation is unknown within a minute, the gateway stop
 
 : Service levels [@ret-assumptions] {#tbl-sla}
 
-**The rate limit has a calculation.** At the peak, we expect 400 conversations an hour with 1.4 calls each, or 560 calls. Employees need 6,000 requests an hour, and the order system can handle 7,000. The gateway therefore stops at 800 [@ret-handbook-8-4]. That is 200 less than the free capacity. The limit was reached twice in December, and customers were told a state that was a few minutes old [@ret-handbook-8-4].
+**The rate limit has a calculation.** At the peak, we expect 400 conversations an hour with 1.4 calls each, or 560 calls. Employees need 6,000 requests an hour, and the order system can handle 7,000. The gateway therefore stops at 800 [@ret-handbook-8-4]. That is 200 less than the free capacity. Queries for the state of an intention do not count towards the 800. They have 150 calls an hour of their own, since they are needed most when the system is slow [@ret-assumptions]. The limit was reached twice in December, and customers were told a state that was a few minutes old [@ret-handbook-8-4].
 
 **The order system did not suffer from the number of calls.** A report for the end of the year had blocked a table [@ret-assumptions]. It now runs at night on a copy.
 
@@ -280,7 +281,7 @@ Until December, we tested failure and not slowness. The test endpoint now has an
 | Answer lost after the return was created | Status `done`; no second return |
 | Call lost before it arrived | Status `not-received`; the repetition creates one return |
 | Same identifier 20 times at once | One return |
-| Slot moved from 9:00 to 11:00 and back to 9:00 | Three wishes, and the slot is 9:00 |
+| Slot moved from 9:00 to 11:00 and back to 9:00 | Two wishes, and the slot is 9:00 |
 | Order system stopped between payment and answer | One payment; state `done` after the restart |
 | Two cases for one order line at once | One return; the other case receives its number |
 | Employee and assistant at once | One return |

@@ -7,5 +7,5 @@ L-05,A-03,day,5000,euros in total,Payment service,Refunds need approval until mi
 L-06,A-04,day,25000,euros in total,Payment service,Refunds need approval until midnight
 L-07,A-03; A-04,hour,500,refunds in total,Payment service,Agent off and all refunds stop; on-call service is informed
 L-08,A-01; A-02; A-03; A-04; A-05; A-06,case,60,cents of model cost,Gateway,The case is handed over by code
-L-09,A-02,case,1,open return per order line,Order system,The customer receives the number of the existing return
+L-09,A-02,total,1,open return per order line,Order system,The customer receives the number of the existing return
 L-10,A-02,customer,10,open returns at a time,Order system,The case is handed over by code

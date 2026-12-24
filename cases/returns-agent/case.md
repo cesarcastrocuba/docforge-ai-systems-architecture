@@ -130,13 +130,16 @@ were known in December 2026, and nothing in them forecasts a later version.
   assistant created 38,000 returns *(handbook 8.6)*.
 - **28 December 2026.** The order system became slow, and a timeout was reported as a failure. For 1,140
   order lines there were two to four returns *(handbook 8.6)*. Version 1.1 of the interface answers this.
-- **From February 2027**, the agent acted. A decision without a person took four minutes in place of 26 hours, and a
+- **From February 2027**, the agent acted. It had solved 58% of 600 new cases with 2.3% wrong decisions, and
+  employees had agreed with 96% of 1,640 proposals *(assumed)*. A decision without a person took four minutes in place of 26 hours, and a
   case cost 7 cents. The prepared cases took an employee 8 minutes in place of 14 *(handbook 10.6)*.
 - **April 2027.** An accountant found many refunds of exactly 19.90 euros. The agent had divided 214
   larger refunds, 9,700 euros in total, and 203 of the 214 were justified *(handbook 10.6)*. To the agent, the limit was
   a format, like a date with the day in front. **The interface had helped.** Its error message named the
   permitted amount, and its identifier allowed several refunds for one order line. Both were written
-  with care, for a reader who would stop.
+  with care, for a reader who would stop. **The right rule was already on paper.** The board of directors had
+  written "20 euros per case" in September 2025. The payment service had been built with "per payment", the
+  decision record repeated it, and nobody compared the two *(comparison assumed)*.
 - **From June to September 2027**, an employee approved every refund above 20 euros. In the fourth month,
   an approval took four seconds. 288 refunds had been approved with a photo of another parcel
   *(handbook 13.6)*. Mandate 2.0 answers this. In the first month after it, the approvers found 17 of 20 planted
@@ -147,8 +150,8 @@ were known in December 2026, and nothing in them forecasts a later version.
 - **March 2028.** Six weeks after the start in four more countries, 118 photos showed the same slip of
   paper: "Return not required" *(handbook 16.6)*. The model had read it and believed it. Threat model 1.1
   answers this.
-- **The four cases have one thing in common.** Each time a rule existed, and each time it stood in a
-  place where something could be read but not enforced.
+- **The incidents have one thing in common.** Each time a control existed and did what it said. It said
+  something other than what it was for: a sentence, a payment, a click, a dangerous word, a second source.
 
 ## Provenance
 

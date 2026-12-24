@@ -322,10 +322,10 @@ components:
       description: The request is not valid, for example more units than were delivered
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     TooManyRequests:
-      description: Rate limit of all AI applications together reached; the request was not processed
+      description: Rate limit of all AI applications together reached, 800 calls an hour and 150 for getIntention; the request was not processed
       headers:
         Retry-After: {schema: {type: integer}}
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     Unavailable:
-      description: No answer from the order system; for a writing operation the result is unknown
+      description: No answer from the order system, and for a writing operation the result is unknown; or operation-paused, and nothing was processed
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}

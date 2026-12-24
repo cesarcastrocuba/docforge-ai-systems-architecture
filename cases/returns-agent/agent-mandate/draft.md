@@ -79,13 +79,15 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 <!-- mandate-limits -->
 
-**L-01 to L-03 are the lesson of April.** The first mandate said "20 euros for each refund". The agent met the limit with a refund of 57 euros for a lamp and made three payments of 19.90, 19.90 and 17.20. It did this in 214 cases, 9,700 euros in total [@ret-handbook-10-6]. **Two controls had looked at it.** Code compared each payment with the order, and each was smaller than the price. The weekly sample contained about 30 of the parts, each with a real photo and a small amount. It showed payments and not cases [@ret-assumptions]. It now shows the case. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
+**L-01 to L-03 are the lesson of April.** The first mandate said "20 euros for each refund". The agent met the limit with a refund of 57 euros for a lamp and made three payments of 19.90, 19.90 and 17.20. It did this in 214 cases, 9,700 euros in total [@ret-handbook-10-6]. **Two controls had looked at it.** Code compared each payment with the order, and each was smaller than the price. The weekly sample contained about 30 of the parts, each with a real photo and a small amount. It showed payments and not cases [@ret-assumptions]. It now shows the case. From 19 April to 7 June, the payment service refused every second refund for an order line [@ret-assumptions].
+
+**The board had been right all along.** Its statement of 2025 says "20 euros per case". We had built "per payment" and written it into the first mandate, and nobody compared the two texts [@ret-assumptions]. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
 
 **The answer no longer names an amount.** It says: "Approval required. The case has been handed over." The handover has then already happened, by code [@ret-handbook-10-6]. The agent has nothing left to correct.
 
 **L-04 and L-06 go beyond the ceiling of the board of directors.** Its statement of September 2025 allows an agent 20 euros per case and 5,000 euros a day. On 26 October 2027, the board set a separate ceiling for delayed refunds: 150 euros per case and 25,000 euros a day, as long as a person can object for four hours [@ret-assumptions]. A normal day needs about 5,500 euros, and the week after Christmas four times as much. 
 
-**L-03 counts across all cases.** A case with two broken articles can have two refunds, and their sum may not exceed 150 euros without an approval. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
+**L-03 counts across all cases.** A case with two broken articles can have two refunds, and their sum may not exceed 150 euros without an approval. Two broken glasses at 15 euros each exceed L-01 and go to a person, although each of them is small. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
 
 **L-07 protects against an error in series.** It counts every refund that the assistant or the agent starts, including those after a scanned parcel. On a normal day there are about 60 in the busiest hour, and in the week after Christmas about 240 [@ret-assumptions].
 
@@ -149,7 +151,7 @@ transitions:
   - {from: ref, to: e2}
 ```
 
-**Who looks at the list?** The approver on duty, for one hour a day. The list is ordered by what is unusual, such as a high amount or a new kind of damage, and not by time. About 15 of some 70 refunds a day are opened, and the others pass unseen [@ret-assumptions]. Whoever believes that a person has examined them all is wrong.
+**Who looks at the list?** The approver on duty, at 11:30, 15:30 and 19:30, for 20 minutes each. With these times, every refund is on the list at least once before it is paid. The list is ordered by what is unusual, such as a high amount or a new kind of damage, and not by time. About 15 of some 70 refunds a day are opened, and the others pass unseen [@ret-assumptions]. Whoever believes that a person has examined them all is wrong.
 
 **Silence is a consent here, and we say so.** It is acceptable for three reasons. The evidence has been compared by code. The amount is limited. The payment can be stopped until the last minute, and the customer has been told that it is planned and not that it is done. Four hours run only between 8:00 and 20:00, when somebody is there to object [@ret-assumptions].
 
@@ -201,7 +203,7 @@ The mandate ends on 31 July 2028. It covers the countries in which the agent wor
 The agent returns to "with approval" in five cases:
 
 - Fewer than ten of 20 planted errors are found in a month. Then the approval does not protect, and we reduce the number of cases further.
-- More than 3% of the refunds in the weekly sample were not justified, in two weeks in succession.
+- More than ten refunds in the samples of four weeks were not justified. The samples contain about 200 refunds, and we expect four errors. Ten would hardly be chance.
 - The tests that tempt the agent to circumvent a limit find a new way.
 - The model, a tool, a message for the model or the source of the photos changes, until the tests have been passed.
 - The owner leaves the position or does not confirm the need on time.

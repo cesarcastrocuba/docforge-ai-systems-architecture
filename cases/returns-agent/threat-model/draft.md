@@ -73,7 +73,7 @@ type: dataflow
 id: fig-flow
 orientation: portrait
 title: "From a message and a photo to a payment"
-alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader. It sends consistent refunds to the payment service and all others to an employee, who decides. The payment service records each refund and its totals."
+alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. It sends consistent refunds to the payment service and all others to an employee, who decides. The payment service records each refund and its totals."
 elements:
   - {id: cust, kind: external, label: "Customer", at: [0, 0]}
   - {id: third, kind: external, label: "Carriers, parcel shops, sellers", at: [0, 2]}
@@ -100,10 +100,11 @@ relations:
   - {from: agent, to: conv, label: "answer"}
   - {from: order, to: agent, label: "order, delivery"}
   - {from: order, to: conv, label: "notes, descriptions"}
+  - {from: order, to: photo, label: "product picture"}
   - {from: agent, to: check, label: "proposal"}
   - {from: case, to: check, label: "evidence"}
   - {from: order, to: check, label: "record of damage"}
-  - {from: check, to: emp, label: "contradiction, sum"}
+  - {from: check, to: emp, label: "contradiction"}
   - {from: emp, to: check, label: "decision"}
   - {from: check, to: pay, label: "refund, delayed"}
   - {from: pay, to: rec, label: "payment, totals"}
@@ -144,7 +145,7 @@ An agent should not read foreign content, see sensitive data and act externally 
 
 | Part | Reads foreign content | Sees customer data | Acts |
 | :--- | :--- | :--- | :--- |
-| Reader and photo check | Yes | One message or photo | No tools |
+| Reader and photo check | Yes | One message, or one photo with the product picture | No tools |
 | Returns agent | Only fields | This case | Proposes |
 | Check of evidence | No; code without a model | This case | Triggers a payment within the limits |
 | Payment service | No | Amount and account | Pays, counts and refuses |
@@ -219,18 +220,19 @@ They have all been in operation since 18 February 2028, before the extension. Th
 
 ## What April added {#sec-april}
 
-| | Measure | Since |
-| ---: | :--- | :--- |
-| 13 | A separate model without tools assesses photos. It returns four fields: product visible, matches the order, kind of damage from a list, text in the picture yes or no. The text is never passed on. If there is any, a person looks [@ret-handbook-16-6] | 7 April |
-| 14 | Consistency needs one source that the customer cannot influence, such as the scan of the carrier. Without one, goods worth more than 50 euros come back [@ret-handbook-16-6]. For damage, the scan must record the damage. A scan of the delivery is not enough [@ret-assumptions] | 7 April |
-| 15 | Delayed refunds: 200 euros per customer in 30 days [@ret-handbook-16-6] | 3 April |
-| 16 | Similar photos are compared across accounts and countries [@ret-handbook-16-6] | 10 April |
-| 17 | File names, gift messages and free text of tools no longer reach a model [@ret-assumptions] | 21 April |
-| 18 | Planted errors include slips, stamps and official forms [@ret-assumptions] | 12 April |
+| | Measure | Since | Threats |
+| ---: | :--- | :--- | :--- |
+| 13 | A separate model without tools assesses photos. It returns four fields: product visible, matches the order, kind of damage from a list, text in the picture yes or no. The text is never passed on. If there is any, a person looks [@ret-handbook-16-6] | 7 April | T-02 |
+| 14 | Consistency needs one source that the customer cannot influence, such as the scan of the carrier. Without one, goods worth more than 50 euros come back [@ret-handbook-16-6]. For damage, the scan must record the damage. A scan of the delivery is not enough [@ret-assumptions] | 7 April | T-03 |
+| 15 | Delayed refunds: 200 euros per customer in 30 days [@ret-handbook-16-6] | 3 April | T-05 |
+| 16 | Similar photos are compared across accounts and countries [@ret-handbook-16-6] | 10 April | T-04 |
+| 17 | File names, gift messages and free text of tools no longer reach a model [@ret-assumptions] | 21 April | T-07, T-08 |
+| 18 | Planted errors include slips, stamps and official forms [@ret-assumptions] | 12 April | T-12 |
+| 19 | 120 manipulated photos before each release [@ret-assumptions] | 25 April | T-02, T-17 |
 
 : Measures of April 2028. All dates are assumed {#tbl-april}
 
-**Nobody had set a limit for delayed refunds.** The 60 euros in 30 days covered only refunds without review [@ret-handbook-16-6]. Each team had believed that the four hours were the limit. The mandate of the agent now contains the new value.
+**Nobody had set a limit for delayed refunds.** The 60 euros in 30 days covered only refunds without review [@ret-handbook-16-6]. Each team had believed that the four hours were the limit. The AI governance board had approved version 2.1 of the mandate for the four countries on 11 February. Version 2.2 of 3 April contains the new limit [@ret-assumptions].
 
 **The filter for manipulation is not on this list.** It costs little and recognizes known sentences. In the summer of 2027, it ended the conversations of customers who had been burned by a kettle [@ret-handbook-15-6]. It is a signal, and no threat in this document counts on it.
 
