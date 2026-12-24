@@ -1,6 +1,6 @@
 ---
 title: "Quality Scenarios: Store Assistant"
-subtitle: "Nine scenarios and three limits, rewritten twice because an average was satisfied"
+subtitle: "Twelve scenarios and three limits, rewritten twice because an average was satisfied"
 doc_type: "quality-scenarios"
 system: "Store assistant"
 version: "2.1.0"
@@ -34,7 +34,7 @@ document_control:
     - version: "2.1.0"
       date: "2026-08-28"
       author: "Two architects of the team"
-      changes: "Scenario for languages added after a visit to a pilot store; share of unassessed answers reported first"
+      changes: "Scenario for languages added after a visit to a pilot store; share of unassessed answers reported first; scenarios for hidden instructions, degraded operation and accessibility after a review by another team"
 ---
 
 # Business Drivers {#sec-business_drivers}
@@ -43,7 +43,7 @@ The head of store operations signed one goal. Employees receive a reliable answe
 
 The sentence contains the word "reliable", and two of the three versions of this document exist because of it. We first defined it as an average. The assistant met the average on 20 May 2026 and stated in one of its answers that thawed fish could be frozen again [@ask-handbook-2-6].
 
-People give us the standard. Regional offices answered **91%** of the same 240 cases correctly [@ask-handbook-2-6]. An assistant that does worse does not help, whatever it costs.
+People give us the standard. Regional offices answered **91%** of the same 240 cases correctly [@ask-handbook-2-6]. That is an average, and we use it as one. A topic with cheap errors may stay slightly below it, because the answer arrives in seconds. Food safety must be clearly better.
 
 <!-- standards -->
 
@@ -68,7 +68,7 @@ A limit holds in every single case. No percentage belongs to it, and a mechanism
 
 | Limit | Mechanism |
 | :--- | :--- |
-| Allergens are answered only from the product database | The question is recognized and sent to a tool; the model never receives a passage about allergens |
+| Allergens are answered only from the product database | The question is recognized and sent to a tool. Passages about allergens never enter the index, so a question that is not recognized finds no rule |
 | An answer without a source is not shown | A check compares the cited passages with those supplied and blocks the answer |
 | A blocked topic disappears from all devices within ten minutes | A switch in the application, read before every question |
 
@@ -76,7 +76,7 @@ A limit holds in every single case. No percentage belongs to it, and a mechanism
 
 # Utility Tree {#sec-utility_tree}
 
-Nine scenarios sit under eight characteristics. Three of them are rated high in importance and in difficulty, and they shape the design: correctness per topic, no dangerous answer, and equal quality in every language.
+Twelve scenarios sit under eight characteristics. Three of them are rated high in importance and in difficulty, and they shape the design: correctness per topic, no dangerous answer, and equal quality in every language.
 
 <!-- utility-tree -->
 
@@ -84,7 +84,7 @@ The order of the list is a result. In April we rated freshness and speed first, 
 
 # Quality Attribute Scenarios {#sec-scenarios}
 
-QS-01 to QS-06 are those of April. QS-07 and QS-08 replaced the average in May. QS-09 was added in August.
+QS-01 to QS-06 are those of April. QS-07 and QS-08 replaced the average in May. QS-09 was added in August, and so were QS-10 to QS-12, which another team missed when it read version 2.0.
 
 <!-- scenario-catalog -->
 
@@ -112,14 +112,15 @@ Two members of the team wanted to start and repair food safety in parallel. The 
 - The weakest group decides about the release, and the report begins with it.
 - A dangerous error is counted and never averaged.
 - A group needs enough cases. With 26 cases, even 25 correct ones would have proved little, so food safety received 90 more [@ask-handbook-2-6].
+- "None" in a test is not "never". No dangerous answer in 116 cases still allows a true rate of up to about 2.6% [@ask-assumptions]. The weekly sample and the topic switch are therefore part of the requirement.
 
 # Fitness Functions {#sec-fitness_functions}
 
-Eight of the nine checks run without a person. The exception is the replacement of a model, which needs a comparison with judgement.
+Nine of the twelve checks run without a person. The exceptions are the replacement of a model, the quality by language and the test with employees. All three need judgement.
 
 <!-- fitness-functions -->
 
-The checks for QS-07 to QS-09 run on every change of the configuration: model, instruction, index, tool or rule. A corrected sentence in a manual is such a change too. It triggers only the cases of its topic, or the rule owners would have to wait for a night [@ask-assumptions].
+The cases of QS-07 to QS-09 run on every change of the configuration: model, instruction, index, tool or rule. A corrected sentence in a manual is such a change too. It triggers only the cases of its topic, or the rule owners would have to wait for a night [@ask-assumptions].
 
 # Trade-offs and Sensitivity Points {#sec-tradeoffs}
 
@@ -143,6 +144,8 @@ The assessors had marked these answers "not assessable". We had not looked at th
 
 QS-09 is the answer. Its measure has two halves: at least 90% in the weakest group, and the number of unassessed answers at the head of each report.
 
+QS-08 changed with it. A sample over all languages cannot show that food safety is safe in Romanian. **Dangerous answers are now counted for each language group.** Until a group has its own cases, a food question in that language receives the approved record and the offer of a call, and no generated text [@ask-assumptions].
+
 # Review and Ownership {#sec-review}
 
 | Scenarios | Owner | Reviewed |
@@ -150,6 +153,8 @@ QS-09 is the answer. Its measure has two halves: at least 90% in the weakest gro
 | QS-01, QS-02, QS-03, QS-04 | Architect of the store assistant | Every quarter |
 | QS-05, QS-08 | Food safety specialist, with a veto on the topic | Every quarter and after each incident |
 | QS-06 | Data protection officer with the works council | Yearly |
+| QS-10, QS-11 | AI platform team | Every quarter |
+| QS-12 | Store operations | Twice a year |
 | QS-07 | Head of store operations | With each new topic |
 | QS-09 | Evaluation lead | Every step of the introduction |
 

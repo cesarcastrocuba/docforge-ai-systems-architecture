@@ -23,7 +23,7 @@ assumptions:
     why: "The handbook describes the pattern in general and not per topic."
     status: proposed
   - id: scenario-details
-    value: "Artifact, environment, ratings and fitness function of each scenario; synthetic rule for freshness; quarterly comparison of models; owners and rhythm of reviews; only the cases of a topic run after a change in its manual"
+    value: "Artifact, environment, ratings and fitness function of each scenario; synthetic rule for freshness; quarterly comparison of models; owners and rhythm of reviews; only the cases of a topic run after a change in its manual; scenarios QS-10 to QS-12 with their measures; food safety per language group"
     used_in: [quality-scenarios]
     why: "The handbook gives the measures of five scenarios, the thresholds and the limits."
     status: proposed
@@ -33,7 +33,7 @@ assumptions:
     why: "The handbook gives totals and the share for food safety. The counts agree with them after rounding."
     status: proposed
   - id: evaluation-method
-    value: "Four of nine models excluded and two set aside; support for at least a year; criteria, weights of 2 June, anchors and scores; totals under other weightings; half a day per model; blind assessment"
+    value: "Four of nine models excluded and two set aside; support for at least a year; criteria, weights of 2 June, anchors and scores; totals under other weightings, also at 0.9 cents; first words as the 95th percentile in the laboratory; half a day per model; blind assessment"
     used_in: [tech-eval]
     why: "The handbook gives the procedure in Section 4.3 and the result in 4.6."
     status: proposed
@@ -53,14 +53,14 @@ assumptions:
     why: "The handbook names the judge and the weekly sample, not its size at this time."
     status: proposed
   - id: design-details
-    value: "Product database answers within 300 ms; polling every ten minutes for two of four systems; allergen answers from a template; word list for allergens; two zones; peak of four times the average in fourteen opening hours; trace with the full hour and without device"
+    value: "Product database answers within 300 ms; polling every ten minutes for two of four systems; allergen answers from a template; word list for allergens; passages about allergens kept out of the index; two zones; peak of four times the average in fourteen opening hours; trace with the time to the minute and a random conversation number, without device; answers shown sentence by sentence after the check; previous release restored within 15 minutes; alerts and their limits; hidden instructions flagged during ingestion"
     used_in: [sad]
     why: "The handbook gives the structure and the limits, not these values."
     status: proposed
   - id: topic-switch-drill
-    value: "Seven minutes to the last device in the drill of 21 August"
+    value: "Seven minutes to the last device in the drill of 20 August in the twelve pilot stores"
     used_in: [sad]
-    why: "The readiness review of the governance examples reports seven minutes; the date is ours."
+    why: "The readiness review of the governance examples reports the result and the date."
     status: proposed
   - id: failure-behaviour
     value: "The behaviour of the system for each failure"
@@ -68,7 +68,7 @@ assumptions:
     why: "The handbook treats fallback in Chapter 19 for other systems."
     status: proposed
   - id: pilot-evidence
-    value: "Returns 92%, promotions 90%, cash handling 91% in the pilot; 392 of 400 answers on food safety correct"
+    value: "Returns 92%, promotions 90%, cash handling 91% in the pilot; 392 of 400 answers on food safety correct and none dangerous; 95% of the questions within 2.6 seconds in the pilot stores; upper limits of 0.75% for zero in 400 and 2.6% for zero in 116 (one-sided 95%); about 990 food questions a day at full extension (11% of 9,000)"
     used_in: [sad]
     why: "The readiness review of the governance examples reports these results."
     status: proposed

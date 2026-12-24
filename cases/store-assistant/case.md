@@ -51,7 +51,7 @@ and which part of the system must never leave the decision to a model.
 | Answer quickly | Time to a reliable answer | 11 minutes | Two minutes *(handbook 2.6)* |
 | Relieve the regional offices | Calls a month | 5,200 | A third fewer within six months *(handbook 2.6)* |
 | Be right in every topic | Correct answers per topic | 91% by telephone, all topics | 88% to 97%, by the cost of an error *(handbook 2.6)* |
-| Harm nobody | Dangerous answers on food safety | Not known | None *(handbook 2.6)* |
+| Harm nobody | Dangerous answers on food safety | Not known | None in the test, and a weekly sample afterwards *(handbook 2.6; sample assumed)* |
 | Stay affordable | Cost of operation | 0.40 euros a question | 60,000 euros a year at 9,000 questions a day *(handbook 4.6)* |
 
 ## 6. Scope
@@ -122,8 +122,7 @@ The calendar, the results per topic, the details of the design and the drill are
 
 - **The first average** hid food safety. 91% was reached, and one topic stood at 65%
   *(handbook 2.6)*. The date moved, and the requirement was rewritten.
-- **The second average** hid the languages. 93% was reported, and a third of the questions had not been
-  assessed *(handbook 4.6)*.
+- **The second average** hid the languages. 93% was reported, and answers in languages that the assessors could not read had not been assessed *(handbook 4.6)*.
 - **The third error** was a kindness. A developer corrected facts in the instruction, 31 times, until a
   correct manual and a wrong answer stood side by side *(handbook 1.6)*.
 - **What the documents did not see.** Six weeks after the extension, a store reported an odd answer about
@@ -132,11 +131,10 @@ The calendar, the results per topic, the details of the design and the drill are
   somebody else's question. The history now ends after four minutes *(handbook 7.6)*. The context view
   of the architecture document shows *a* store employee. In reality, up to fourteen share a device.
 - **Later**, the assistant had grown to twelve topics, and a rebuild of the index then skipped
-  1,820 passages and reported success. The count of source and index that the architecture document
-  names as an answer to R-4 existed for both, and no step compared them. Now one does *(handbook 21.6)*.
+  1,820 passages and reported success. The architecture document had named a count of source and index as the answer to R-4. Both were counted, and no step compared the two. Now one does *(handbook 21.6)*.
 
 ## Provenance
 
-The facts come from Sections 1.6, 2.2 to 2.6, 4.2 to 4.6, 5.3, 6.6, 7.1, 7.6 and 21.6 of the *AI
+The facts come from Sections 1.6, 2.2 to 2.6, 4.2 to 4.6, 5.3, 6.1, 6.6, 7.1, 7.6 and 21.6 of the *AI
 Systems Architecture Handbook*. The results of the pilot agree with the readiness review in the AI
 governance examples.

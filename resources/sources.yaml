@@ -50,3 +50,8 @@ sources:
     title: "A reliable answer in the store: illustrative assumptions (cases/store-assistant/assumptions.yaml)"
     publisher: "DocForge AI systems architecture examples"
     date: "2026-12-24"
+  - id: ask-handbook-6-1
+    title: "AI Systems Architecture Handbook, Section 6.1: Ingestion and Chunking"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"

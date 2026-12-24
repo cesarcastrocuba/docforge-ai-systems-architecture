@@ -1,5 +1,5 @@
 ---
-title: "We corrected the store assistant three times, and never the model"
+title: "We corrected the store assistant three times, and a better model was never the whole answer"
 subtitle: "Lessons for the teams of the other AI uses"
 author: "Architect of the store assistant"
 doc_type: "presentation"
@@ -12,11 +12,11 @@ variants: [full, condensed]
 
 <!-- layout: title -->
 Kicker: Teams of the twelve funded AI uses · 11 September 2026
-# We corrected the store assistant three times, and never the model
+# We corrected the store assistant three times, and a better model was never the whole answer
 Lessons for the teams of the other AI uses
 
 Note:
-Forty stores use the assistant since 31 August. You will meet the same questions in your own projects, so I will spend most of the time on what went wrong. At the end I ask each team for one thing.
+Forty stores have used the assistant since 31 August. You will meet the same questions in your own projects, so I will spend most of the time on what went wrong. At the end I ask each team for one thing.
 
 ---
 
@@ -53,19 +53,19 @@ There is no agent in this system. The steps are always the same, so code knows t
 
 <!-- layout: comparison -->
 Kicker: From the prototype to the system
-# Less context and a smaller model gave better answers for less money
+# Less context improved the answers, and smaller models cut the cost
 
 | Measure | Prototype or first version | September 2026 |
 | :--- | :--- | :--- |
 | Cost per question | 40 cents | 0.9 cents {.highlight} |
 | Tokens per question | 19,000 | At most 6,000 |
-| First words | 2.2 seconds | 0.9 seconds |
-| Correct answers | 71%, first version | 92%, all languages |
+| First words, laboratory | 2.2 seconds | 0.9 seconds |
+| Correct answers | 71% of 60 cases | 92% of 400 in the pilot |
 
 Source: [@ask-assumptions]
 
 Note:
-The 40 cents are the prototype. The 19,000 tokens, the 2.2 seconds and the 71% belong to our own first versions. We removed passages, tools and half of the instruction, one at a time, with a test run after each. Nothing got worse, and the result was two points better.
+The 40 cents are the prototype. The 19,000 tokens, the 2.2 seconds and the 71% belong to our own first versions. We removed passages, tools and half of the instruction, one at a time, with a test run after each. Nothing got worse, and the result was two points better. The smaller models came later, and they were cheaper and not better. Do not read the last line as one series: 71% comes from 60 cases in the laboratory and 92% from 400 real answers in the pilot.
 
 ---
 
@@ -89,7 +89,7 @@ Kicker: First correction, 20 May
 Source: [@ask-assumptions]
 
 Note:
-The target was 90% on average, and we had reached it two weeks early. The food safety specialist read the 22 wrong answers that evening, out of curiosity. Nine were theirs. We moved the pilot by three weeks and started without the topic. The cause was no model either: tables had lost their headings when we split the text.
+The target was 90% on average, and we had reached it two weeks early. The food safety specialist read the 22 wrong answers that evening, out of curiosity. Nine were theirs. We moved the pilot by three weeks and started without the topic. The cause was not the model: tables had lost their headings when we split the text.
 
 ---
 
@@ -107,11 +107,12 @@ Kicker: Second correction, August
 Source: [@ask-handbook-4-6]
 
 Note:
-The assessors had marked answers they could not read as "not assessable". It was in the table, in a column we skipped. We found it because an architect spent a day in a store. Now those questions go to a larger model, and for the eleven rarest languages we show the official rule with a simple translation. Our reports begin with the number of answers nobody assessed.
+The assessors had marked answers they could not read as "not assessable". It was in the table, in a column we skipped. We found it because an architect spent a day in a store. Now those questions go to a larger model, which is the one time that a model was part of the answer. The cases, the report and the official rule beside the answer did the rest, and for the eleven rarest languages we show the official rule with a simple translation. Our reports begin with the number of answers nobody assessed.
 
 ---
 
 <!-- layout: content -->
+<!-- condensed: keep -->
 Kicker: Third correction, 26 August
 # We had put 31 facts into the instruction, and one of them expired
 
@@ -124,13 +125,13 @@ items:
   - {label: "Help", text: "A fact goes into the instruction"}
   - {label: "Habit", text: "31 facts by late August"}
   - {label: "Change", text: "The manual is corrected"}
-  - {label: "Harm", text: "40 customers, wrong period"}
+  - {label: "Harm", text: "About 40 customers, wrong period"}
 ```
 
 Source: [@ask-handbook-1-6]
 
 Note:
-The first of these sentences was correct and helped a store within an hour. That is what makes it hard to forbid. The instruction beat the source, and the answer cited the new page beside the old number. Nineteen sentences became corrections in the manuals, seven were superfluous and five were real rules of behaviour. The pipeline now rejects numbers, periods and product names in an instruction.
+The first of these sentences was correct and helped at once. That is what makes it hard to forbid. The instruction beat the source, and the answer cited the new page beside the old number. Nineteen sentences became corrections in the manuals, seven were superfluous and five were real rules of behaviour. The pipeline now rejects numbers, periods and product names in an instruction.
 
 ---
 
