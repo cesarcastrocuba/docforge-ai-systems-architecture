@@ -52,7 +52,9 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 "Recovery point zero" means that no confirmed step may be lost. A customer who has given the order number does not give it twice, and a return that exists is not created again.
 
-**The tolerance of four hours comes from people.** In four hours of a busy afternoon, about 900 customers bring a return. If employees took all of them, 60 would be needed [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
+**The tolerance of four hours is a decision of the business, and the harm behind it grows with time.** In the first hours, a customer who is told "please come back later" can still finish on the same day. After about four hours, the return moves to the next day, a third of these customers call, and the shipping promise of three days begins to slip [@scc-assumptions]. The head of customer operations set the limit there.
+
+**People cannot be the way through.** From the first hour on, a busy afternoon would need 60 employees [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
 **Why 500 and not 900?** On an ordinary Tuesday, a sixth of the 1,400 returns arrive in the busiest hour. In the week after Christmas 2026 it was an eighth, because people were at home all day [@scc-assumptions]. If the peak had the ordinary shape, about 670 would arrive, and at four times the usual Tuesday 900. The plan then still holds, but more slowly: the second model takes 585 of them under its new quota, the form takes the rest, and the queue for the order system grows to about an hour.
 
@@ -204,20 +206,22 @@ Three events tell the story of this plan:
 
 **19 October, the form.** Forty employees played customers and registered 60 returns. All 47 simple ones received their label. Of the 13 difficult ones, two were promised a decision on a Sunday. The calendar of working days was corrected on 21 October and tested with 30 dates. No real customer has used the form yet, so the result is "partial".
 
-**Why the entry is yellow and not green.** Six things are open:
+**Why the entry is yellow and not green.** The second model passed its hour. It is "partial" all the same, and so is the whole return by conversation, because of the first, the fifth and the last line of this table. Six things are open:
 
 | Open | What we do | Owner | Date |
 | :--- | :--- | :--- | :--- |
-| The quota of the second model covers 300 returns an hour, and the week after Christmas needs 500 | Quota for 650 ordered; load test with the full volume | AI platform team | 10 November 2027 |
-| The interface to the order system allows 800 calls an hour, and the peak needs 950 | Queue for new returns: created within 30 minutes, with the sentence "the confirmation follows by e-mail"; tested with 6,000 requests of employees at the same time | Order services team | 10 November 2027 |
-| The second zone of the frame and of the history has not been tried | Switch in the afternoon, with the count of returns and labels | AI platform team | 4 November 2027 |
-| The form has not met customers | One hour for 10% of customers, on a quiet morning | Solution architect | 9 November 2027 |
-| Four hours have never been tried; the longest run of the corrected design was one hour | Four hours on a normal working day, with the load test | AI platform team | 10 November 2027 |
+| The quota of the second model covers 300 returns an hour, and the week after Christmas needs 500 | Quota for 650 ordered and promised for 3 November; load test with the full volume | AI platform team | 4 November 2027 |
+| The interface to the order system allows 800 calls an hour, and the peak needs 950 | Queue for new returns: created within 30 minutes, with the sentence "the confirmation follows by e-mail"; tested with 6,000 requests of employees at the same time | Order services team | 4 November 2027 |
+| The second zone of the frame and of the history has not been tried | Switch in the afternoon, with the count of returns and labels | AI platform team | 5 November 2027 |
+| The form has not met customers | One hour for 10% of customers, on a quiet morning | Solution architect | 10 November 2027 |
+| Four hours have never been tried; the longest run of the corrected design was one hour | Four hours on a Tuesday, one day after the new refund rules of the agent begin; the count includes refunds that wait for an objection | AI platform team | 9 November 2027 |
 | The loss of a whole cloud region has not been tried with this service | Part of the yearly exercise with all critical uses; until then the form is the answer, and the chief operating officer accepts the risk for this Christmas | AI platform team | March 2028 |
 
 : Open items [@scc-assumptions] {#tbl-open}
 
-All but the last must be finished before the freeze in the middle of November. If the quota does not come, the overflow rule applies: the second model takes about 270 returns in the busiest hour and the form the other 230.
+All but the last must be finished before the freeze in the middle of November. The afternoons of 11 and 12 November are kept free for a repair and a second attempt.
+
+**If something is not ready:** without the quota, the overflow rule applies. The second model takes about 270 returns in the busiest hour and the form the other 230. Without the queue, the common limit rises to 950 calls for the two weeks after Christmas. That takes almost the whole reserve of the order system, so it is a decision for the head of the order services team, on 11 November.
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
@@ -227,6 +231,6 @@ All but the last must be finished before the freeze in the middle of November. I
 
 **Exercised twice a year,** once in the afternoon and once without notice. The next one is planned for April 2028.
 
-The plan costs about 400 euros a month in tests and minimum use of the second model. The project of the spring took 61 days of work [@scc-handbook-19-6], and the corrections of September and October took 24 more [@scc-assumptions].
+In June, tests and minimum use of the second model cost about 400 euros a month [@scc-handbook-19-6]. The price of the larger quota is not agreed yet; it will be added to this plan with the contract. The project of the spring took 61 days of work, and the corrections of September and October took 24 more [@scc-assumptions].
 
 The plan is reviewed in April 2028, and within ten days after each use of level 2 or 3. A new tool, a new model or a new country calls for a review as well. The question for each review is the one that June did not ask: **which end did we look at?**
