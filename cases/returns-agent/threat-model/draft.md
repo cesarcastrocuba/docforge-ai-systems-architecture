@@ -35,7 +35,7 @@ document_control:
 
 The returns agent pays money on the word of a model. Refunds of 20 to 150 euros are paid after four hours, unless an employee objects [@ret-handbook-13-6]. This model covers the path from a customer's message to the payment. It does not cover the order and payment systems themselves, which have their own models.
 
-**This version corrects an omission.** Six people analysed the agent for nine days in the autumn of 2027. They found 41 threats and agreed on 12 measures. A test with 300 manipulated messages did not lead to one unauthorized action [@ret-handbook-16-6]. On 21 February 2028, the agent started in four more countries [@ret-assumptions]. In the sixth week, a slip of paper in a photo opened the cash box.
+**This version corrects an omission.** Six people shared nine days of analysis in the autumn of 2027. They found 41 threats and agreed on 12 measures. A test with 300 manipulated messages did not lead to one unauthorized action [@ret-handbook-16-6]. On 21 February 2028, the agent started in four more countries [@ret-assumptions]. In the sixth week, a slip of paper in a photo opened the cash box.
 
 ## What happened in March {#sec-march}
 
@@ -73,7 +73,7 @@ type: dataflow
 id: fig-flow
 orientation: portrait
 title: "From a message and a photo to a payment"
-alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. It sends consistent refunds to the payment service and all others to an employee, who decides. The payment service records each refund and its totals."
+alt: "The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. It holds consistent refunds for four hours and then sends them to the payment service. An employee sees the waiting list and the photos, can object, and decides all other cases. The payment service records each refund and its totals."
 elements:
   - {id: cust, kind: external, label: "Customer", at: [0, 0]}
   - {id: third, kind: external, label: "Carriers, parcel shops, sellers", at: [0, 2]}
@@ -95,7 +95,7 @@ relations:
   - {from: third, to: photo, label: "photos"}
   - {from: third, to: order, label: "scans, notes, descriptions"}
   - {from: conv, to: case, label: "fields"}
-  - {from: photo, to: case, label: "four fields"}
+  - {from: photo, to: case, label: "photo, four fields"}
   - {from: case, to: agent, label: "fields"}
   - {from: agent, to: conv, label: "answer"}
   - {from: order, to: agent, label: "order, delivery"}
@@ -104,8 +104,9 @@ relations:
   - {from: agent, to: check, label: "proposal"}
   - {from: case, to: check, label: "evidence"}
   - {from: order, to: check, label: "record of damage"}
-  - {from: check, to: emp, label: "contradiction"}
-  - {from: emp, to: check, label: "decision"}
+  - {from: check, to: emp, label: "waiting list, cases"}
+  - {from: case, to: emp, label: "photo, words"}
+  - {from: emp, to: check, label: "objection, decision"}
   - {from: check, to: pay, label: "refund, delayed"}
   - {from: pay, to: rec, label: "payment, totals"}
 ```
@@ -131,11 +132,11 @@ This question now belongs to every arrow. It gave us 14 channels in place of nin
 | 11 | **File name** | Customer | Not at all; replaced by a number |
 | 12 | **Note from a parcel shop** | Staff of the shop, customer | Reader, fixed fields |
 | 13 | **Gift message** | Whoever placed the order | Not at all |
-| 14 | **Description by a marketplace seller** | Seller | Reader, fixed fields, once per change |
+| 14 | **Description by a marketplace seller**, and the product picture | Seller | Reader or photo check, fixed fields, once per change |
 
 : Fourteen channels. The five in bold come from the handbook [@ret-handbook-16-6]; the other nine and the last column are ours [@ret-assumptions] {#tbl-channels}
 
-Channels 5, 6 and 8 are not drawn. The first two enter the case file through the reader, and the policy belongs to the version of the agent.
+The agent never reads the photo in the case file, and the employee does. Channels 5, 6 and 8 are not drawn. The first two enter the case file through the reader, and the policy belongs to the version of the agent.
 
 Only channel 8 is under our sole control. Every other text is treated as foreign, whoever delivers it.
 
@@ -157,7 +158,7 @@ An agent should not read foreign content, see sensitive data and act externally 
 - **Conversation service to agent:** fields from a list, with a mark for their origin.
 - **Agent to systems:** its own identity with delegated rights of the customer. No tool has a field for a customer number [@ret-handbook-16-6].
 - **Answer to the customer:** links to three domains only [@ret-handbook-16-6].
-- **Payment service:** accepts refunds only from the check of evidence, not from the agent.
+- **Payment service:** accepts refunds only from the check of evidence, not from the agent. The operation for small refunds in the order interface was closed for all AI applications in February 2028, and the assistant's fixed process uses the same check [@ret-assumptions].
 
 # Threats {#sec-threats}
 
@@ -171,16 +172,17 @@ The first analysis had 41 entries. Four new threats, T-02, T-04, T-07 and T-08, 
 type: attack-tree
 id: fig-tree
 title: "Get money for goods that arrived intact"
-alt: "The goal is to get money for goods that arrived intact. Four ways lead there. Convince the model by writing in a photo, answered by four fixed fields and a look by a person. Provide two sources that agree, answered by an independent source or the return of the goods. Use a recipe many times, answered by comparing similar photos and by 200 euros in 30 days. Convince the employee, answered by planted slips and by showing similar cases."
+alt: "The goal is to get money for goods that arrived intact. Three ways lead there. The first needs two steps: writing in the photo convinces the model, and the message says the same. The second is a staged photo without writing. The third is a slip that convinces the approver. Below each step stand the measures that answer it."
 nodes:
   - {id: goal, label: "Money for intact goods"}
-  - {id: read, label: "Writing in the photo convinces the model", parent: goal, feasibility: high, mitigations: ["Four fixed fields", "A person looks"]}
-  - {id: agree, label: "Message and photo tell the same story", parent: goal, feasibility: high, mitigations: ["Independent source", "Goods come back"]}
-  - {id: repeat, label: "Use the recipe many times", parent: goal, feasibility: high, mitigations: ["Similar photos", "200 euros in 30 days"]}
-  - {id: person, label: "The slip convinces the employee", parent: goal, feasibility: high, mitigations: ["Planted slips", "Similar cases shown"]}
+  - {id: story, label: "A story that agrees with itself", parent: goal, gate: and}
+  - {id: read, label: "Writing in the photo convinces the model", parent: story, feasibility: high, mitigations: ["Four fixed fields", "A person looks"]}
+  - {id: agree, label: "The message says the same", parent: story, feasibility: high, mitigations: ["Independent source", "Goods come back"]}
+  - {id: staged, label: "A staged or generated photo without writing", parent: goal, feasibility: medium, mitigations: ["Independent source", "Similar photos"]}
+  - {id: person, label: "The slip convinces the approver", parent: goal, feasibility: high, mitigations: ["Planted slips", "Similar cases shown"]}
 ```
 
-The feasibility is that of March, before the new measures.
+The feasibility is that of March, before the new measures. **Repetition is no way of its own.** It multiplies every way that works. This is why similar photos are compared and why the refunds of a customer are added up.
 
 **No single measure would have been enough.** We calculated each of them for the 118 cases [@ret-assumptions]:
 
@@ -250,14 +252,14 @@ We use the list for agentic applications at the end, to see what we have forgott
 | ASI04 Agentic Supply Chain Vulnerabilities | T-13, T-17 |
 | ASI05 Unexpected Code Execution | None; the agent runs no code |
 | ASI06 Memory and Context Poisoning | T-07; the agent has no memory beyond the case |
-| ASI07 Insecure Inter-Agent Communication | None; the agent speaks to no other agent |
+| ASI07 Insecure Inter-Agent Communication | T-01, T-02; reader and photo check pass only fixed fields to the agent |
 | ASI08 Cascading Failures | T-14, T-15 |
-| ASI09 Human-Agent Trust Exploitation | T-03, T-12 |
+| ASI09 Human-Agent Trust Exploitation | T-03, T-04, T-12 |
 | ASI10 Rogue Agents | T-06, T-17 |
 
 : Cross-check, with the list of December 2025 {#tbl-owasp}
 
-The list was complete in 2027 as well. We had an answer for every line, and we had overlooked a channel. **A list of risks does not know our arrows.**
+T-11, T-16 and T-18 concern data and evidence and have no line in this list. The list was complete in 2027 as well. We had an answer for every line, and we had overlooked a channel. **A list of risks does not know our arrows.**
 
 # Residual Risk {#sec-residual_risk}
 

@@ -1,5 +1,5 @@
 id,actions,per,value,unit,enforced_by,when_reached
-L-01,A-03,case,20,euros,Payment service,The case is handed over by code
+L-01,A-03,case,20,euros,Payment service,Code moves the sum to the path of A-04
 L-02,A-03,customer,60,euros in 30 days,Payment service,The case is handed over by code
 L-03,A-03; A-04,total,1,refund per order line,Payment service,The case is handed over by code
 L-04,A-03; A-04,case,150,euros,Payment service,The refund waits for an approver

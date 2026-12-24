@@ -5,10 +5,10 @@ info:
   summary: Reading and changing orders, returns and small refunds for AI applications
   description: |
     The authoritative schema of the interface. The order server offers each operation as one
-    tool with the same fields, except getIntention, which only code calls. Amounts are integers in minor units; currencies use ISO 4217
+    tool with the same fields, except getIntentions, which only code calls. Amounts are integers in minor units; currencies use ISO 4217
     codes. The customer is always taken from the token and is never a parameter. Every writing
     operation needs an Idempotency-Key that the application derives from the case, the action,
-    the order or order line and the number of the wish. Errors use RFC 9457 problem details.
+    the order or order line and the number of the request. Errors use RFC 9457 problem details.
 servers:
   - url: https://orders.example/ai/v1
     description: Production endpoint (illustrative)
@@ -33,6 +33,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/OrderList"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
   /orders/{order_id}/delivery:
@@ -48,6 +49,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/Delivery"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
         "404": {$ref: "#/components/responses/NotFound"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
@@ -73,6 +75,8 @@ paths:
             application/json:
               schema: {$ref: "#/components/schemas/Delivery"}
         "202": {$ref: "#/components/responses/Processing"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
+        "403": {$ref: "#/components/responses/NotPermitted"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/SlotConflict"}
         "422": {$ref: "#/components/responses/Invalid"}
@@ -91,6 +95,7 @@ paths:
           content:
             application/json:
               schema: {$ref: "#/components/schemas/ReturnStatus"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
         "404": {$ref: "#/components/responses/NotFound"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
@@ -121,28 +126,35 @@ paths:
             application/json:
               schema: {$ref: "#/components/schemas/Return"}
         "202": {$ref: "#/components/responses/Processing"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
+        "403": {$ref: "#/components/responses/NotPermitted"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/ReturnConflict"}
         "422": {$ref: "#/components/responses/Invalid"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
-  /intentions/{key}:
+  /intentions:
     get:
-      operationId: getIntention
-      summary: What became of a writing call; for code, not offered as a tool
+      operationId: getIntentions
+      summary: What became of writing calls; for code, not offered as a tool
+      security:
+        - applicationToken: [intentions.read]
       parameters:
         - name: key
-          in: path
+          in: query
           required: true
-          description: The Idempotency-Key of the call
-          schema: {type: string, maxLength: 120}
+          description: The Idempotency-Keys of up to 50 calls of this application
+          style: form
+          explode: true
+          schema: {type: array, minItems: 1, maxItems: 50, items: {type: string, maxLength: 120}}
         - $ref: "#/components/parameters/Traceparent"
       responses:
         "200":
-          description: State of the intention, not-received if the key is unknown; never cached
+          description: One state for each key, not-received if the key is unknown; never cached
           content:
             application/json:
-              schema: {$ref: "#/components/schemas/Intention"}
+              schema: {type: array, items: {$ref: "#/components/schemas/Intention"}}
+        "401": {$ref: "#/components/responses/Unauthorized"}
         "429": {$ref: "#/components/responses/TooManyRequests"}
         "503": {$ref: "#/components/responses/Unavailable"}
   /order-lines/{order_line_id}/refunds:
@@ -173,6 +185,7 @@ paths:
             application/json:
               schema: {$ref: "#/components/schemas/Refund"}
         "202": {$ref: "#/components/responses/Processing"}
+        "401": {$ref: "#/components/responses/Unauthorized"}
         "403": {$ref: "#/components/responses/LimitExceeded"}
         "404": {$ref: "#/components/responses/NotFound"}
         "409": {$ref: "#/components/responses/KeyConflict"}
@@ -187,9 +200,14 @@ components:
       bearerFormat: JWT
       description: |
         Token for this interface only, valid for five minutes, from a token exchange (RFC 8693).
-        The subject is the customer and the actor is the application. For getIntention and for the
-        repetition of a call, a permission bound to one key and valid for 24 hours is accepted. Scopes: orders.read,
-        slots.write, returns.write, refunds.small.
+        The subject is the customer and the actor is the application. Scopes: orders.read,
+        slots.write, returns.write, refunds.small. For the repetition of a call, a permission
+        bound to one key and valid for 24 hours is accepted.
+    applicationToken:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: Token of the application itself. It shows only the application's own intentions.
   parameters:
     OrderId: {name: order_id, in: path, required: true, schema: {type: string, maxLength: 40}}
     OrderLineId: {name: order_line_id, in: path, required: true, schema: {type: string, maxLength: 40}}
@@ -197,7 +215,7 @@ components:
       name: Idempotency-Key
       in: header
       required: true
-      description: Derived by the application from case, action, object and number of the wish; never from the model
+      description: Derived by the application from case, action, object and number of the request; never from the model
       schema: {type: string, maxLength: 120}
     Traceparent:
       name: traceparent
@@ -300,6 +318,12 @@ components:
         detail: {type: string}
         existing_return: {$ref: "#/components/schemas/Return"}
   responses:
+    Unauthorized:
+      description: Token missing or expired
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
+    NotPermitted:
+      description: not-permitted, the right was withdrawn or is missing
+      content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     Processing:
       description: An earlier call with the same key is still running
       content: {application/json: {schema: {$ref: "#/components/schemas/Intention"}}}
@@ -316,13 +340,13 @@ components:
       description: key-conflict, the key is known with another payload
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     LimitExceeded:
-      description: limit-exceeded, refused by the payment service
+      description: limit-exceeded, refused by the payment service; or not-permitted, the right was withdrawn or is missing
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     Invalid:
       description: The request is not valid, for example more units than were delivered
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}
     TooManyRequests:
-      description: Rate limit of all AI applications together reached, 800 calls an hour and 150 for getIntention; the request was not processed
+      description: Rate limit of all AI applications together reached, 800 calls an hour and 150 for getIntentions; the request was not processed
       headers:
         Retry-After: {schema: {type: integer}}
       content: {application/problem+json: {schema: {$ref: "#/components/schemas/Problem"}}}

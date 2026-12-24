@@ -2,5 +2,5 @@ change,read_by,consequence,measure,owner
 Refunds paid,Finance; purchasing,A refund without a returned article looks like a loss of stock,Refunds without a return per week and product group,Finance
 Reason of the return,Product safety; purchasing,"A wrong reason hides a defect, or accuses a supplier",Reasons changed in the sample,Head of product safety
 Number of returns,Return centre; stock system,Staff and space are planned with it,Parcels announced and received,Head of the return centre
-What gets a refund quickly,Customers; forums,People learn which story works,Refunds per account and similar pictures,Security architecture
+What gets a refund quickly,Customers; forums,People learn which story works,Refunds per account,Security architecture
 Cases for approvers,Eleven approvers,"Too many cases make approval a reflex, too few make people lose practice",Planted errors found and time per case,Head of customer operations
