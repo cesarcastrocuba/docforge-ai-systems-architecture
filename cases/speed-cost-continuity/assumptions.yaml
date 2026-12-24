@@ -1,0 +1,69 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: speed-cost-continuity
+assumptions:
+  - id: calendar
+    value: "Speed project from 14 September to 13 November 2026, cache live from 6 November; cache switched off on the evening of 24 December; decision on 15 January, solution open to all from 22 February 2027 after about 14 days of work, before the spring campaign in March; first cost calculation on 11 September 2026, process revised by October, two more countries in the first half of November 2026 and January 2027 as the first ordinary month with 45,000 conversations; correction in March 2027; continuity project from 26 April to 11 June 2027; exercises on 10 June, 19 and 26 October; outage on Tuesday 21 September 2027; repairs until 15 October; no changes to live systems from mid-November to early January"
+    used_in: [case, adr, tco, bcdr]
+    why: "The handbook gives weekdays, times, 24 December and 6 March, and no years. The freeze and the outage of both providers in January 2027 follow the AI governance examples."
+    status: proposed
+  - id: two-assistants
+    value: "The customer assistant of the shop and the order assistant are two systems; returns by conversation belong to the order assistant"
+    used_in: [case, tco, bcdr]
+    why: "The handbook describes both and does not say how they are related."
+    status: proposed
+  - id: cache-options
+    value: "Results of the options, calculated from the 1,200 hits: 741 above 0.98 with 23 wrong, 424 above 0.99 with 8 wrong, 660 in approved topics with 17 wrong; cost index from the share answered without a model; prepared answers for 22% and exact repetitions for 5% of the questions; the faster process costs 22% more than the old one without a cache, which makes 90% of its cost the limit; 1.9 seconds reached before the cache; a small model that recognizes topic and fields; fields of the topic returns; the fallback below 15%; 0.3% as the upper limit for zero in 1,000 (one-sided 95%)"
+    used_in: [adr]
+    why: "The handbook gives 34%, 5.8%, 27%, a quarter of the cost and the sample of 1,000 without a wrong answer."
+    status: proposed
+  - id: personal-hits
+    value: "The 61 personal answers were found by a search through all hits since November and not among the 1,200; found and reported on 28 December, risk assessed as unlikely on 29 December, no notification of the authority, entry in the register, customers informed on both sides"
+    used_in: [adr]
+    why: "The handbook gives the 61 cases without their basis."
+    status: proposed
+  - id: solved-share
+    value: "46% of conversations solved without an employee before the change; solved means no contact on the same matter within seven days; an open conversation counts as not solved"
+    used_in: [tco]
+    why: "The 46% follow the AI governance examples. The handbook gives the differences: one point more for the revised process and three points fewer for the small model."
+    status: proposed
+  - id: tco-inputs
+    value: "640 euros for a day of work as in the AI governance examples; upkeep of 24, 30 and 36 days a year; 12 days for the change to the small model and 5 for a contract on reserved capacity; reserved capacity with the quality of the old process; discount rate of 3.5%; 7.4 cents used from the first month; reserved capacity as a discount of 15% (14.0 to 11.9 cents) that needs the full volume; target of 3.70 euros for a solved case; reasons for the change of each step"
+    used_in: [tco]
+    why: "The handbook gives the cost of each design, 31 and 4 days of work, and 3.10 euros for a contact."
+    status: proposed
+  - id: limits
+    value: "Dates of the limits; reactions at the limits of customer, hour and day; twice the hour of the week before; employees call customers whose case has made no progress for 24 hours; test of 18 May 2027 with 1.50 euros and 50 minutes; two such tests a year"
+    used_in: [tco]
+    why: "The handbook gives the limits and the alert."
+    status: proposed
+  - id: volumes
+    value: "About 1,000 returns a day in the autumn of 2027, a fifth of them difficult (1,400 a week, as in the mandate of the returns agent); 225 an hour on a busy afternoon, with Tuesday as the strongest day; 30 a day on the second model; about 467 returns during the outage (140 are three of ten); 4,000 a day and 500 in the busiest hour in the week after Christmas, after 400 in the interface specification of 2026, with 1.4 calls each; customer service can never free 60 people at once"
+    used_in: [bcdr]
+    why: "The handbook gives 900 cases in four hours, 217 in an hour, three of ten, and four times the normal number after Christmas."
+    status: proposed
+  - id: interface-since-april
+    value: "Version 1.2 of the interface from April 2027: return and label as two operations, and a second open return for the remaining pieces of an order line, which employees had entered by hand 30 times a week; both explain the errors of September"
+    used_in: [bcdr]
+    why: "The handbook describes two tools and 14 double returns in Section 19.6; the interface specification of January 2027 in the returns agent case has one operation and one open return."
+    status: proposed
+  - id: continuity-details
+    value: "Tolerances and recovery times; overlapping windows of 20 seconds; the count of returns and labels every hour, every five minutes during level 2, with its limit of two; ten returns followed after 30 minutes; steps of the return; up to 12 employees for difficult cases, 42 and 93 hours of work, three working days in the peak; overflow at 90% of the quota; roles; 24 days for the corrections; quota of 300 returns an hour and 650 ordered; open items and dates"
+    used_in: [bcdr]
+    why: "The handbook gives the switch of 40 seconds, the five corrections and the yellow entry."
+    status: proposed
+  - id: exercise-results
+    value: "Three returns in the exercise of 10 June; 148 conversations in progress and five given up on 26 October; 40 employees with 60 returns on 19 October, 47 simple and 13 difficult, two of them with a date on a Sunday; all 45 tool cases passed since 15 October"
+    used_in: [bcdr]
+    why: "The handbook gives 217 returns and labels, and 11 of 45 failed cases in the first run."
+    status: proposed
+  - id: later-dates
+    value: "Documents dated 2027 use the standards known in December 2026"
+    used_in: [case, adr, tco, bcdr]
+    why: "The story of the handbook lasts longer than the calendar of its first edition."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [adr, tco, bcdr]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed
