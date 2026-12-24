@@ -55,3 +55,37 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
+  - id: fsk-handbook-2-6
+    title: "AI Systems Architecture Handbook, Section 2.6: Worked Example — Requirements for the Knowledge Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch02-framing-the-problem-and-requirements.qmd"
+  - id: fsk-handbook-5-6
+    title: "AI Systems Architecture Handbook, Section 5.6: Worked Example — The Data Flows of Two AI Systems"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch05-data-architecture-for-ai-systems.qmd"
+  - id: fsk-handbook-6-1
+    title: "AI Systems Architecture Handbook, Section 6.1: Ingestion and Chunking"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
+  - id: fsk-handbook-6-6
+    title: "AI Systems Architecture Handbook, Section 6.6: Worked Example — Retrieval for Store Procedures"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
+  - id: fsk-handbook-7-6
+    title: "AI Systems Architecture Handbook, Section 7.6: Worked Example — A Context Budget for the Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch07-context-architecture.qmd"
+  - id: fsk-assumptions
+    title: "Seven degrees for minced meat: illustrative assumptions (cases/food-safety-knowledge/assumptions.yaml)"
+    publisher: "DocForge AI systems architecture examples"
+    date: "2026-12-24"
+  - id: fsk-reg-852
+    title: "Regulation (EC) No 852/2004 on the hygiene of foodstuffs, Article 5: Hazard analysis and critical control points"
+    publisher: "European Parliament and Council"
+    date: "2004-04-29"
+    url: "https://eur-lex.europa.eu/eli/reg/2004/852/oj"

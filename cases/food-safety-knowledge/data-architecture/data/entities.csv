@@ -1,0 +1,10 @@
+entity,domain,owner,steward,classification,system_of_record,retention,quality_dimensions
+Manual page,Knowledge,Food safety specialist,Store assistant team,internal,Food safety manual,All versions; five years after the end of validity,"Validity; Timeliness"
+Table record,Knowledge,Food safety specialist,Knowledge architect,internal,Record register,All versions; five years after the end of validity,"Accuracy; Completeness"
+Approval,Knowledge,Food safety specialist,Data team,confidential,Record register,As long as the record,"Completeness"
+Rule passage,Knowledge,Food safety specialist,Store assistant team,internal,Knowledge index (derived),Until the page changes; rebuilt at any time,"Completeness; Consistency"
+Product group term,Reference,Product data team,Knowledge architect,internal,Product database,As set by the product database,"Consistency"
+Evaluation case,Evaluation,Evaluation lead,Store assistant team,internal,Evaluation service,All versions,"Validity; Uniqueness"
+Assessed answer,Evaluation,Evaluation lead,Food safety specialist,internal,Evaluation service,Twelve months,"Accuracy"
+Trace,Operation,Store assistant team,AI platform team,confidential,Trace store,30 days,"Completeness"
+Conversation history,Operation,Store assistant team,Store assistant team,internal,Assistant service,Until the conversation ends,"Consistency"
