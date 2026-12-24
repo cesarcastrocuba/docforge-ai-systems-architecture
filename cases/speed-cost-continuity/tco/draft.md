@@ -87,7 +87,7 @@ Most of the cost had been caused by reading. Each turn of a conversation sent th
 
 The model for the answers is the same as before. The team first removed what nobody needed and only then asked whether a smaller model would do. For the checks and for rewriting and classification it does.
 
-**The new agent for difficult cases,** such as lost parcels, is included in the 7.4 cents. A run of it may cost 60 cents. It is the only part of the assistant that can start itself again.
+**The new agent for difficult cases,** such as lost parcels, is included in the 7.4 cents with about 0.4. The 14.0, 5.8 and 11.9 cents were measured or tested before it existed. The other designs would need it too, so the comparison is a little unfair to the revised process. A run of the agent may cost 60 cents. It is the only part of the assistant that can start itself again.
 
 # Scenarios Compared {#sec-scenarios_compared}
 
@@ -101,27 +101,27 @@ The revised process carries three single costs: 31 days for the change, four day
 
 **The same comparison for one conversation** shows where the money is:
 
-| Design | Invoice | Employees finish the rest | Together | For each solved one |
-| :--- | ---: | ---: | ---: | ---: |
-| Process of 2026 | 14.0 | 167.4 | 181.4 | 394 |
-| Small model | **5.8** | 176.7 | 182.5 | 424 |
-| **Revised process** | 7.4 | **164.3** | **171.7** | **365** |
-| Reserved capacity | 11.9 | 167.4 | 179.3 | 390 |
+| Design | Invoice | Upkeep | Employees finish the rest | Together | For each solved one |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Process of 2026 | 14.0 | 2.8 | 167.4 | 184.2 | 401 |
+| Small model | **5.8** | 4.3 | 176.7 | 186.8 | 434 |
+| **Revised process** | 7.4 | 3.6 | **164.3** | **175.3** | **373** |
+| Reserved capacity | 11.9 | 2.8 | 167.4 | 182.1 | 396 |
 
-: Cents for each conversation at 3.10 euros a contact, without upkeep and single costs [@scc-assumptions] {#tbl-unit}
+: Cents for each conversation at 3.10 euros a contact, without single costs [@scc-assumptions] {#tbl-unit}
 
-The invoice is about 4% of the total. The other 96% are the conversations that an employee finishes. Three points fewer solved conversations cost 9.3 cents, more than the 8.2 cents that the small model saves [@scc-handbook-18-6].
+The invoice is about 4% of the total, and 94% are the conversations that an employee finishes. **One part is missing:** conversations that we count as solved and that gave a wrong answer. We have no figure for each design yet. It would hardly favour the small model. Three points fewer solved conversations cost 9.3 cents, more than the 8.2 cents that the small model saves [@scc-handbook-18-6].
 
 ```diagram
 type: stats
 id: fig-solved
 title: "What one solved conversation costs"
-alt: "Full cost of a solved conversation, with the work of employees on the unsolved ones: process of 2026 3.94 euros, small model 4.24 euros, revised process 3.65 euros, reserved capacity 3.90 euros."
+alt: "Cost of a solved conversation, with upkeep and the work of employees on the unsolved ones: process of 2026 4.01 euros, small model 4.34 euros, revised process 3.73 euros, reserved capacity 3.96 euros."
 items:
-  - {value: "3.65 €", label: "Revised process", text: "Second on the invoice, first in total"}
-  - {value: "3.90 €", label: "Reserved capacity", text: "Discount on a wasteful process"}
-  - {value: "3.94 €", label: "Process of 2026", text: "Where we started"}
-  - {value: "4.24 €", label: "Small model", text: "First on the invoice, last in total"}
+  - {value: "3.73 €", label: "Revised process", text: "Second on the invoice, first in total"}
+  - {value: "3.96 €", label: "Reserved capacity", text: "Discount on a wasteful process"}
+  - {value: "4.01 €", label: "Process of 2026", text: "Where we started"}
+  - {value: "4.34 €", label: "Small model", text: "First on the invoice, last in total"}
 ```
 
 # Benefits and ROI {#sec-benefits_and_roi}
@@ -183,15 +183,15 @@ The hourly alert has come twice. The first time, a new version sent pictures twi
 
 : Sensitivity [@scc-assumptions] {#tbl-sensitivity}
 
-The order of the first two does not change in any line. The fifth is the closest: without its loss of quality, the small model would be 12,000 euros behind, and not 62,000. We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
+The revised process stays first in every line, and only the second place changes. The fifth is the closest: without its loss of quality, the small model would be 12,000 euros behind, and not 62,000. We test the present small model again each quarter for this reason. The last line is the price of a missing limit. It would have cost 139,000 euros a year, almost four times what the revision saves on the invoice.
 
 **Reserved capacity stays postponed.** A discount of 15% needs a promise about the volume. If we used less than 85% of it, we would pay more than without a contract. We have five months of figures from the new countries and no Christmas with all of them. Reserved capacity can also be combined with the revised process. At the present volume it would then bring at most 6,000 euros a year.
 
 # Recommendation {#sec-recommendation}
 
-1. **Keep the revised process** with the present model, and the limits of @tbl-limits. The budget is 40,000 euros a year for models and search.
-2. **Judge the assistant by the cost of a solved case.** The target for 2027/28 is at most 3.70 euros, with the share of the most expensive 1% below 15%.
-3. **Start a loop on purpose twice a year,** in the test environment, and see whether the limit of the case and the alert respond. The first test on 18 May stopped after 1.50 euros, and the alert came after 50 minutes [@scc-assumptions].
+1. **Keep the revised process** with the present model, and the limits of @tbl-limits. The budget is 45,000 euros a year for models and search, against a calculated use of 40,000.
+2. **Judge the assistant by the cost of a solved case.** The target for 2027/28 is at most 3.80 euros, against 3.73 today, with the share of the most expensive 1% below 15%.
+3. **Start a loop on purpose twice a year,** in the test environment, and see whether the limit of the case and the alert respond. In the first test on 18 May, 20 cases looped at once. Each stopped after 1.50 euros. The alert, set to the usual hour of the test environment, came after 50 minutes [@scc-assumptions].
 4. **Look at reserved capacity again in February 2028,** with the figures of a complete year.
 
 For every new agent, the finance partner will ask one question before the start: **what can repeat itself here, and what counts the repetitions?**

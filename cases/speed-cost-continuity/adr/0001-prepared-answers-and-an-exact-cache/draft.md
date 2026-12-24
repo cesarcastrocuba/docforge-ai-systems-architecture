@@ -40,7 +40,7 @@ How can the assistant answer frequent questions without a model, if two question
 - The first word within two seconds in 95% of cases, for all questions together.
 - Not one answer about a different store, person or article. A sample of 1,000 hits each month must contain no wrong one.
 - No personal answer in a store that other customers read.
-- The budget of the project: at most 10% more than before it began [@scc-handbook-17-6]. Without a cache, the faster process costs about 22% more, so the answers without a model must save at least a tenth of its cost [@scc-assumptions].
+- The budget of the project: at most 10% more than before it began [@scc-handbook-17-6]. The faster process saves tokens but runs on reserved fast capacity and starts the search before it knows whether it is needed. Without a cache it costs about 22% more, so the answers without a model must save at least a tenth of its cost [@scc-assumptions].
 - A change that is ready by the end of February, because the campaign for spring begins in March [@scc-assumptions].
 
 # Considered Options {#sec-options}
@@ -57,7 +57,7 @@ Chosen option: "Prepared answers and an exact cache with a complete key", becaus
 Two parts work one after the other:
 
 1. **Prepared answers for eleven topics,** such as opening hours, returns and delivery costs. The answer comes from the system of record, with the store as a field [@scc-handbook-17-6]. Returns have more fields: receipt, opened, days since the purchase. No answer is stored at all.
-2. **An exact cache for the other questions.** Its key contains topic, store, country, language, customer status, version of the sources and date, beside the words of the question. If one field is unknown, nothing is stored. Answers to signed-in customers are never stored [@scc-handbook-17-6].
+2. **An exact cache for the other questions.** Its key contains topic, store, country, language, customer status, version of the sources and date, beside the words of the question. If one field is unknown, nothing is stored. Answers to signed-in customers are never stored [@scc-handbook-17-6]. We add the page or article from which the customer asks, because "Is it waterproof?" has another answer on each page. Only the first question of a conversation is stored, since "And on Saturday?" means nothing alone. An answer for which order data were read is never stored, whether the customer is signed in or not [@scc-assumptions].
 
 **How a question finds its topic.** A small model already classifies each question while the search runs. It now also fills the fields, for example "opening hours, Eastbridge, today" [@scc-assumptions]. If the topic is unclear or one field is missing, the question goes to the main model. A prepared answer repeats its fields in the first sentence: "Our store in Eastbridge is open until 14:00 today." A customer who asked about another store sees it at once.
 
@@ -74,7 +74,7 @@ The options were judged with the 1,200 hits that we had read. Each hit has a sim
 
 : Options on the questions of November and December; cost as an index, no cache = 100. First line from the handbook [@scc-handbook-17-6], the others assumed [@scc-assumptions] {#tbl-options}
 
-**The table shows why no threshold helps.** From 0.95 to 0.99, the share of wrong hits falls to a third, and so does the use of the cache. Even the strictest line would give a wrong answer to one customer in fifty. Right and wrong hits overlap in their similarity, and studies of semantic caches report the same [@scc-handbook-17-2] [@scc-vcache].
+**The table shows why no threshold helps.** From 0.95 to 0.99, the share of wrong hits falls to a third, and so does the use of the cache. Even in the strictest line, one hit in fifty is wrong. Right and wrong hits overlap in their similarity, and studies of semantic caches report the same [@scc-handbook-17-2] [@scc-vcache].
 
 **What the table cannot show.** The figure for the chosen option is an estimate: we counted the questions that belong to the eleven topics or repeat word for word with the same key. The 1,200 hits say nothing about wrong answers of a design that did not exist. That is why the confirmation below is a condition for opening it to all customers.
 
@@ -108,7 +108,7 @@ items:
 1. The evaluation calls the assistant as a customer does. The old one called the model directly and could not see the cache [@scc-handbook-17-6].
 2. It contains 80 pairs of similar questions with different answers [@scc-handbook-17-6]. They test the topic and the fields as well as the key. One wrong pair stops a release.
 3. Before the opening, and then each month, people read 1,000 answers that were given without a model. The measure "wrong hits" stands above the measure "speed" in the report.
-4. A test signs in as two customers and asks the same question. It fails if the second answer comes from the cache.
+4. Three tests look for a shared answer where none may be: two customers who are signed in, a guest who asks about an order, and the same words on two article pages.
 
 A sample of 1,000 without a wrong answer still allows a true rate of about 0.3% [@scc-assumptions]. The tests on fields and persons carry the weight, and the sample looks for the mistake that nobody has thought of.
 

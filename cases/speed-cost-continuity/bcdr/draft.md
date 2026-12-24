@@ -39,7 +39,7 @@ document_control:
 
 Customers return goods in a conversation with the order assistant. Simple returns follow a fixed process, and an agent works on the difficult fifth. Both use the same frame, the same tools and the same models. In this plan, "returns service" means both.
 
-The plan says how a return reaches its end if a model, a provider or the frame fails. **The end is not an answer.** It is a return in the order system, one label for it, and a message to the customer that agrees with both. Version 1.0 of this plan did not contain that sentence.
+The plan says how a return reaches its end if a model, a provider or the frame fails. **The end is not an answer.** It is a return in the order system, one label if the goods come back, and a message to the customer that agrees with both. Version 1.0 of this plan did not contain that sentence.
 
 The general continuity plan covers the model gateway and the six critical AI uses. The order system and the payment service have plans of their own. We assume here that they work.
 
@@ -53,9 +53,9 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 **The tolerance of four hours comes from people.** In four hours of a busy afternoon, about 900 customers bring a return. If employees took all of them, 60 would be needed [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
-The interface to the order system bears this hour: 500 returns with 1.4 calls each are 700, and its limit is 800 [@scc-assumptions].
+The interface to the order system bears this hour: 500 returns with 1.4 calls each are 700, and its limit is 800. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
 
-A label can wait for a day. After that, customers call, as we have seen.
+A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
 
 | Volume | Returns |
 | :--- | ---: |
@@ -75,7 +75,7 @@ A label can wait for a day. After that, customers call, as we have seen.
 | **The second model behaves differently with tools** | **21 September 2027, 140 cases** | **Frame, confirmed state, 45 tool cases** | **Two days then, half an hour now** |
 | Change of model in the middle of a conversation | 21 September 2027, 312 conversations | Our own history in a neutral format | At once, by nobody |
 | Both providers fail | January 2027, 2 h 40 min | Form without a model | One minute |
-| Quota of the second model is too small | September 2026, in an exercise of another use | Raised quota, load test before the peak | At the first peak |
+| Quota of the second model is too small | September 2026, in an exercise of the order assistant without this service | Raised quota, load test before the peak | At the first peak |
 | The frame fails | Not yet | Second zone; then the form | One minute |
 | A step runs twice | 21 September 2027, 14 returns | Question to the customer if a return is open | One hour |
 
@@ -83,7 +83,7 @@ A label can wait for a day. After that, customers call, as we have seen.
 
 The last column was not in version 1.0. **A loud failure costs minutes, and a silent one costs days.** The first line looks worst in every report and did no harm. The second did the harm.
 
-**What the second line looked like.** Since April 2027, a return and its label are two operations, because some goods need no parcel [@scc-assumptions]. The model therefore needs two tools. The first model calls one after the other. The second often calls both in one message, which its interface permits.
+**What the second line looked like.** Since April 2027, a return and its label are two operations, because some goods stay with the customer and need no parcel [@scc-assumptions]. The model therefore needs two tools. The first model calls one after the other. The second often calls both in one message, which its interface permits.
 
 ```diagram
 type: sequence
@@ -129,11 +129,11 @@ items:
 1. The history of a conversation is stored by us, in a neutral format. An adapter translates it for each model.
 2. An unknown or additional tool call is an error. It stops the step and is never ignored.
 3. The sentence "Your label is on its way" is written by code, from the confirmed state of the order system. No model may say that something has been done.
-4. Before a return is created, code looks for an open one for the same order line. If there is one, the customer is asked: "You have already returned one of three. Is this another piece?" Since April, the order system permits a second return for the remaining pieces of an order line. The second model did not know what had happened before the switch, and it created 14 returns again as if they were for other pieces [@scc-handbook-19-6] [@scc-assumptions].
+4. Before a return is created, code looks for an open one for the same order line. If there is one, the customer is asked: "You have already returned one of three. Is this another piece?" Since April, the order system permits the simple process a second return for the remaining pieces of an order line. For the agent, the rule of one open return has never changed. The second model did not know what had happened before the switch, and it created 14 returns again as if they were for other pieces [@scc-handbook-19-6] [@scc-assumptions].
 
 **The limits on money do not depend on the model.** The payment service enforces them. The second model can refund no more than the first.
 
-**Level 3 shares nothing with the others.** A form asks for order, article and reason, and code creates return and label. That covers the four fifths of returns that are simple. For a difficult case, the form accepts photo and text and promises a decision on the next working day, or within three working days in the peak.
+**Level 3 shares no model, provider or frame with the others.** A form asks for order, article and reason, and code creates return and label. That covers the four fifths of returns that are simple. For a difficult case, the form accepts photo and text and promises a decision on the next working day, or within three working days in the peak.
 
 # Recovery Procedures {#sec-recovery_procedures}
 
@@ -144,7 +144,7 @@ items:
 3. The person on call confirms the alarm and **opens the count of returns and labels.** It is the first screen and no longer the second.
 4. After 30 minutes, the person on call follows ten returns to the end: order system, label, message.
 
-**Level 3, by decision of the person on call.** It applies if both models fail, or if the count shows more than two returns without a label. During level 2, code counts every five minutes, and a return counts as open after 15.
+**Level 3, by decision of the person on call.** It applies if both models fail, or if the count shows more than two returns without a label. During level 2, code counts every five minutes, and a return that needs a label counts as open after 15. Whether it needs one is a field that is set when the return is created.
 
 5. The assistant is replaced by the form in one step. A sentence explains it: "Our assistant is not available. You can register your return here."
 6. Conversations in progress receive a link to the form, already filled with what they had told us.
@@ -213,7 +213,7 @@ The first two must be finished before the freeze in the middle of November. If t
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
-**Checked without people:** every hour, and every five minutes during level 2, code counts returns that have no label after 15 minutes, and second returns for one order line that nobody confirmed. More than two of either raise an alarm. In September, this count would have reported the fault before half past two.
+**Checked without people:** every hour, and every five minutes during level 2, code counts returns that need a label and have none after 15 minutes, and second returns for one order line that nobody confirmed. More than two of either raise an alarm. In September, this count would have reported the fault before half past two.
 
 **Tested at each release:** the 600 cases and the 45 tool cases, for both models. A change of the frame is a change for the second model too, whoever asked for it.
 

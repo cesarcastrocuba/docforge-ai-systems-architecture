@@ -13,7 +13,7 @@ assumptions:
     why: "The handbook describes both and does not say how they are related."
     status: proposed
   - id: cache-options
-    value: "Results of the options, calculated from the 1,200 hits: 741 above 0.98 with 23 wrong, 424 above 0.99 with 8 wrong, 660 in approved topics with 17 wrong; cost index from the share answered without a model; prepared answers for 22% and exact repetitions for 5% of the questions; the faster process costs 22% more than the old one without a cache, which makes 90% of its cost the limit; 1.9 seconds reached before the cache; a small model that recognizes topic and fields; fields of the topic returns; the fallback below 15%; 0.3% as the upper limit for zero in 1,000 (one-sided 95%)"
+    value: "Results of the options, calculated from the 1,200 hits: 741 above 0.98 with 23 wrong, 424 above 0.99 with 8 wrong, 660 in approved topics with 17 wrong; cost index from the share answered without a model; prepared answers for 22% and exact repetitions for 5% of the questions; the faster process costs 22% more than the old one without a cache, for reserved fast capacity and searches started in advance, which makes 90% of its cost the limit; 1.9 seconds reached before the cache; a small model that recognizes topic and fields; fields of the topic returns; the page in the key, only the first question of a conversation, and no answer that used order data; the fallback below 15%; 0.3% as the upper limit for zero in 1,000 (one-sided 95%)"
     used_in: [adr]
     why: "The handbook gives 34%, 5.8%, 27%, a quarter of the cost and the sample of 1,000 without a wrong answer."
     status: proposed
@@ -28,12 +28,12 @@ assumptions:
     why: "The 46% follow the AI governance examples. The handbook gives the differences: one point more for the revised process and three points fewer for the small model."
     status: proposed
   - id: tco-inputs
-    value: "640 euros for a day of work as in the AI governance examples; upkeep of 24, 30 and 36 days a year; 12 days for the change to the small model and 5 for a contract on reserved capacity; reserved capacity with the quality of the old process; discount rate of 3.5%; 7.4 cents used from the first month; reserved capacity as a discount of 15% (14.0 to 11.9 cents) that needs the full volume; target of 3.70 euros for a solved case; reasons for the change of each step"
+    value: "640 euros for a day of work as in the AI governance examples; upkeep of 24, 30 and 36 days a year; 12 days for the change to the small model and 5 for a contract on reserved capacity; reserved capacity with the quality of the old process; discount rate of 3.5%; 7.4 cents used from the first month; reserved capacity as a discount of 15% (14.0 to 11.9 cents) that needs the full volume; 0.4 cents for the agent for difficult orders; budget of 45,000 euros; target of 3.80 euros for a solved case; reasons for the change of each step"
     used_in: [tco]
     why: "The handbook gives the cost of each design, 31 and 4 days of work, and 3.10 euros for a contact."
     status: proposed
   - id: limits
-    value: "Dates of the limits; reactions at the limits of customer, hour and day; twice the hour of the week before; employees call customers whose case has made no progress for 24 hours; test of 18 May 2027 with 1.50 euros and 50 minutes; two such tests a year"
+    value: "Dates of the limits; reactions at the limits of customer, hour and day; twice the hour of the week before; employees call customers whose case has made no progress for 24 hours; test of 18 May 2027 with 20 cases, 1.50 euros each and 50 minutes; two such tests a year"
     used_in: [tco]
     why: "The handbook gives the limits and the alert."
     status: proposed
@@ -43,7 +43,7 @@ assumptions:
     why: "The handbook gives 900 cases in four hours, 217 in an hour, three of ten, and four times the normal number after Christmas."
     status: proposed
   - id: interface-since-april
-    value: "Version 1.2 of the interface from April 2027: return and label as two operations, and a second open return for the remaining pieces of an order line, which employees had entered by hand 30 times a week; both explain the errors of September"
+    value: "Version 1.2 of the interface from April 2027: return and label as two operations, and, for the simple process only, a second open return for the remaining pieces of an order line, which employees had entered by hand 30 times a week; the agent keeps one open return; labels in the shipping service with 2,000 an hour; a field that says whether a label is needed; both explain the errors of September"
     used_in: [bcdr]
     why: "The handbook describes two tools and 14 double returns in Section 19.6; the interface specification of January 2027 in the returns agent case has one operation and one open return."
     status: proposed
