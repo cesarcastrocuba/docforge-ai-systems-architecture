@@ -117,7 +117,7 @@ messages:
 
 **Why did no check stop it?** The answer check compares the text with the record, and both spoke about chicken. The citation check asks whether the record was in the context, and it was. All our controls protect the way from the record to the answer. This error lay before it, between the person and the question.
 
-The screen did show the truth. Above the answer stood "Hot counter, grilled poultry", as the source. A person with a tray in their hands reads the number.
+The screen did show the truth. The architecture document promises that the approved record appears at once, before the explanation, and it did: "Grilled chicken, holding time at the counter: at most four hours." We had counted on this line as a barrier. A person with a tray in their hands reads the number, and a record that is always right is soon read by nobody.
 
 # Trigger {#sec-trigger}
 

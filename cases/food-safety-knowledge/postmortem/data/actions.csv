@@ -3,7 +3,7 @@ FS-01,"End the history after four minutes without a question; verified by a test
 FS-02,"Use the history only if the topic matches; verified with 40 new cases of two people on one device",prevent,p0,Store assistant team,2027-01-08,done,ASK-312
 FS-03,"Require the product in every food question, or ask for it; verified with 30 food questions without a product",prevent,p0,Food safety specialist,2027-01-08,done,ASK-313
 FS-04,"Display the completed question above the answer; verified with employees in three stores",detect,p0,Store operations,2027-01-08,done,ASK-314
-FS-05,"Add the 40 cases of two people to the evaluation, with an owner; verified by a release that fails without them",detect,p1,Evaluation lead,2027-01-22,open,ASK-315
+FS-05,"Add the 40 cases of two people to the evaluation, with an owner; verified when a release without these cases is blocked",detect,p1,Evaluation lead,2027-01-22,open,ASK-315
 FS-06,"Count follow-up questions with a gap and a new subject every week, without persons; verified with the extract of December",detect,p1,Store assistant team,2027-01-22,open,ASK-316
 FS-07,"Add the question ""Who might be holding the device?"" to the template for context budgets; verified by its use in two further systems",process,p1,Enterprise AI architect,2027-01-29,open,ASK-317
 FS-08,"Give every entry of a data catalogue an event that ends it, in place of a phrase; verified by a review of all five assistants",process,p1,Knowledge architect,2027-02-26,open,ASK-318

@@ -67,7 +67,7 @@ Three options were tested with the same 116 cases between 17 and 30 June, with t
 
 "Correct" is out of 116, the cents are the cost of one question, and the first words are the 95th percentile in the laboratory.
 
-The numbers are small, and we state what they can support. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
+The numbers are small, and we state what they can support. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The model comparison of June points in the same direction: with the right table rows inserted by hand, the medium model reached 113 of 116 [@ask-handbook-4-6] [@ask-assumptions]. The model had been able to answer. It had lacked the rows. The decision still does not open the topic. The full conversion and a larger sample come first.
 
 **The test was not entirely fair, and it favoured the winner.** For the records, we converted only the 27 tables that the 116 cases need, by hand and with great care [@fsk-assumptions]. The run is repeated when all 46 are converted by the normal process.
 
@@ -123,7 +123,7 @@ Four checks run at each publication [@fsk-assumptions]:
 ## Repeat the headings in each part of a divided table {#sec-option-headings}
 
 - Good, because it is a small change in the pipeline, and it repairs the cause of the damage.
-- Good for the other topics, for which we adopt it.
+- Good, because the other topics can adopt it, and they will.
 - Neutral, because it was not tested with the 116 cases. The specialist ruled it out for this topic before the test.
 - Bad, because the model must still find the right row and column. A slip of one row is exactly the error that nobody notices.
 - Bad, because the approval stays with a page of numbers, and no single value has one.

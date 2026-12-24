@@ -118,7 +118,7 @@ type: dataflow
 id: fig-flow
 title: "From the manual to an answer, with a wall before the test"
 orientation: portrait
-alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and the prose of the manual, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other. A separate withdrawal process removes withdrawn records from the index and waits for no check."
+alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records and withdrawn marks to the record register. The publication reads approved records and the prose of the manual, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other. A separate withdrawal process removes withdrawn records from the index and waits for no check."
 elements:
   - {id: emp, kind: external, label: "Store employee", at: [3, 0]}
   - {id: spec, kind: external, label: "Food safety specialist", at: [0, 0]}
@@ -136,7 +136,7 @@ relations:
   - {from: spec, to: man, label: "changed page"}
   - {from: man, to: conv, label: "tables"}
   - {from: man, to: pub, label: "prose"}
-  - {from: conv, to: reg, label: "draft records"}
+  - {from: conv, to: reg, label: "drafts, withdrawn marks"}
   - {from: spec, to: reg, label: "approvals"}
   - {from: emp, to: ans, label: "question"}
   - {from: ans, to: emp, label: "answer"}
@@ -202,13 +202,13 @@ The routine check of the spring counted documents, passages and characters. All 
 
 : Checks at each publication [@fsk-handbook-6-6] [@fsk-assumptions] {#tbl-quality}
 
-The fourth check has existed since 10 August. In its first run across all areas, it found **58 damaged passages** that no other check had seen. One was the bonus table for returns [@fsk-handbook-6-6], which twelve pilot stores had been using for five weeks. We told the owners of the topic on the same day, and examined the 38 answers that the traces of 30 days still showed. Five had been wrong, all of them in favour of the customer [@fsk-assumptions].
+The fourth check has existed since 10 August. In its first run across all areas, it found **58 damaged passages** that no other check had seen. One was the bonus table for returns [@fsk-handbook-6-6], which twelve pilot stores had been using for five weeks. We told the owners of the topic on the same day, and examined the 38 answers that the traces of 30 days still showed. Five had been wrong, all of them in favour of the customer [@fsk-assumptions]. We had known the pattern since the end of May and had looked for it only in food safety. The other topics had passed their thresholds, and that was reason enough for us not to look.
 
 The plausibility check would not have helped in May. Seven degrees for minced meat lies within the usual range. A range finds typing errors, and only a person finds a wrong line.
 
 # Metadata {#sec-metadata}
 
-Every record and passage carries owner, version, validity, country, language and source. Three of these are **filters before the search**: country, validity and the state "valid". A passage receives this state from the approval of its page, a record from its own. Similarity knows no dates and no borders [@fsk-handbook-6-1]. A rule that begins on 1 January is found from 1 January, without a run on New Year's Eve.
+Every record and passage carries owner, version, validity, country, language and source, or inherits them from its page. Three of these are **filters before the search**: country, validity and the state "valid". A passage receives this state from the approval of its page, a record from its own. Similarity knows no dates and no borders [@fsk-handbook-6-1]. A rule that begins on 1 January is found from 1 January, without a run on New Year's Eve.
 
 The number of the index state stands in every trace, beside the number of the release. An answer can therefore be repeated with the knowledge of its day.
 
@@ -266,7 +266,7 @@ A page that contains no tables follows the usual path: within 60 minutes, the ne
 
 | Partner | Contract | If it is broken |
 | :--- | :--- | :--- |
-| Food safety manual | Event for each changed page; tables with a heading row; two weeks' notice before a new layout | Topic keeps the last approved state for one day, then closes |
+| Food safety manual | Event for each changed page; tables with a heading row; two weeks' notice before a new layout | Topic closes after 60 minutes without a sign of life from the manual |
 | Product database | Product groups each night by 04:30; notice before a group is divided | Synonyms of the previous day |
 | Common data platform | Checks, lineage and contracts as for the other AI systems | Publication waits |
 | Evaluation service | Cases by topic and language, in versions | Publication waits |
@@ -275,4 +275,4 @@ A page that contains no tables follows the usual path: within 60 minutes, the ne
 
 We took contracts, checks and lineage from the data platform. For two other systems, this common part replaced 22 weeks of separate work with 14 [@fsk-handbook-5-6]. Only the conversion of tables is our own.
 
-**Open points.** Records exist for one country group so far, and the values of the others are in preparation; the topic stays closed there until they are approved. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.
+**Open points.** All 180 stores work with one set of values. The field for the country exists for the day on which a national rule differs. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.

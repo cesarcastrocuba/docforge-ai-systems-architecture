@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook says that lineage answers such a question in ten minutes."
     status: proposed
   - id: bonus-table
-    value: "Five weeks of use in twelve pilot stores, 38 answers examined in the traces of 30 days, five wrong in favour of the customer"
+    value: "The other topics were not searched for the defect before the pilot; five weeks of use in twelve pilot stores, 38 answers examined in the traces of 30 days, five wrong in favour of the customer"
     used_in: [case, data-architecture]
     why: "The handbook names the damaged bonus table and no consequence."
     status: proposed
