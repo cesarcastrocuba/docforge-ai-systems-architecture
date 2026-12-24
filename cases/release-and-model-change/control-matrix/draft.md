@@ -128,7 +128,7 @@ columns:
 | Control | What is missing | Treatment | Due |
 | :--- | :--- | :--- | :--- |
 | R-04 | With the daily sample of 75, a fall of three points is found after more than three weeks | During an introduction, the judge assesses every conversation; a fault of five points is planted | 2028-10-02 |
-| E-01 | 12 of the 33 facts are still written by hand | Sources from the register of the index, data flows from the configuration | 2028-10-31 |
+| E-01 | 12 of the 33 facts are still written by hand | Sources from the register of the index, data flows from the configuration; results by country from the evaluation report, where they are ready but copied by hand | 2028-10-31 |
 | E-02 | Four of the 13 written statements have no author who knows them | Interviews with the owners of supervision and risk, before the change of the model begins | 2028-10-02 |
 | E-03 | The release does not wait for statements yet | Link between tools and statements in the pipeline | 2028-10-31 |
 | E-04 | The file of a day exists only since 29 May 2028 | None for the time before | Accepted |
@@ -141,9 +141,9 @@ columns:
 
 : Gaps on 29 September 2028 [@rel-assumptions] {#tbl-gaps}
 
-**Order of work.** E-03 comes first, and E-05 second. An honest card is quick to write, and it is what the authority and our own employees read. Everything with a date in October must be finished before the freeze in the middle of November.
+**Order of work.** E-03 is the most important and is finished last, because the pipeline has to learn it. E-05 comes second. An honest card is quick to write, and it is what the authority and our own employees read. Everything with a date in October must be finished before the freeze in the middle of November.
 
-**The model of the assistant ends on 3 December.** The provider announced it on 4 September. The change runs from 3 to 20 October, with the controls R-01 to R-07. Six others will not be ready. E-01, E-05 and E-07 make statements complete and do not decide about a release, so they can follow. In place of E-03, the authors confirm the 13 statements by hand on 2 October. For this reason, the four without an author come first. In place of the plan of permitted changes, E-08, the legal department examines this one change: same purpose, same tools, same limits, so it remains the same system. For C-02 there is no replacement: the release lead decides how long the old model stays. The board knows this and has accepted the risk until the review in December. We considered waiting with the matrix until it is over and decided against it: a date for a matrix is easily moved, and the authority has ours [@rel-assumptions].
+**The model of the assistant ends on 3 December.** The provider announced it on 4 September. The change runs from 3 to 20 October, with the controls R-01 to R-07. Six others that concern this change will not be ready. E-01, E-05 and E-07 make statements complete and do not decide about a release, so they can follow. In place of E-03, the authors confirm the 13 statements by hand on 2 October. For this reason, the four without an author come first. The statement on known limits is one of them: a provisional list of the three greatest weaknesses is written by then. In place of the plan of permitted changes, E-08, the legal department examines this one change: same purpose, same tools, same limits, so it remains the same system. For C-02 there is no replacement: the release lead decides how long the old model stays. The board knows this and has accepted the risk until the review in December. We considered waiting with the matrix until it is over and decided against it: a date for a matrix is easily moved, and the authority has ours [@rel-assumptions].
 
 **What it costs.** We expect 38 days of work until the end of October, and then about two days for each release. The old file had cost 27 days once [@rel-handbook-22-6], and the question about 14 May 31.
 

@@ -79,7 +79,7 @@ A single number hides one group. Some customers read 60 days in the second answe
 | Distribution by request | The gateway had a ready function | It comes from web pages, where each call stands alone |
 | Dashboard | Two columns, version 5 and version 4 | No column for version 4 in the week before |
 | Colour | The lower of the two values was printed in green | The colour stood for "version 5 is ahead" |
-| Smaller countries | Three of nine have other periods | The test cases of the three contained no question on periods for version 4 with the new index |
+| Smaller countries | Three of nine have other periods | The test cases of the three contained four questions on periods, and all were run with the matching index |
 
 : Factors and the information available [@rel-handbook-20-6] [@rel-assumptions] {#tbl-factors}
 
