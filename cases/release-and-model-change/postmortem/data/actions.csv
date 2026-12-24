@@ -1,9 +1,10 @@
 id,action,type,priority,owner,due,status,ticket
 RL-01,"Release model, instruction, index, tools and settings as one bundle with one number; verified when the pipeline refuses a part that is addressed by a moving name",prevent,p0,AI platform team,2028-05-29,done,ORD-812
 RL-02,"Assign customers and not requests to a version for the whole introduction; verified with 200 test customers over three days",prevent,p0,AI platform team,2028-06-02,done,ORD-813
-RL-03,"Show the old version in the week before as a third column, and stop at a deviation of more than three points; verified by a planted fault on 31 May",detect,p0,Release lead of the order assistant,2028-06-02,done,ORD-814
+RL-03,"Show the old version in the week before as a third column, and stop at a deviation of more than three points that chance does not explain; verified by a planted fault on 31 May",detect,p0,Release lead of the order assistant,2028-06-02,done,ORD-814
 RL-04,"Test the old version in the new surroundings before each introduction; verified by repeating the fault of May in the test environment",prevent,p0,Evaluation lead,2028-06-02,done,ORD-815
 RL-05,"Keep the previous index in the fast storage for 30 days and practise the way back; verified by a return in under five minutes",mitigate,p0,AI platform team,2028-06-02,done,ORD-816
-RL-06,Accept the 170 late returns and inform the other customers,mitigate,p0,Heads of customer service,2028-05-19,done,ORD-810
+RL-06,"Accept the 170 late returns, refund delivery costs to 61 customers and inform all others",mitigate,p0,Heads of customer service,2028-05-19,done,ORD-810
 RL-07,"Look for names that can move in the other eleven AI uses; verified by a scan of all configurations",process,p1,Enterprise AI architect,2028-07-14,open,ORD-817
 RL-08,"Take the number of the bundle into cache keys, records of actions and the screen of customer service; verified with ten cases from each",detect,p1,Order services team,2028-07-28,open,ORD-818
+RL-09,"Let the person on call switch off a topic within 15 minutes of a credible report, before the cause is known; verified in an exercise on 1 June",mitigate,p0,Head of customer operations,2028-06-02,done,ORD-819

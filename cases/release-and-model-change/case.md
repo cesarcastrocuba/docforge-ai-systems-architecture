@@ -52,7 +52,7 @@ nothing in common.
 | Know what runs | Answers with the number of a bundle | None | All *(handbook 20.2)* |
 | Return quickly | Time back to the previous bundle | 50 minutes *(handbook 20.6)* | Five minutes *(handbook 20.5)* |
 | Say what is true | Statements in the file that are wrong | 17 of 46 *(handbook 22.6)* | None in the quarterly sample *(assumed)* |
-| Answer a question from outside | Time until the answer | 31 days of work *(handbook 22.6)* | Two days *(assumed)* |
+| Answer a question from outside | Work for "who answered on 14 May?" | 31 days of work *(handbook 22.6)* | Two days of work *(assumed)* |
 | Lose no country | Weakest country after a change of model | From 91% to 74% *(handbook 23.6)* | No change without the signature of its owner *(handbook 23.6)* |
 
 ## 6. Scope
@@ -110,7 +110,7 @@ that were known in December 2026, and nothing in them forecasts a later version.
 
 ## Trade-offs accepted
 
-- The introduction of a version takes 16 days and no longer one week.
+- The introduction of a version takes 16 days, and small countries see little of it in the first week.
 - Small countries are over-represented in the test cases, and the average is therefore not the average
   of the customers *(handbook 23.6)*.
 - An old model is paid for two more months although nobody uses it.
@@ -129,7 +129,7 @@ that were known in December 2026, and nothing in them forecasts a later version.
 - **24 November 2028.** The head of customer service in one of the smaller countries asks why she needs
   three more people *(handbook 23.6; day assumed)*. **Control R-07 had been fulfilled.** The results by
   country had stood in the report, on page 4. The control demanded a table and nobody who had to
-  read it. It was not among the four that are tested by their effect.
+  read it. It was not among the four that are tested by their effect. **Control C-02 had been open,** and the board had accepted the risk: nobody had fixed how long the old model stays, so there was nothing to return to.
 - **June 2029.** The next plan begins with 14 lost cases. The same head of customer service rejects three of
   them, and in two she is right *(handbook 23.6; month assumed)*.
 - **July 2029.** The authority asks again, about a day in March. The answer goes out on the second day. It has

@@ -1,5 +1,5 @@
 id,name,applicable,justification,implementation,owner,evidence,csf,risks
-R-01,"One number for model, instruction, index, tools and settings",yes,Incident of May 2028,implemented,AI platform team,Bundle 5.2 in every trace since 29 May 2028,,
+R-01,"One number for model, instruction, index, tools and settings",yes,Incident of May 2028,implemented,AI platform team,"Number of a bundle in every trace since 29 May 2028; bundle 5.2 for all customers since 20 June",,
 R-02,No part addressed by a name that can move,yes,Incident of May 2028,implemented,AI platform team,Pipeline refuses such names; scan of 14 September without a find,,
 R-03,Customers and not requests are assigned to a version,yes,Incident of May 2028,implemented,AI platform team,Introduction of June: no customer with two versions,,
 R-04,Stop if the old version deviates by more than three points from its week before,yes,Incident of May 2028,implemented,Release lead of the order assistant,Planted fault of 31 May stopped after 40 minutes,,
@@ -17,7 +17,7 @@ E-08,Plan of permitted changes,yes,Each release asks whether it is still the sam
 O-01,Daily sample assessed with the criteria of the release,yes,Replaced the weekly meeting in the winter of 2027,implemented,Evaluation lead,75 conversations a day,,
 O-02,"Each alarm names a person, a first action and the cases behind it",yes,Operation day and night,implemented,AI platform team,List of alarms of 1 September,,
 O-03,"Expected things are counted: sources, passages, labels",yes,A job that skips does not fail,implemented,AI platform team,Counts before each new index and each hour for labels,,
-O-04,Everyone affected can be found by a query,yes,Incident of May 2028,implemented,Solution architect of customer service,List of 460 conversations in three days,,
+O-04,Everyone affected can be found by a query,yes,Incident of May 2028,implemented,Solution architect of customer service,Lists of 460 and 104 conversations in three days,,
 A-01,One point of entry with a clock,yes,Letter of 3 July,implemented,Legal department,Register of outside questions since 1 August,,
 A-02,An answer is compared with the running system before it is sent,yes,Letter of 13 July,implemented,AI risk specialist,Correction of 15 September checked sentence by sentence,,
 A-03,Exercise with a real question and a stopwatch each quarter,yes,The question about 14 May took 31 days of work,planned,Legal department,First exercise 24 October 2028,,

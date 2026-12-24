@@ -4,8 +4,8 @@ WL-02,Instruction for the successor,refactor,1,WL-01,medium,Solution architect o
 WL-03,Adapter for tools and history,refactor,2,WL-01,medium,AI platform team,45 of 45 tool cases with the successor
 WL-04,Answers in the small countries G; H and I,replatform,3,WL-02;WL-03,high,Heads of customer service,Successor for each country that agrees
 WL-05,Answers in countries A to F,replatform,4,WL-04,medium,Heads of customer service,Successor for each country that agrees
-WL-06,Returns agent and agent for difficult orders,replatform,5,WL-05,high,Head of customer operations,"New cases start on the successor, open cases end on the old model"
+WL-06,Returns agent and agent for difficult orders,replatform,6,WL-05,high,Head of customer operations,"A quarter of new cases with approval of each refund, then all; open cases end on the old model"
 WL-07,Model of the second provider as the alternative,retain,5,,low,AI platform team,Stays with 3% of all returns; compared again in autumn
 WL-08,Small model for classification and checks,retain,5,,low,AI platform team,Unchanged in this change
 WL-09,Search index and tools,retain,5,,low,Order services team,Unchanged in this change
-WL-10,Old model with its instruction; adapter; quota and contract,retire,6,WL-04;WL-05;WL-06,low,AI platform team,Switched off on 28 September 2029
+WL-10,Old model with its instruction; adapter; quota and contract,retire,7,WL-04;WL-05;WL-06,low,AI platform team,Switched off on 28 September 2029

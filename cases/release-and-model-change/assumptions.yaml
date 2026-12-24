@@ -18,7 +18,7 @@ assumptions:
     why: "The handbook gives 45,000 in Sections 18.6, 20.6 and 23.6, and 40 a day for the smallest country."
     status: proposed
   - id: incident-details
-    value: "471 conversations found and eleven removed; about 100 with another wrong rule; 150 assessed conversations of each version after two days, with a range of 75% to 87% for 82% (Wilson, 95%); 82% of conversations with six turns meet both versions at a share of 25%; name moved eleven times before; seven hours to the cause; options of 14 May; deletion of the old index planned for 24 May; the promise counts; reason why the test cases did not find it"
+    value: "471 conversations found and eleven removed; 104 with another wrong rule, 61 refunds of delivery costs with 540 euros; topic switch for the person on call; 150 assessed conversations of each version after two days, with a range of 75% to 87% for 82% (Wilson, 95%); 82% of conversations with six turns meet both versions at a share of 25%; name moved eleven times before; seven hours to the cause; options of 14 May; deletion of the old index planned for 24 May; the promise counts; reason why the test cases did not find it"
     used_in: [postmortem]
     why: "The handbook gives 460 conversations, 170 returns, 9,400 euros, 50 minutes and the shares."
     status: proposed
@@ -28,17 +28,17 @@ assumptions:
     why: "The handbook gives the measures."
     status: proposed
   - id: controls
-    value: "The 25 controls, their status, evidence, owners and dates; three statuses lowered; four controls tested by their effect; 21 of 33 generated facts and 9 of 13 written statements; coverage by kind of evidence; exercise of 12 September with 3 minutes 40 seconds; comparison of 26 September with nine of ten statements true; records of actions for 13 months; 75 assessed conversations a day; 38 days of work and two for each release"
+    value: "The 25 controls, their status, evidence, owners and dates; three statuses lowered; four controls tested by their effect; 21 of 33 generated facts and 9 of 13 written statements; coverage by kind of evidence; evidence valid for six months; other 36 statements compared by 20 October; statements confirmed by hand on 2 October and risk for C-02 accepted by the board; exercise of 12 September with 3 minutes 40 seconds; comparison of 26 September with nine of ten statements true; records of actions for 13 months; 75 assessed conversations a day; 38 days of work and two for each release"
     used_in: [control-matrix]
     why: "The handbook gives 46 statements, 17 untrue, 33 generated and 13 written, and the comparison of ten statements each quarter."
     status: proposed
   - id: evaluation-2029
-    value: "1,240 cases and the results for each country and segment; the three candidates; lost cases by country and their content; four examples for country H and the run of 7 June; seven of 41 rules removed; the judge with 112 and 114 of 120"
+    value: "1,240 cases and the results for each country and segment; the three candidates; lost cases by country and their content; four examples for country H and the run of 7 June; seven of 41 rules removed; ten new cases on the form of address; the judge with 336 of 360 and 35 of 40 in country H, against 94%"
     used_in: [migration-plan]
     why: "The handbook gives an average that rose by 1.1 points, 14 lost cases, three rejected ones, two of them about politeness, and at least 40 cases for each segment."
     status: proposed
   - id: waves
-    value: "Dates and shares of the waves; what each can recognize, scaled from the table in Section 20.4; gates between the waves; five points on three days for the share of calls; two points after eight weeks; reserved capacity of 900 euros a month; exercise of 5 June with 3 minutes 20 seconds; oldest open case; quota; risks and communication"
+    value: "Dates and shares of the waves; what each can recognize, scaled from the table in Section 20.4; gates between the waves; weekly comparison of the share of calls with its limits; every conversation assessed by the judge in waves 3 and 4; two points after six weeks; second provider's present model offered until March 2030; way for a country that says no; wave for the two agents with a quarter of about 1,100 refunds a week; reserved capacity of 900 euros a month; exercise of 5 June with 3 minutes 20 seconds; oldest open case; quota; risks and communication"
     used_in: [migration-plan]
     why: "The handbook gives the table for 10, 5 and 2 points and the rule that the old model is kept until the last possible day."
     status: proposed

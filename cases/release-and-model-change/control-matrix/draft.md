@@ -34,7 +34,7 @@ document_control:
 
 On 3 July 2028, a consumer authority asked us four questions about the order assistant. How does it work? How are its statements checked? Which version answered on 14 May, and who had released it? We had 15 working days and sent our evidence file on the ninth: 84 pages, praised by an external consultant [@rel-handbook-22-6].
 
-Three weeks later, the authority asked why a system with two tools and no right to refunds had confirmed a refund. We then compared the file with the system for the first time. **Of 46 statements that could be checked, 17 were no longer true.** The file described version 3, which had been switched off fourteen months before [@rel-handbook-22-6].
+Three weeks later, the authority asked why a system with two tools and no right to refunds had confirmed a refund. We then compared the file with the system for the first time. **Of 46 statements that could be checked, 17 were no longer true.** The file described version 3 as it was first released, with two tools. That version had been switched off fourteen months before [@rel-handbook-22-6].
 
 The question about 14 May took two people 31 days of work, because the number of the bundle has existed only since the end of May. The correction went out on 15 September with a table of the 17 deviations. There was no fine. The authority has our commitment and will look again in a year [@rel-handbook-22-6].
 
@@ -42,7 +42,7 @@ This matrix is the commitment. It shows which controls make a statement about th
 
 <!-- standards -->
 
-The assistant is not a high-risk system under the AI Act. The controls are our own and go beyond what the law asks of it. The 17 controls that our governance demands of every elevated use [@rel-governance-14-6] stay in the register. The matrix shows how this system proves them.
+The assistant is not a high-risk system under the AI Act. The controls are our own and go beyond what the law asks of it. The 17 controls that our governance demands of every elevated use, and those of its additional modules [@rel-governance-14-6], stay in the register. The matrix shows how this system proves them.
 
 # Method {#sec-method}
 
@@ -121,7 +121,7 @@ columns:
 
 **What we cannot repair.** For answers before 29 May 2028, no file of the day exists. We will say so if anybody asks, and we will not reconstruct it a second time at 31 days.
 
-**The first comparison by a second person** took place on 26 September. Ten statements were chosen by lot. Nine were true. The tenth said that an answer is kept for 90 days, and it is 30 for one of the nine countries [@rel-assumptions]. We regard the find as the best news of the week.
+**The first comparison by a second person** took place on 26 September. Ten statements were chosen by lot. Nine were true. The tenth said that an answer is kept for 90 days, and it is 30 for one of the nine countries [@rel-assumptions]. We regard the find as the best news of the week, and not as a rate: one error in ten is compatible with anything between 2% and 40%. The other 36 statements are therefore compared by 20 October.
 
 # Gaps and Treatment {#sec-gaps_and_treatment}
 
@@ -141,10 +141,10 @@ columns:
 
 **Order of work.** E-03 comes first, and E-05 second. An honest card is quick to write, and it is what the authority and our own employees read. Everything with a date in October must be finished before the freeze in the middle of November.
 
-**The model of the assistant ends on 3 December.** The provider announced it on 4 September. The change runs through October, with the controls R-01 to R-07. We considered waiting with the matrix until it is over and decided against it: a date for a matrix is easily moved, and the authority has ours [@rel-assumptions].
+**The model of the assistant ends on 3 December.** The provider announced it on 4 September. The change runs from 3 to 20 October, with the controls R-01 to R-07. Two others will not be ready. In place of E-03, the authors confirm their 13 statements by hand on 2 October. For C-02 there is no replacement: the release lead decides how long the old model stays. The board knows this and has accepted the risk until the review in December. We considered waiting with the matrix until it is over and decided against it: a date for a matrix is easily moved, and the authority has ours [@rel-assumptions].
 
-**What it costs.** We expect 38 days of work until the end of October, and then about two days for each release. The old file had cost 27 days once [@rel-handbook-22-6], and the correction 31.
+**What it costs.** We expect 38 days of work until the end of October, and then about two days for each release. The old file had cost 27 days once [@rel-handbook-22-6], and the question about 14 May 31.
 
 # Approval {#sec-approval}
 
-Approved by the AI governance board on 29 September 2028. The next review is on 15 December 2028. A control falls back from implemented to partial if its evidence is older than its interval. Each answer to an outside question names the bundle and the day for which it holds.
+Approved by the AI governance board on 29 September 2028. The next review is on 15 December 2028. A control falls back from implemented to partial if its evidence is older than six months, or than a quarter for the quarterly ones. Each answer to an outside question names the bundle and the day for which it holds.

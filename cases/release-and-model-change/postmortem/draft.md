@@ -43,7 +43,7 @@ From 10 to 14 May 2028, the order assistant told customers in three countries th
 
 **The version that said so was the old one.** We were introducing version 5 to 5% of requests. Its new index had been given the name that version 4 used as well. Version 4 looked for the country in the first line of each passage, and that line no longer existed. It took the first passage that fitted, usually the rule of the home market [@rel-handbook-20-6].
 
-The dashboard showed the damage from the first day. Version 5 stood at 91% and version 4 at 82%. We read this as a success of version 5 and went to 25% a day early.
+The dashboard showed the damage from the second day. Version 5 stood at 91% and version 4 at 82%. We read this as a success of version 5 and went to 25% a day early.
 
 <!-- postmortem-metrics -->
 
@@ -57,16 +57,16 @@ This review names roles and never people, with one exception that the person agr
 | :--- | :--- |
 | Conversations in the five days | About 7,500 |
 | With a wrong period for a return | 460, in three of nine countries |
-| With another wrong rule, mostly delivery costs | About 100 |
+| With another wrong rule, mostly delivery costs | 104 |
 | Customers who sent goods back after the end of their period | 170 |
 | Cost of accepting these returns | 9,400 euros |
 | Correct answers of version 4 | 82%, after 91% in the week before |
 
 : Impact from 10 to 14 May 2028; 460, 170, 9,400 euros and shares from the handbook [@rel-handbook-20-6], the rest assumed [@rel-assumptions] {#tbl-impact}
 
-**How we found the 460.** Each trace contains the passages that an answer used. A query for answers about periods in the three countries with a passage from another country found 471. Two people read all of them and removed eleven in which the assistant had corrected itself [@rel-assumptions].
+**How we found the 460.** Each trace contains the passages that an answer used. A query for answers about periods in the three countries with a passage from another country found 471. Two people read all of them and removed eleven in which the assistant had corrected itself. A second query, for all other rules that differ between countries, found 104 [@rel-assumptions].
 
-**What we did for them.** The 170 late returns were accepted. The other customers received a message with the right period. We promised nobody more than their own statement: whoever had been told 60 days could rely on it. The legal department asked for this on 15 May, and it was the cheaper way too.
+**What we did for them.** The 170 late returns were accepted. The other customers received a message with the right period. The 104 received one as well, and 61 of them got back the difference in delivery costs, 540 euros in all [@rel-assumptions]. We promised nobody more than their own statement: whoever had been told 60 days could rely on it. The legal department asked for this on 15 May, and it was the cheaper way too.
 
 A single number hides one group. Some customers read 60 days in the second answer and 30 in the fifth, since requests and not customers had been distributed between the versions. They had done nothing wrong and had good reason to distrust both answers.
 
@@ -94,7 +94,7 @@ type: dataflow
 id: fig-name
 orientation: portrait
 title: "One name, two versions, one index"
-alt: "Requests go through the gateway, 95 percent to version 4 and 5 percent to version 5. Both versions read the name customer-knowledge. Since the night of 10 May, the name points to the new index without a country line. The old index with the country line is no longer read by anybody."
+alt: "Requests go through the gateway, 95 percent to version 4 and 5 percent to version 5. Both versions read the name customer-knowledge. Since the morning of 10 May, the name points to the new index without a country line. The old index with the country line is no longer read by anybody."
 elements:
   - {id: req, kind: external, label: "Requests", at: [0, 1]}
   - {id: v4, kind: process, label: "Version 4: reads the first line", at: [1, 0]}
@@ -125,7 +125,7 @@ The new index was built in the night to 10 May, and at 07:30 the name was moved 
 | Option on 14 May | For | Against | Decision |
 | :--- | :--- | :--- | :--- |
 | Go to version 5 for everyone | It gave the right answer each time | Its good figure was mixed with version 4, and we had just learned that we could not read our figures | Rejected |
-| Switch off answers on periods | Quick | The other wrong rules remain | Rejected |
+| Switch off answers on periods | Quick; right in the morning, when the cause was unknown | In the evening the cause was known, and the other wrong rules would remain | Rejected |
 | Go back to version 4 with the old index | A state that had worked for months | The old index had been removed from the fast storage | Chosen |
 
 : Options on the afternoon of 14 May [@rel-assumptions] {#tbl-options}
@@ -152,7 +152,7 @@ Five of the measures prevent or discover. The others repair, or carry the lesson
 
 ## What went well {#sec-went_well}
 
-- The passages in the traces made a complete list of those affected possible. We did not have to estimate.
+- The passages in the traces made a complete list of those affected possible. We did not have to estimate either number.
 - The employee did not accept the first reply.
 - The heads of customer service decided within a day that a promise of the assistant counts.
 
@@ -161,6 +161,7 @@ Five of the measures prevent or discover. The others repair, or carry the lesson
 - We compared the new version with the old one and never the old one with itself.
 - We increased the share on a Friday, a day early, because of a figure that we could not explain.
 - We described the way back and had not practised it.
+- We searched for the cause first and limited the damage afterwards. From the report at 10:50 to the return at 20:35, the assistant went on giving wrong periods. Nobody was allowed to switch off a topic on a suspicion. Now the person on call is.
 
 ## Where we got lucky {#sec-got_lucky}
 
@@ -174,8 +175,8 @@ Five of the measures prevent or discover. The others repair, or carry the lesson
 
 # Supporting Information {#sec-supporting_information}
 
-- List of the 460 conversations, with version, passage and country; kept until 14 May 2029 for questions from customers.
+- Lists of the 460 and the 104 conversations, with version, passage and country; kept until 14 May 2029 for questions from customers.
 - Comparison of both versions from 10 to 14 May, marked as not usable.
 - Release plan of version 5 before and after the change.
 
-**One question remains open.** For the 460 conversations we know what was said. For a single older answer, we could not say today which combination of parts had given it. Before 29 May, that number did not exist.
+**One question remains open.** For these conversations we know what was said. For a single older answer, we could not say today which combination of parts had given it. Before 29 May, that number did not exist.
