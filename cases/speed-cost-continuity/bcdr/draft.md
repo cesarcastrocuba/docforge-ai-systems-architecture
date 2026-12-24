@@ -22,6 +22,7 @@ document_control:
     - "Head of the AI platform team"
     - "Order services team"
     - "Business continuity manager"
+    - "Data protection officer"
   approvers:
     - "Chief operating officer"
   history:
@@ -53,6 +54,8 @@ The general continuity plan covers the model gateway and the six critical AI use
 
 **The tolerance of four hours comes from people.** In four hours of a busy afternoon, about 900 customers bring a return. If employees took all of them, 60 would be needed [@scc-handbook-19-6], each with a new case every 16 minutes. Customer service can never free 60 people at once [@scc-assumptions].
 
+**Why 500 and not 900?** On an ordinary Tuesday, a sixth of the 1,400 returns arrive in the busiest hour. In the week after Christmas 2026 it was an eighth, because people were at home all day [@scc-assumptions]. If the peak had the ordinary shape, about 670 would arrive, and at four times the usual Tuesday 900. The plan then still holds, but more slowly: the second model takes 585 of them under its new quota, the form takes the rest, and the queue for the order system grows to about an hour.
+
 **The interface to the order system does not bear this hour yet.** 500 returns with 1.4 calls each are 700, and the other AI applications need about 250. The common limit is 800, and we do not want to raise it. The order system bears 7,000 requests an hour, employees need 6,000 of them, and the rest is its reserve. Writing calls will wait in a queue instead. Labels go to the shipping service, which has a limit of its own of 2,000 an hour [@scc-assumptions].
 
 A label can wait for a day. After that, customers call, as we have seen. A difficult case is normally decided on the next working day. It can wait for up to five, because the customer knows the date and the law gives us longer for the refund.
@@ -63,7 +66,7 @@ A label can wait for a day. After that, customers call, as we have seen. A diffi
 | Of these, difficult | about 200 |
 | Busy afternoon; Tuesdays are the strongest day | about 225 an hour |
 | Day in the week after Christmas, four times as many | about 4,000 |
-| Busiest hour in that week, spread over a longer day | about 500 |
+| Busiest hour in that week | about 500 |
 
 : Volumes of the service [@scc-handbook-19-6] [@scc-handbook-8-6] [@scc-assumptions] {#tbl-volumes}
 
@@ -127,8 +130,8 @@ items:
 
 **Four rules hold for every model:**
 
-1. The history of a conversation is stored by us, in a neutral format. An adapter translates it for each model.
-2. An unknown or additional tool call is an error. It stops the step and is never ignored.
+1. The history of a conversation is stored by us, in a neutral format. An adapter translates it for each model. It is deleted 30 days after the end of the case, only the frame and two roles can read it, and both providers process it in the EU without keeping it [@scc-assumptions].
+2. An unknown or additional tool call is an error. It stops the step and is never ignored. The frame reports the error to the model, which then calls the tools one after the other. After a second error, code finishes a simple return, and an employee finishes a difficult one.
 3. The sentence "Your label is on its way" is written by code, from the confirmed state of the order system. No model may say that something has been done.
 4. Before a return is created, code looks for an open one for the same order line. If there is one, the customer is asked: "You have already returned one of three. Is this another piece?" Since April, the order system permits the simple process a second return for the remaining pieces of an order line. For the agent, the rule of one open return has never changed. The second model did not know what had happened before the switch, and it created 14 returns again as if they were for other pieces [@scc-handbook-19-6] [@scc-assumptions].
 
@@ -145,7 +148,7 @@ items:
 3. The person on call confirms the alarm and **opens the count of returns and labels.** It is the first screen and no longer the second.
 4. After 30 minutes, the person on call follows ten returns to the end: order system, label, message.
 
-**Level 3, by decision of the person on call.** It applies if both models fail, or if the count shows more than two returns without a label. During level 2, code counts every five minutes, and a return that needs a label counts as open after 15. Whether it needs one is a field that is set when the return is created.
+**Level 3, by decision of the person on call.** It applies if both models fail, or if the count shows more than two returns without a label. The person on call looks at the shipping service first: if it is down, a form would not help, and the labels wait in its queue. During level 2, code counts every five minutes, and a return that needs a label counts as open after 15. Whether it needs one is a field that is set when the return is created.
 
 5. The assistant is replaced by the form in one step. A sentence explains it: "Our assistant is not available. You can register your return here."
 6. Conversations in progress receive a link to the form, already filled with what they had told us.
@@ -201,7 +204,7 @@ Three events tell the story of this plan:
 
 **19 October, the form.** Forty employees played customers and registered 60 returns. All 47 simple ones received their label. Of the 13 difficult ones, two were promised a decision on a Sunday. The calendar of working days was corrected on 21 October and tested with 30 dates. No real customer has used the form yet, so the result is "partial".
 
-**Why the entry is yellow and not green.** Five things are open:
+**Why the entry is yellow and not green.** Six things are open:
 
 | Open | What we do | Owner | Date |
 | :--- | :--- | :--- | :--- |
@@ -209,11 +212,12 @@ Three events tell the story of this plan:
 | The interface to the order system allows 800 calls an hour, and the peak needs 950 | Queue for new returns: created within 30 minutes, with the sentence "the confirmation follows by e-mail"; tested with 6,000 requests of employees at the same time | Order services team | 10 November 2027 |
 | The second zone of the frame and of the history has not been tried | Switch in the afternoon, with the count of returns and labels | AI platform team | 4 November 2027 |
 | The form has not met customers | One hour for 10% of customers, on a quiet morning | Solution architect | 9 November 2027 |
-| The loss of a whole cloud region has not been tried with this service | Part of the yearly exercise with all critical uses | AI platform team | March 2028 |
+| Four hours have never been tried; the longest run of the corrected design was one hour | Four hours on a normal working day, with the load test | AI platform team | 10 November 2027 |
+| The loss of a whole cloud region has not been tried with this service | Part of the yearly exercise with all critical uses; until then the form is the answer, and the chief operating officer accepts the risk for this Christmas | AI platform team | March 2028 |
 
 : Open items [@scc-assumptions] {#tbl-open}
 
-The first four must be finished before the freeze in the middle of November. If the quota does not come, the overflow rule applies: the second model takes about 270 returns in the busiest hour and the form the other 230.
+All but the last must be finished before the freeze in the middle of November. If the quota does not come, the overflow rule applies: the second model takes about 270 returns in the busiest hour and the form the other 230.
 
 # Maintenance and Review {#sec-maintenance_and_review}
 
