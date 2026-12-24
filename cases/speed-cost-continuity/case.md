@@ -35,7 +35,7 @@ to October 2027.
 
 | Area | September 2026 |
 | --- | --- |
-| Shop assistant | Six steps before the first word, five of them one after the other *(steps handbook 17.6; order assumed)* |
+| Shop assistant | Six steps before the first word, one after the other *(handbook 17.6)* |
 | Order assistant | Each turn sends the whole history and up to 20 passages *(handbook 18.6)* |
 | Limits | None on cost. The agent for difficult orders will start in November with 60 cents for each run *(handbook 18.6; date assumed)* |
 | Second model | Takes 3% of the traffic of the six critical uses; its share of returns does not contain tools *(3% governance 16.4; tools assumed)* |
