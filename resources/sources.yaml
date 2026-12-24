@@ -289,3 +289,47 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch10-agent-architecture-patterns.qmd"
+  - id: rel-handbook-20-2
+    title: "AI Systems Architecture Handbook, Section 20.2: Versioning Models, Prompts and Data"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch20-deployment-and-release-architecture.qmd"
+  - id: rel-handbook-20-4
+    title: "AI Systems Architecture Handbook, Section 20.4: Shadow, Canary and Staged Release"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch20-deployment-and-release-architecture.qmd"
+  - id: rel-handbook-20-6
+    title: "AI Systems Architecture Handbook, Section 20.6: Worked Example — Releasing a New Assistant Version"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch20-deployment-and-release-architecture.qmd"
+  - id: rel-handbook-22-1
+    title: "AI Systems Architecture Handbook, Section 22.1: Technical Documentation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch22-system-governance-and-evidence.qmd"
+  - id: rel-handbook-22-6
+    title: "AI Systems Architecture Handbook, Section 22.6: Worked Example — The Evidence File of the Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch22-system-governance-and-evidence.qmd"
+  - id: rel-handbook-23-1
+    title: "AI Systems Architecture Handbook, Section 23.1: Replacing a Model"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch23-evolving-ai-systems.qmd"
+  - id: rel-handbook-23-6
+    title: "AI Systems Architecture Handbook, Section 23.6: Worked Example — Changing the Model Without Regressions"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch23-evolving-ai-systems.qmd"
+  - id: rel-assumptions
+    title: "Better on average: illustrative assumptions (cases/release-and-model-change/assumptions.yaml)"
+    publisher: "DocForge AI systems architecture examples"
+    date: "2026-12-24"
+  - id: rel-governance-14-6
+    title: "Enterprise AI Governance Handbook, Section 14.6: Worked Example — A Control Set by Risk Tier"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"

@@ -24,3 +24,4 @@ The cases are being written; this table lists each one as it is merged.
 | [A limit is not a format](cases/returns-agent/case.md) | Where must a limit stand, so that it holds for something that looks for a way around every obstacle? | Decision record, interface specification, agent mandate, threat model |
 | [Our best figures were our worst weeks](cases/fresh-food-forecast/case.md) | How do you judge a forecast whose orders decide what can be sold? | Technology evaluation, business case, readiness review |
 | [Every target was met](cases/speed-cost-continuity/case.md) | How do you know that an improvement is one? | Decision record, total cost of ownership, continuity plan |
+| [Better on average](cases/release-and-model-change/case.md) | Better for whom, and compared with what? | Postmortem, control matrix, migration plan |
