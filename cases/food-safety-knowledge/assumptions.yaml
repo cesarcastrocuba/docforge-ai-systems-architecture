@@ -53,7 +53,7 @@ assumptions:
     why: "The readiness review of the governance examples and the architecture document of the store assistant report this result."
     status: proposed
   - id: withdrawal
-    value: "Withdrawal of a record within ten minutes; new value after approval; contracts with four partners"
+    value: "Withdrawal of a record within ten minutes on a path of its own; test cases of withdrawn records counted apart, with a limit of six; new value after approval; contracts with four partners"
     used_in: [case, data-architecture]
     why: "The handbook gives 60 minutes for a changed rule in general."
     status: proposed
@@ -63,7 +63,7 @@ assumptions:
     why: "The handbook gives 30% follow-up questions, 2.3% of them suspicious, and an estimate of 190. The sample shows one way to such an estimate."
     status: proposed
   - id: course-of-the-incident
-    value: "Exact times of 22 and 23 December; sign-in to a store account and no personal account; end of a conversation after eight hours by default; history off for 20 days; refusals from 6% to 13%; about 40 more calls a day; 94% of real follow-up questions within four minutes; 40 cases of two people with 36 stopped by two rules; three earlier reports; the form of the weekly sample; history of the counter assistant switched off; the question of the works council; class 2; twelve actions; four other assistants with a history"
+    value: "Exact times of 22 and 23 December; sign-in to a store account and no personal account; end of a conversation after eight hours by default; history off for 20 days; refusals from 6% to 13%; about 40 more calls a day; 94% of real follow-up questions within four minutes; 40 cases of two people with 36 stopped by two rules; three earlier reports; the form of the weekly sample; history of the counter assistant switched off; the question of the works council; more temporary staff and a freeze of releases before Christmas; first questions of the cases from notes on telephone calls; most employees repeated their question; class 2; twelve actions; four other assistants with a history"
     used_in: [postmortem]
     why: "The handbook gives the question, the answer, the interval of 35 minutes and the three countermeasures."
     status: proposed

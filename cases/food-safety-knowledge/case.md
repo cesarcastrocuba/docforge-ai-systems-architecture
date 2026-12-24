@@ -66,7 +66,8 @@ other three topics, except for the check that they inherit.
 | Role | Interest | Decision rights |
 | --- | --- | --- |
 | Food safety specialist | A value that is right and has an approver | Approves each record, may close the topic (A) |
-| Knowledge architect | One form for each kind of knowledge | Authors the documents (R) |
+| Knowledge architect | One form for each kind of knowledge | Authors the decision record and the data architecture (R) |
+| Architect of the store assistant | A context that belongs to one person | Leads the postmortem (R) |
 | Head of store operations | The topic in the stores, soon | Recommends the opening (R) |
 | Chief operating officer | No step without evidence | Approves the opening with the first step (A) |
 | Enterprise AI architect | A solution that other uses can copy | Approves the decision record (A) |

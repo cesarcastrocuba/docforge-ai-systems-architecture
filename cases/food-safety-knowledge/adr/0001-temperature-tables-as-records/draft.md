@@ -36,7 +36,7 @@ The manual has 118 pages and 46 tables. The error existed in 31 of them [@fsk-ha
 # Decision Drivers {#sec-drivers}
 
 - At least 113 of 116 cases correct, and no dangerous answer.
-- An answer within three seconds, also from a cold room.
+- An answer within three seconds, even in a cold room.
 - A citation that leads to one cell of one table, so that an employee can check it.
 - A value that somebody has approved by name. The law asks for critical limits and for documents that are up to date at all times [@fsk-reg-852].
 - One day a week of the food safety specialist [@fsk-handbook-6-6].
@@ -65,9 +65,9 @@ Three options were tested with the same 116 cases between 17 and 30 June, with t
 
 : Results with 116 cases; shares and reasons from the handbook [@fsk-handbook-6-6], the first line, dangerous answers, seconds and cents assumed [@fsk-assumptions] {#tbl-results}
 
-"Correct" is out of 116, and the cents are the cost of one question.
+"Correct" is out of 116, the cents are the cost of one question, and the first words are the 95th percentile in the laboratory.
 
-The numbers are small, and we say what they can bear. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
+The numbers are small, and we state what they can support. With 114 of 116, the true share probably lies between 94% and more than 99% [@fsk-assumptions]. For the images, the range is 81% to 93%. The two do not overlap. The absence of dangerous answers is weaker evidence: it still allows a true rate of up to about 2.6% [@fsk-assumptions]. The decision therefore does not open the topic. The full conversion and a larger sample come first.
 
 **The test was not entirely fair, and it favoured the winner.** For the records, we converted only the 27 tables that the 116 cases need, by hand and with great care [@fsk-assumptions]. The run is repeated when all 46 are converted by the normal process.
 

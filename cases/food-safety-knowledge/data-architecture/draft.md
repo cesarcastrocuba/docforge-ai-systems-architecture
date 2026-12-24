@@ -107,7 +107,7 @@ A record looks like this:
 
 : Records by kind; the total is the handbook's [@fsk-handbook-6-6], the division assumed [@fsk-assumptions] {#tbl-volumes}
 
-About 480 passages of prose come in addition [@fsk-assumptions]. These volumes are tiny. The effort goes into the correctness of each line, and no component was chosen for size.
+There are also about 480 passages of prose [@fsk-assumptions]. These volumes are tiny. The effort goes into the correctness of each line, and no component was chosen for size.
 
 <!-- data-catalog -->
 
@@ -118,19 +118,20 @@ type: dataflow
 id: fig-flow
 title: "From the manual to an answer, with a wall before the test"
 orientation: portrait
-alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and the prose of the manual, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other."
+alt: "The food safety specialist changes the manual and gives approvals to the record register. The conversion reads the manual and writes draft records to the record register. The publication reads approved records and the prose of the manual, runs the checks and fills the knowledge index. The answer service receives questions from the store employee, reads the index, returns an answer with its source and writes traces. Evaluation reads the evaluation cases, asks the answer service and receives its answers. The publication compares new passages with the evaluation cases and stops if they resemble each other. A separate withdrawal process removes withdrawn records from the index and waits for no check."
 elements:
-  - {id: emp, kind: external, label: "Store employee", at: [1, 0]}
+  - {id: emp, kind: external, label: "Store employee", at: [3, 0]}
   - {id: spec, kind: external, label: "Food safety specialist", at: [0, 0]}
   - {id: man, kind: store, label: "D0 Food safety manual", at: [0, 1]}
   - {id: conv, kind: process, label: "1. Conversion", at: [0, 2]}
   - {id: reg, kind: store, label: "D1 Record register", at: [1, 2]}
   - {id: pub, kind: process, label: "2. Publication", at: [1, 1]}
   - {id: idx, kind: store, label: "D2 Knowledge index", at: [2, 1]}
-  - {id: ans, kind: process, label: "3. Answer service", at: [2, 0]}
-  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [2, 2]}
-  - {id: eval, kind: process, label: "4. Evaluation", at: [3, 1]}
-  - {id: tr, kind: store, label: "D4 Traces", at: [3, 0]}
+  - {id: ans, kind: process, label: "3. Answer service", at: [3, 1]}
+  - {id: cases, kind: store, label: "D3 Evaluation cases", at: [1, 0]}
+  - {id: wd, kind: process, label: "5. Withdrawal", at: [2, 2]}
+  - {id: eval, kind: process, label: "4. Evaluation", at: [2, 0]}
+  - {id: tr, kind: store, label: "D4 Traces", at: [3, 2]}
 relations:
   - {from: spec, to: man, label: "changed page"}
   - {from: man, to: conv, label: "tables"}
@@ -142,6 +143,8 @@ relations:
   - {from: ans, to: eval, label: "answer"}
   - {from: reg, to: pub, label: "approved records"}
   - {from: pub, to: idx, label: "sentences, passages"}
+  - {from: reg, to: wd, label: "withdrawn"}
+  - {from: wd, to: idx, label: "removal"}
   - {from: idx, to: ans, label: "five best"}
   - {from: ans, to: tr, label: "citations, versions"}
   - {from: cases, to: eval, label: "questions"}
@@ -171,14 +174,14 @@ A record and its case may use the same words, since both speak about poultry in 
 
 **Which one leads, the manual or the record?** Two masters would drift apart with the first correction. We decided in two steps:
 
-| Period | Master | How the other one follows |
-| :--- | :--- | :--- |
-| Until 30 September 2026 | Manual | A changed cell withdraws its record; a new one waits for approval |
-| From 1 October 2026 | Record register | The tables of the manual are generated from the register |
+| Period | Master | Source of a value | What withdraws a record | How the other one follows |
+| :--- | :--- | :--- | :--- | :--- |
+| Until 30 September 2026 | Manual | Cell of a table | A changed cell, or an error reported | The conversion drafts a new record |
+| From 1 October 2026 | Record register | Document that sets the limit | The specialist or a deputy, in the register | The tables of the manual are generated |
 
 : Master per period [@fsk-assumptions] {#tbl-master}
 
-The second step is the better one, because the specialist then approves once and in one place. It has a price. The script that compares records with the manual would then compare the register with its own output and always agree. From that day it only tests the generation, and a new control takes its place: a second person approves each new or changed value against the origin of the limit, which is a law, a supplier's specification or a measurement of our own. The step was not possible before the opening. The manual is printed for inspections, and its layout needs a template.
+The second step is the better one, because the specialist then approves once and in one place. It has a price. The script that compares records with the manual would then compare the register with its own output and always agree. From that day it only tests the generation, and a new control takes its place: a second person approves each new or changed value against the origin of the limit, which is a law, a supplier's specification or a measurement of our own. The values in this document are company limits, and this case does not claim that a law sets them. The step was not possible before the opening. The manual is printed for inspections, and its layout needs a template.
 
 **Names.** Employees ask in their words, and the assistant receives questions in 24 languages. The product database owns the 73 product groups, and our list adds synonyms for each language. "Mince", "ground meat" and "Hackfleisch" lead to the same group. A question that fits two groups is answered with a clarifying question.
 
@@ -225,7 +228,7 @@ The content is internal and not secret. **The risk is a wrong value, and the pro
 
 : Rights by role [@fsk-assumptions] {#tbl-rights}
 
-Nobody can draft and approve the same record. When the specialist drafts, a deputy approves. Text from outside, such as a supplier's leaflet, never becomes a record without passing through the manual.
+Nobody can draft and approve the same record. When the specialist drafts, a deputy approves. Text from outside, such as a supplier's leaflet, never becomes a record on its own. Until September it has to pass through the manual, and from October through a draft with its origin and two people.
 
 The law asks for documents and records on critical limits [@fsk-reg-852]. It does not ask for names. We record them by our own choice, because a value with a name is checked more carefully. The three people know about it, and the assistant never shows them.
 
@@ -253,7 +256,9 @@ transitions:
   - {from: old, to: end, label: "after five years"}
 ```
 
-**Withdrawal is fast, and return is slow.** A changed cell takes its record out of the search within ten minutes. The new value waits for an approval, on most days for a few hours. In between, the assistant says that this rule is being changed and offers the telephone. A change with a future date is the exception: the present value stays valid until that day, and the new one is approved in advance. A gap is an inconvenience. An old limit may be a danger.
+**Withdrawal is fast, and return is slow.** A changed cell takes its record out of the search within ten minutes. This path is separate from the publication and waits for none of its checks. Otherwise, a failed check would keep an old limit in the stores. The new value waits for an approval, on most days for a few hours. In between, the assistant says that this rule is being changed and offers the telephone. A change with a future date is the exception: the present value stays valid until that day, and the new one is approved in advance. A gap is an inconvenience. An old limit may be a danger.
+
+**Test cases of withdrawn records** expect a refusal until the record returns, and the report counts them apart. The threshold applies to the others: 97%, none dangerous. If more than six of the 116 cases wait in this way, the specialist decides whether the topic stays open [@fsk-assumptions].
 
 A page that contains no tables follows the usual path: within 60 minutes, the new text is in the answers [@fsk-handbook-2-6].
 

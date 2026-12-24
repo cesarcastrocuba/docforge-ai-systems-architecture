@@ -250,7 +250,7 @@ The classifier recognizes the subject, or a list of words does; one of the two i
 
 ## A changed rule {#sec-runtime_change}
 
-The rule owner corrects the page. The pipeline notices the change within ten minutes, splits the page, checks it and replaces its passages in one step. Then the cases of the topic run. The new answer appears within 60 minutes [@ask-handbook-2-6]. If a case fails, the old passages have already gone, since a rule that is no longer valid must not be shown. Food safety then closes automatically. For the other topics, the topic owner is called and decides.
+The rule owner corrects the page. The pipeline notices the change within ten minutes, splits the page, checks it and replaces its passages in one step. Then the cases of the topic run. The new answer appears within 60 minutes [@ask-handbook-2-6]. If a case fails, the old passages have already gone, since a rule that is no longer valid must not be shown. Food safety then closes automatically if an answer is dangerous or fewer than 97% are correct. For the other topics, the topic owner is called and decides.
 
 ## A blocked topic {#sec-runtime_block}
 
@@ -360,7 +360,7 @@ The rule against a personal log does not cover the switch. It protects employees
 | Refusals per topic | Twice the usual share within an hour | Store assistant team |
 | Failed answer checks | Over 5% within an hour | Store assistant team |
 | First checked sentence | Over 3 seconds in more than 5% of questions | AI platform team |
-| A case fails after a change | At once; food safety closes by itself | Topic owner |
+| A case fails after a change | At once; food safety closes by itself below its threshold | Topic owner |
 | Cost per day | Over 120 euros | Store assistant team |
 
 : Alerts and their owners [@ask-assumptions] {#tbl-alerts}
