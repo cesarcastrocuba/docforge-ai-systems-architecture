@@ -3,12 +3,12 @@
 case: speed-cost-continuity
 assumptions:
   - id: calendar
-    value: "Speed project from 14 September to 13 November 2026, cache live from 6 November; cache switched off on the evening of 24 December; decision on 15 January, solution open to all from 22 February 2027 after about 14 days of work, before the spring campaign in March; first cost calculation on 11 September 2026, process revised by October, two more countries in the first half of November 2026 and January 2027 as the first ordinary month with 45,000 conversations; correction in March 2027; continuity project from 26 April to 11 June 2027; exercises on 10 June, 19 and 26 October; outage on Tuesday 21 September 2027; repairs until 15 October; no changes to live systems from mid-November to early January"
+    value: "Speed project from 14 September to 13 November 2026, cache live from 6 November; cache switched off on the evening of 24 December; decision on 15 January, solution open to all from 22 February 2027 after about 14 days of work (one hour for a new threshold); the 61 cases found by traces that had read order data; before the spring campaign in March; first cost calculation on 11 September 2026, process revised by October, two more countries in the first half of November 2026 and January 2027 as the first ordinary month with 45,000 conversations; correction in March 2027; continuity project from 26 April to 11 June 2027; exercises on 10 June, 19 and 26 October; outage on Tuesday 21 September 2027; repairs until 15 October; no changes to live systems from mid-November to early January"
     used_in: [case, adr, tco, bcdr]
     why: "The handbook gives weekdays, times, 24 December and 6 March, and no years. The freeze and the outage of both providers in January 2027 follow the AI governance examples."
     status: proposed
   - id: two-assistants
-    value: "The customer assistant of the shop and the order assistant are two systems; returns by conversation belong to the order assistant"
+    value: "The customer assistant of the shop and the order assistant are two systems; returns by conversation belong to the order assistant and are counted apart from its 45,000 conversations a month"
     used_in: [case, tco, bcdr]
     why: "The handbook describes both and does not say how they are related."
     status: proposed
@@ -48,7 +48,7 @@ assumptions:
     why: "The handbook describes two tools and 14 double returns in Section 19.6; the interface specification of January 2027 in the returns agent case has one operation and one open return."
     status: proposed
   - id: continuity-details
-    value: "Tolerances and recovery times; overlapping windows of 20 seconds; the same switching rule for all critical uses since June 2027; the count of returns and labels every hour, every five minutes during level 2, with its limit of two; ten returns followed after 30 minutes; steps of the return; up to 12 employees for difficult cases, 42 and 93 hours of work, three working days in the peak; overflow at 90% of the quota; history deleted after 30 days, read by two roles and processed in the EU; roles; 24 days for the corrections; quota of 300 returns an hour and 650 ordered; a third of the customers who must wait until the next day call; fallbacks for quota and queue; open items and dates; confirmation of the decision on answers on 18 February 2027"
+    value: "Tolerances and recovery times; overlapping windows of 20 seconds; the same switching rule for all critical uses since June 2027; the count of returns and labels every hour, every five minutes during level 2, with its limit of two; ten returns followed after 30 minutes; steps of the return; up to 12 employees for difficult cases, 42 and 93 hours of work, three working days in the peak; overflow at 90% of the quota; history deleted after 30 days, read by two roles and processed in the EU; roles; 24 days for the corrections; quota of 300 returns an hour and 650 ordered; sentence with the length of the queue; form in a third region; count of accepted requests after 30 minutes; a third of the customers who must wait until the next day call; fallbacks for quota and queue; open items and dates; target of 15% for the share of the most expensive 1%; confirmation of the decision on answers on 18 February 2027"
     used_in: [bcdr]
     why: "The handbook gives the switch of 40 seconds, the five corrections and the yellow entry."
     status: proposed
