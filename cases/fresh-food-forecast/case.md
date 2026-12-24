@@ -60,7 +60,7 @@ The third line was added in July 2027. Its absence is the subject of this case.
 method to the last step of the introduction.
 
 **Out of scope:** the order proposals that employees confirm and the store agents that followed them.
-Both read this forecast in 24 other stores. Their stories are told in the governance examples.
+Both have read this forecast in 24 other stores. Their stories are told in the governance examples.
 
 ## 7. Stakeholders
 

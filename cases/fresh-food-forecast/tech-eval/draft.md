@@ -201,7 +201,9 @@ The fourth line is the system of spring, and the fifth the system since July. Th
 
 The second column favours the system of spring. In these 60 stores, its own orders decided what could be sold. Only the third column compares the methods fairly.
 
-**Would we decide the same today?** Yes, among the methods we tested. With estimated demand for both, the trees stay seven points ahead of the simple method. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average, which flatters every line of @tbl-demand by about the same amount. From 23 August, the estimate is raised each week from this sample [@fresh-assumptions].
+**Would we decide the same today?** Yes, among the methods we tested. With estimated demand for both, the trees stay seven points ahead of the simple method. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average, which flatters every line of @tbl-demand by about the same amount. Even this sample shows a lower limit, because one in nine of the larger orders sold out too. From 23 August, the estimate is raised each week from this sample [@fresh-assumptions].
+
+The gain of 9% from the choice of the quantile (@sec-recommendation) was also calculated against sales. It is a lower limit, since a missing loaf left no trace in the data.
 
 We also scored promotions again, since the first scores rested on the leak. With the list of 18:00, the error in promotion weeks is 23% for the trees, 31% for the foundation model and 33% for the simple method. Trees fall from 4 to 3 points on this criterion and the simple method from 2 to 1. The totals become 3.25 and 2.70, and the distance remains [@fresh-assumptions]. For new products, nothing changed.
 

@@ -7,9 +7,10 @@ OE-05,operational-excellence,Are the 60 stores of this step prepared?,met,high,M
 SE-01,security,Is the data free of personal information?,met,medium,Totals per store and quarter of an hour; no till or employee number,Data protection officer,
 SE-02,security,Is every reader of the quantities known and registered?,met,high,Access list of 2027-09-06: planners and order rules and store agents and the report of staff planning with its own entry,AI governance office,
 RE-01,reliability,Is there time for a second run before the orders leave?,met,high,Second run ended at 04:20 in the test of 2027-08-24; rules take 20 minutes,Forecasting team lead,
-RE-02,reliability,Can a region return to the simple method within one night?,met,high,One region changed on the evening of 2027-09-06 and returned a day later,AI platform team,
+RE-02,reliability,Can a region return to the simple method within one night?,met,high,One region changed to the simple method on the evening of 2027-09-06 and another to the planners on 2027-09-08; both returned a day later,AI platform team,
 RE-03,reliability,Can people work without the forecast?,met,medium,Exercise of 2027-05-25 in one region; rule for public holidays added,Demand planning lead,
 RE-04,reliability,Has the substitute supplied real stores since it reads estimated demand?,partial,medium,One region on 2027-09-07 only: orders sent at 04:35 and availability at 94%,Forecasting team lead,2027-10-13
+RE-05,reliability,Can planners supply a whole region from the next night?,partial,high,Shown for the ten stores of region E on 2027-09-09: orders left at 04:50; not shown for two regions at once,Demand planning lead,2027-10-13
 PE-01,performance-efficiency,Is availability at least as good as in stores supplied by planners?,met,high,95% against 94% in eight weeks,Head of store operations,
 PE-06,performance-efficiency,Is every region above 92% availability?,met,high,Lowest region at 94% in eight weeks,Head of store operations,
 PE-02,performance-efficiency,Is waste lower than in stores supplied by planners?,met,high,6.0% against 7.8% in eight weeks,Finance partner,

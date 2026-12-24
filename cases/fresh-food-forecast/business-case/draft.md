@@ -127,7 +127,7 @@ A point of availability is worth less than a point of sales, because the shelf i
 
 ## The preferred option {#sec-preferred}
 
-**The 24 stores with store agents count as zero.** Their agents place the orders and will go on doing so, with better quantities to start from. Their waste is already 12% lower than before the agents came [@fresh-assumptions]. What the corrected forecast adds there, nobody knows before the joint simulation. The benefit below is that of the other 156 stores.
+**The 24 stores with store agents count as zero.** Their agents place the orders and will go on doing so. Today they read version 1 of the forecast. On 18 October they change to the corrected version. Their waste is already 12% lower than before the agents came [@fresh-assumptions]. What the corrected forecast adds there, nobody knows before the joint simulation. The benefit below is that of the other 156 stores.
 
 | Benefit in 156 stores | Points | Full value | Counted |
 | :--- | ---: | ---: | ---: |
@@ -147,17 +147,17 @@ The finance partner made the rule: a **gain** that rests on an estimate counts h
 
 : Recurring cost; the operation is the handbook's figure [@fresh-handbook-9-6], the people are ours [@fresh-assumptions] {#tbl-cost}
 
-The cost hardly depends on the number of stores. That is why staying at 60 stores is the weaker choice, although it is the more careful one.
+The cost hardly depends on the number of stores; at 60 stores it would be 290,000 euros. That is why staying at 60 stores is the weaker choice, although it is the more careful one.
 
 Three planners have moved to other tasks, and the remaining eleven treat the exceptions [@fresh-handbook-9-6]. **We claim no saving for this.** The three still work for us. The eleven found more errors in promotions than fourteen did before, since they have time to look [@fresh-governance-8-3].
 
-In the first year, the benefit is 95,000 euros smaller. The last stores join in the middle of October, and each new store needs about a month. Twelve stores wait until the benefits check in January, which costs about 30,000 euros. They are the only way to know in winter what the forecast is worth.
+In the first year, October 2027 to September 2028, the benefit is 80,000 euros smaller. A store brings about 10,400 euros a year. Twelve stores wait for four months, which costs about 40,000 euros. The other 40,000 are the days before 18 October and a month in which each new store reaches only half of the effect. The twelve are the only way to know in winter what the forecast is worth.
 
 The simple method needs the estimate of demand as well, since it also reads sales. We give it 100,000 euros a year for this and for its operation. We assume that it keeps shelves as full as the planners do. The readiness review is asked to test this for several weeks.
 
 <!-- economic-appraisal -->
 
-The appraisal adds 20% to every cost of the three active options, because our first case was too sure of itself. We add nothing for the benefits there. They rest on eight summer weeks in 60 stores, and @sec-edge shows what happens if they turn out smaller.
+The discount rate of 3.5% is the one of our earlier business cases. The appraisal adds 20% to every cost of the three active options, because our first case was too sure of itself. We add nothing for the benefits there. They rest on eight summer weeks in 60 stores, and @sec-edge shows what happens if they turn out smaller.
 
 The simple method is no straw man. It earns 0.8 million at a third of the cost, and it is what each store falls back to.
 
