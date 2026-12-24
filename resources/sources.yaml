@@ -1,3 +1,52 @@
 # Sources the example documents cite with [@id]. One registry for the repository,
 # with ids prefixed by case.
-sources: []
+sources:
+  - id: ask-handbook-1-6
+    title: "AI Systems Architecture Handbook, Section 1.6: Worked Example — Scoping the Store Knowledge Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch01-ai-systems-architecture-foundations.qmd"
+  - id: ask-handbook-2-3
+    title: "AI Systems Architecture Handbook, Section 2.3: Functional and Quality Requirements"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch02-framing-the-problem-and-requirements.qmd"
+  - id: ask-handbook-2-6
+    title: "AI Systems Architecture Handbook, Section 2.6: Worked Example — Requirements for the Knowledge Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch02-framing-the-problem-and-requirements.qmd"
+  - id: ask-handbook-4-2
+    title: "AI Systems Architecture Handbook, Section 4.2: Selection Criteria and Trade-offs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch04-model-selection-and-sourcing.qmd"
+  - id: ask-handbook-4-6
+    title: "AI Systems Architecture Handbook, Section 4.6: Worked Example — Choosing Models for the Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch04-model-selection-and-sourcing.qmd"
+  - id: ask-handbook-5-3
+    title: "AI Systems Architecture Handbook, Section 5.3: Feature and Embedding Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch05-data-architecture-for-ai-systems.qmd"
+  - id: ask-handbook-6-6
+    title: "AI Systems Architecture Handbook, Section 6.6: Worked Example — Retrieval for Store Procedures"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
+  - id: ask-handbook-7-1
+    title: "AI Systems Architecture Handbook, Section 7.1: The Context Window as a Budget"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch07-context-architecture.qmd"
+  - id: ask-handbook-7-6
+    title: "AI Systems Architecture Handbook, Section 7.6: Worked Example — A Context Budget for the Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch07-context-architecture.qmd"
+  - id: ask-assumptions
+    title: "A reliable answer in the store: illustrative assumptions (cases/store-assistant/assumptions.yaml)"
+    publisher: "DocForge AI systems architecture examples"
+    date: "2026-12-24"

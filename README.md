@@ -19,3 +19,4 @@ The cases are being written; this table lists each one as it is merged.
 
 | Case | The question | Documents |
 | --- | --- | --- |
+| [A reliable answer in the store](cases/store-assistant/case.md) | How can a system that is sometimes wrong give answers on which people act within seconds? | Quality scenarios, technology evaluation, architecture document, presentation |

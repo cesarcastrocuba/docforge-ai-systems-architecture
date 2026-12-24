@@ -1,0 +1,94 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: store-assistant
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the calendar of the AI governance examples"
+    used_in: [case, quality-scenarios, tech-eval, sad, deck]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Scoping from 23 March 2026; requirements 1.0 on 21 April; run over 240 cases on 20 May; thresholds per topic on 22 May; pilot planned for 15 June and begun on 6 July; model comparison from 2 to 16 June; languages found in the fifth week of the pilot; facts removed from the instruction on 26 August; first step and food safety on 31 August; presentation on 11 September"
+    used_in: [case, quality-scenarios, tech-eval, sad, deck]
+    why: "The handbook gives durations: nine days, two weeks, four weeks, twelve weeks, three weeks later, five weeks, eight weeks. The dates respect them and the pilot of the governance examples."
+    status: proposed
+  - id: run-per-topic
+    value: "Cases of the run of 20 May by topic: 106, 64, 44 and 26, in proportion to the share of questions; wrong answers 6, 4 and 3 for the three ordinary topics"
+    used_in: [quality-scenarios, deck]
+    why: "The handbook gives 240 cases, 22 wrong answers, 26 cases on food safety and nine wrong ones among them."
+    status: proposed
+  - id: who-notices
+    value: "Who notices an error per topic, and when"
+    used_in: [quality-scenarios]
+    why: "The handbook describes the pattern in general and not per topic."
+    status: proposed
+  - id: scenario-details
+    value: "Artifact, environment, ratings and fitness function of each scenario; synthetic rule for freshness; quarterly comparison of models; owners and rhythm of reviews; only the cases of a topic run after a change in its manual"
+    used_in: [quality-scenarios]
+    why: "The handbook gives the measures of five scenarios, the thresholds and the limits."
+    status: proposed
+  - id: comparison-per-topic
+    value: "Correct answers per topic and model; two dangerous answers of the small model; three failed cases on foreign notes shared by all models; range of 93% to 99% for 113 of 116 (Wilson interval, 95%)"
+    used_in: [tech-eval]
+    why: "The handbook gives totals and the share for food safety. The counts agree with them after rounding."
+    status: proposed
+  - id: evaluation-method
+    value: "Four of nine models excluded and two set aside; support for at least a year; criteria, weights of 2 June, anchors and scores; totals under other weightings; half a day per model; blind assessment"
+    used_in: [tech-eval]
+    why: "The handbook gives the procedure in Section 4.3 and the result in 4.6."
+    status: proposed
+  - id: true-average
+    value: "About 86% correct in the pilot if 93% held for the official language (0.64 x 93% + 0.36 x 74%)"
+    used_in: [tech-eval]
+    why: "Calculated from the handbook's shares."
+    status: proposed
+  - id: decision-triggers
+    value: "Two more triggers for a new comparison: a language with more than 2% of the questions, and a price change of more than a third; horizon of about a year"
+    used_in: [tech-eval]
+    why: "The handbook names three triggers and a general horizon of nine to 18 months."
+    status: proposed
+  - id: evaluation-people
+    value: "People assess 40 answers a week; the large model judges a sample at night"
+    used_in: [tech-eval, sad]
+    why: "The handbook names the judge and the weekly sample, not its size at this time."
+    status: proposed
+  - id: design-details
+    value: "Product database answers within 300 ms; polling every ten minutes for two of four systems; allergen answers from a template; word list for allergens; two zones; peak of four times the average in fourteen opening hours; trace with the full hour and without device"
+    used_in: [sad]
+    why: "The handbook gives the structure and the limits, not these values."
+    status: proposed
+  - id: topic-switch-drill
+    value: "Seven minutes to the last device in the drill of 21 August"
+    used_in: [sad]
+    why: "The readiness review of the governance examples reports seven minutes; the date is ours."
+    status: proposed
+  - id: failure-behaviour
+    value: "The behaviour of the system for each failure"
+    used_in: [sad]
+    why: "The handbook treats fallback in Chapter 19 for other systems."
+    status: proposed
+  - id: pilot-evidence
+    value: "Returns 92%, promotions 90%, cash handling 91% in the pilot; 392 of 400 answers on food safety correct"
+    used_in: [sad]
+    why: "The readiness review of the governance examples reports these results."
+    status: proposed
+  - id: risks
+    value: "Likelihood, impact and responses of the risks and debts; small shifts as the reason against pseudonyms"
+    used_in: [tech-eval, sad]
+    why: "The handbook describes the kinds of risk."
+    status: proposed
+  - id: deck-mixed-slides
+    value: "On slides that name this file as their source, these figures are the handbook's: 40 cents, 71%, nine days of scoping (1.6); 91%, 65%, the thresholds, 31 and 14 days (2.6); 0.9 cents, 92%, nine days and 640 euros (4.6); 19,000 tokens, 2.2 and 0.9 seconds (7.1); 6,000 tokens (7.6)"
+    used_in: [deck]
+    why: "A slide has room for one source; this entry separates given from assumed figures."
+    status: proposed
+  - id: community
+    value: "Monthly meeting of the teams of the twelve AI uses; request for 9 October; three parts offered on the platform; one day a month with users"
+    used_in: [deck]
+    why: "The handbook describes the lessons and not how they were passed on."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [quality-scenarios, tech-eval, sad]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed
