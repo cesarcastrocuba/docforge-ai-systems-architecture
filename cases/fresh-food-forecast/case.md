@@ -47,7 +47,7 @@ demand that a store keeps, and they end at the last loaf.
 | Objective | Measure | Baseline | Target |
 | --- | --- | --- | --- |
 | A better quantity | Forecast error, first day | 22% | 15% *(target from the governance examples)* |
-| Less waste | Waste as a share of sales | 7.8% | 6.5% *(target assumed)* |
+| Less waste | Waste as a share of sales | 7.8% | 6.5% at first, 6.0% since September 2027 *(targets assumed)* |
 | Full shelves | Share of opening hours with goods available | Not measured | None until July 2027, then 95% *(assumed)* |
 | Time for exceptions | Planners' time on routine orders | 70% | Under a third *(baseline governance 8.3; target assumed)* |
 
@@ -112,7 +112,8 @@ review are illustrative; `assumptions.yaml` lists them.
 - Waste settles at 6.0% and not at 5.4% *(handbook 9.6)*.
 - In 2% of the combinations of store and product, the system orders slightly more at random. That
   costs some waste and buys the only look at demand beyond the last piece *(handbook 9.6)*.
-- The steps to 120 and 180 stores came three months later than planned *(assumed)*.
+- The steps after 60 stores came three months later than planned, and twelve stores wait until January 2028
+  so that a comparison remains *(assumed)*.
 
 ## What happened
 
@@ -128,8 +129,8 @@ review are illustrative; `assumptions.yaml` lists them.
 - **5 July 2027.** Three corrections went live. Availability rose from 88% to 95%, and the forecast
   "was better than ever" with a larger error *(handbook 9.6; date assumed)*. Between the letter and that day,
   planners set the critical quantities by hand *(assumed)*.
-- **Afterwards.** The step to 120 stores began on 13 September 2027 and the step to 180 on 18 October
-  *(assumed)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
+- **Afterwards.** The step to 120 stores began on 13 September 2027 and the step to 168 on 18 October.
+  Twelve stores kept the planners' quantities as a comparison through the winter *(assumed)*. The report to the board of directors showed an error of 15% after 17% *(governance examples)*,
   still against sales and without the note that the readiness review had asked for *(assumed)*. In its own quarterly report the team wrote: "Our best figures were our worst weeks"
   *(handbook 9.6)*.
 

@@ -86,7 +86,7 @@ The weights were agreed with the demand planning lead on 17 October 2025, before
 
 # The Comparison {#sec-comparison}
 
-**Period:** the 26 weeks from 21 April to 19 October 2025. For each week, a method was trained on what lay before it. **Measure:** the sum of all differences between forecast and sales on the first day, divided by all sales. Days 2 and 3 and the range follow in @tbl-horizon. **Effort:** one week of calculation after four weeks of preparing data [@fresh-assumptions].
+**Period:** the 26 weeks from 21 April to 19 October 2025. For each week, a method was trained on what lay before it. **Measure:** the sum of all differences between forecast and sales, divided by all sales. Day 1 is the first day on which the ordered goods stand on the shelf. Days 2 and 3 and the range follow in @tbl-horizon. **Effort:** one week of calculation after four weeks of preparing data [@fresh-assumptions].
 
 | Option | All weeks | Normal weeks | Promotion weeks | New products | Run |
 | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -185,19 +185,25 @@ This was visible in 2025. The planners' shelves were also empty on some evenings
 
 We repeated the comparison for the 60 stores over the 26 weeks from 8 February to 8 August 2027, with promotions as known at 18:00. Each method was judged twice: against sales and against *estimated demand*. Where goods were sold out, demand is estimated from the course of comparable days [@fresh-handbook-9-6].
 
-| Option | Against sales | Against estimated demand |
-| :--- | ---: | ---: |
-| Same weekday, corrected | 20% | 25% |
-| Foundation model | 17% | 21% |
-| Trees, foundation model for new products | 13% | 16% |
+| Method, and what it learned from | Error against sales | Error against demand | Above or below demand | Days on which the 80% quantile sufficed |
+| :--- | ---: | ---: | ---: | ---: |
+| Same weekday, sales | 20% | 25% | −7% | |
+| Same weekday, estimated demand | 21% | 23% | −1% | |
+| Foundation model, sales | 17% | 21% | −6% | 61% |
+| Trees and foundation model, sales | **13%** | 19% | **−8%** | 64% |
+| Trees and foundation model, estimated demand | 14% | **16%** | −1% | 77% |
 
 : The same weeks, stores and methods, with two yardsticks [@fresh-assumptions] {#tbl-demand}
 
-The last line agrees with the two values from operation: 13% against sales in spring and 16% with corrected data since July [@fresh-handbook-9-6].
+The fourth line is the system of spring, and the fifth the system since July. They agree with the handbook's 13% and 16% in operation [@fresh-handbook-9-6].
 
-**Would we decide the same today?** Yes. The order remains, and the distance between the simple method and the trees grows from seven to nine points. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average [@fresh-assumptions].
+**The fourth column would have warned us in February.** An error has no direction. A forecast that lies 8% below demand in every week does. The range was wrong in the same way: against demand, the 80% quantile sufficed on 64% of days and not on the 78% of @tbl-horizon.
 
-The choice of the method was never the problem. All four would have learned from the same empty shelves, the simple one included.
+The second column favours the system of spring. In these 60 stores, its own orders decided what could be sold. Only the third column compares the methods fairly.
+
+**Would we decide the same today?** Yes, among the methods we tested. With estimated demand for both, the trees stay seven points ahead of the simple method. The estimated demand has a weakness that we state: it is itself a model. We check it where slightly more was ordered at random, in 2% of the combinations [@fresh-handbook-9-6]. There, the estimate was 4% too low on average [@fresh-assumptions].
+
+The choice of the method was not the problem. All four would have learned from the same empty shelves, the simple one included.
 
 # Recommendation {#sec-recommendation}
 
@@ -227,7 +233,7 @@ items:
 - *added in 2027:* a product group falls below 90% availability for four weeks;
 - *added in 2027:* the estimate of demand is more than 10% wrong where slightly more was ordered.
 
-*Added in 2027:* the third event had happened before this document was approved. A foundation model that accepts influences beside the series was published on 17 October 2025, before our first run [@fresh-chronos2]. We learned of it in spring 2026 and did not repeat the comparison, because the pilot had priority. That was a decision nobody took. The repetition is now booked for January 2028, with this model against the trees [@fresh-assumptions].
+*Added in 2027:* the third event had happened before this document was approved. A foundation model that accepts influences beside the series was published on 17 October 2025, before our first run [@fresh-chronos2]. We learned of it in spring 2026 and did not repeat the comparison, because the pilot had priority. That was a decision nobody took. The comparison with this model runs from 27 September to 8 October 2027, and its result is known before the step of 18 October [@fresh-assumptions].
 
 # Risks and Mitigations {#sec-risks}
 

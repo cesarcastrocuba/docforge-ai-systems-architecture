@@ -8,12 +8,13 @@ SE-02,security,Is every reader of the quantities known and registered?,met,high,
 RE-01,reliability,Is there time for a second run before the orders leave?,met,high,Second run ended at 04:20 in the test of 2027-08-24; rules take 20 minutes,Forecasting team lead,
 RE-02,reliability,Can a region return to the simple method within one night?,met,high,One region changed on the evening of 2027-09-06 and returned a day later,AI platform team,
 RE-03,reliability,Can people work without the forecast?,met,medium,Exercise of 2027-05-25 in one region; rule for public holidays added,Demand planning lead,
-RE-04,reliability,Has the substitute supplied real stores since it reads estimated demand?,met,medium,One region on 2027-09-07: orders sent at 04:35 and availability at 94%,Forecasting team lead,
+RE-04,reliability,Has the substitute supplied real stores since it reads estimated demand?,partial,medium,One region on 2027-09-07 only: orders sent at 04:35 and availability at 94%,Forecasting team lead,2027-10-13
 PE-01,performance-efficiency,Is availability at least as good as in stores supplied by planners?,met,high,95% against 94% in eight weeks,Head of store operations,
 PE-06,performance-efficiency,Is every region above 92% availability?,met,high,Lowest region at 94% in eight weeks,Head of store operations,
 PE-02,performance-efficiency,Is waste lower than in stores supplied by planners?,met,high,6.0% against 7.8% in eight weeks,Finance partner,
 PE-03,performance-efficiency,Is every store above 90% availability?,partial,high,56 of 60; the four others are small stores,Demand planning lead,2027-09-13
 PE-04,performance-efficiency,Is the demand estimate checked against real demand?,met,high,Where slightly more was ordered the estimate was 4% too low on average,Forecasting team lead,
+PE-07,performance-efficiency,Do the orders follow demand without drifting below it?,met,high,1% below estimated demand in eight weeks; 8% below in spring,Forecasting team lead,
 PE-05,performance-efficiency,Does every report show the forecast error together with availability?,partial,medium,Yes in supply chain and stores; not in the report to the board of directors,AI governance office,2027-10-29
 CO-01,cost-optimization,Does the cost stay the same with 120 more stores?,met,low,The run already covers all 180 stores; 6000 euros a month,AI platform team,
 CO-02,cost-optimization,Is the benefit calculated with lost sales?,met,high,Business case 1.1.0 of 2027-09-03,Finance partner,

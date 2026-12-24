@@ -47,7 +47,9 @@ You approved this in January. We ask again because that case was wrong. It count
 
 The cause is known and corrected since 5 July. Waste now stands at 6.0% of sales against 7.8% before, and goods are available in 95% of the opening hours, against 88% in spring [@fresh-handbook-9-6]. The stores of the planners reach 94% [@fresh-assumptions].
 
-On these figures, the forecast brings about **1.9 million euros a year** in all stores, or 1.6 million after its running cost. Its value over the five years after the start is about 6.6 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain, 5.5 million would remain.
+On these figures, the forecast brings about **1.6 million euros a year**, or 1.3 million after its running cost. Its value over the five years after the start is about 5.5 million. The estimate for availability is the weak part, so we count only half of its gain. Without any gain, 4.5 million would remain. For the 24 stores with store agents, we count nothing yet.
+
+The average has exceptions. Four of the 60 stores, all of them small, were below 90% availability in the eight weeks since July. The readiness review decides how they are supplied.
 
 **One figure can end this:** if availability falls below 92% for two weeks, the stores concerned return to the simple method. At this level, the forecast is worth no more than one line of arithmetic (@sec-edge).
 
@@ -66,7 +68,7 @@ In the pilot of 12 stores, waste fell from 7.8% to 6.1% of sales. The error of t
 | Waste, share of sales | 6.1% expected | 5.4% | 6.0% |
 | Error of the forecast | 15% | 13% | 16%, against estimated demand |
 | Availability | "Not measured", in a footnote | 88%, found in June | 95% |
-| Yearly benefit in 180 stores | 1,530 | **−900** at that rate | 1,875 |
+| Yearly benefit | 1,530 in 180 stores | **−900** at that rate in 180 stores | 1,625 in 156 stores |
 
 : Three views of the same system, money in thousand euros; the shares are the handbook's [@fresh-handbook-9-6], the money ours [@fresh-assumptions] {#tbl-three}
 
@@ -112,10 +114,10 @@ The short list holds the two benchmarks, doing nothing and doing the minimum, an
 
 The goods in the forecast have sales of about 150 million euros a year. They are bought for 60% of their price [@fresh-assumptions].
 
-| | Calculation | A year, 180 stores |
-| :--- | :--- | ---: |
-| One point of waste | 1% of 150 million, at the purchase price of 60% | 900 |
-| One point of availability | 340 for six points in 60 stores and four months, times nine | 510 |
+| | Calculation | A year, 180 stores | A year, 156 stores |
+| :--- | :--- | ---: | ---: |
+| One point of waste | 1% of 150 million, at the purchase price of 60% | 900 | 780 |
+| One point of availability | 340 for six points in 60 stores and four months, times nine | 510 | 442 |
 
 : Value of one percentage point in thousand euros [@fresh-assumptions] {#tbl-points}
 
@@ -125,11 +127,13 @@ A point of availability is worth less than a point of sales, because the shelf i
 
 ## The preferred option {#sec-preferred}
 
-| Benefit in 180 stores | Points | Full value | Counted |
+**The 24 stores with store agents count as zero.** Their agents place the orders and will go on doing so, with better quantities to start from. Their waste is already 12% lower than before the agents came [@fresh-assumptions]. What the corrected forecast adds there, nobody knows before the joint simulation. The benefit below is that of the other 156 stores.
+
+| Benefit in 156 stores | Points | Full value | Counted |
 | :--- | ---: | ---: | ---: |
-| Waste, 7.8% to 6.0% | 1.8 | 1,620 | 1,620 |
-| Availability, 94% to 95% | 1.0 | 510 | 255 |
-| **Total a year** | | **2,130** | **1,875** |
+| Waste, 7.8% to 6.0% | 1.8 | 1,404 | 1,404 |
+| Availability, 94% to 95% | 1.0 | 442 | 221 |
+| **Total a year** | | **1,846** | **1,625** |
 
 : Yearly benefit in thousand euros [@fresh-assumptions] {#tbl-benefit}
 
@@ -147,26 +151,30 @@ The cost hardly depends on the number of stores. That is why staying at 60 store
 
 Three planners have moved to other tasks, and the remaining eleven treat the exceptions [@fresh-handbook-9-6]. **We claim no saving for this.** The three still work for us. The eleven found more errors in promotions than fourteen did before, since they have time to look [@fresh-governance-8-3].
 
-In the first year, the benefit is 75,000 euros smaller: the last 60 stores join in the middle of October, and each new store needs about a month. The simple method would start a month later.
+In the first year, the benefit is 95,000 euros smaller. The last stores join in the middle of October, and each new store needs about a month. Twelve stores wait until the benefits check in January, which costs about 30,000 euros. They are the only way to know in winter what the forecast is worth.
+
+The simple method needs the estimate of demand as well, since it also reads sales. We give it 100,000 euros a year for this and for its operation. We assume that it keeps shelves as full as the planners do. The readiness review is asked to test this for several weeks.
 
 <!-- economic-appraisal -->
 
 The appraisal adds 20% to every cost of the three active options, because our first case was too sure of itself. We add nothing for the benefits there. They rest on eight summer weeks in 60 stores, and @sec-edge shows what happens if they turn out smaller.
 
-The simple method is no straw man. It earns 1.2 million with almost no cost, nearly as much as staying at 60 stores, and it is what each store falls back to.
+The simple method is no straw man. It earns 0.8 million at a third of the cost, and it is what each store falls back to.
 
 ## Where the case breaks {#sec-edge}
 
-| If this happens in all stores | Yearly net | Judgement |
+| If this happens in the 156 stores | Yearly net | Judgement |
 | :--- | ---: | :--- |
-| As expected | 1,573 | |
-| Availability only equal to the planners', 94% | 1,318 | Still good |
-| Waste improves by 1.0 point and not by 1.8; availability as the planners' | 598 | Still pays |
-| Availability at **92%**, waste as expected | 298 | As much as the simple method, 300: limit for the return |
-| Availability at 91.4% | 0 | Nothing is left |
-| As in spring 2027: 88%, with waste at 5.4% | −1,202 | Worse than doing nothing |
+| As expected | 1,323 | |
+| Availability only equal to the planners', 94% | 1,102 | Still good |
+| Waste improves by 1.0 point and not by 1.8; availability as the planners' | 478 | Still pays |
+| Availability at **92%**, waste as expected | 218 | As much as the simple method, 212 |
+| Availability at 91.5% | 0 | Nothing is left |
+| As in spring 2027: 88%, with waste at 5.4% | −1,082 | Worse than doing nothing |
 
 : The case under other results, thousand euros a year [@fresh-assumptions] {#tbl-edge}
+
+**Why the limit is 92%.** If all stores returned, the simple method would earn as much from this level on. If a single region returns, its running cost remains, and both methods are equal at about 91.5%. The limit leaves half a point for a value that we only estimate. Should the simple method itself keep only 92% available, its advantage would be gone, and the planners would take over.
 
 The last line describes the state that our reports called the best. Its waste is the lowest in the table.
 
@@ -217,9 +225,9 @@ The first two lines are new. In January one person answered for waste, and nobod
 | :--- | :--- | :--- |
 | 10 September 2027 | Readiness review for the step to 120 stores | Conditions of the review |
 | 13 September 2027 | 60 more stores | No region below 92% availability |
-| 18 October 2027 | The last 60 stores, among them the 24 with store agents | Joint simulation passed |
+| 18 October 2027 | 48 more stores, among them the 24 with store agents | Joint simulation passed |
 | Mid-November to early January | No change | |
-| January 2028 | Benefits check with this committee | @tbl-three and @tbl-edge with new figures |
+| 28 January 2028 | Benefits check with this committee, then the last twelve stores, drawn by lot | @tbl-three and @tbl-edge with new figures |
 
 : Plan [@fresh-assumptions] {#tbl-plan}
 

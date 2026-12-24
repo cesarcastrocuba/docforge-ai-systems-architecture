@@ -30,16 +30,16 @@ document_control:
     - version: "1.0.0"
       date: "2027-09-10"
       author: "Solution architect of the forecast"
-      changes: "Review for the step to 120 stores; conditions for the step to 180"
+      changes: "Review for the step to 120 stores; conditions for the step of 18 October"
 ---
 
 # Summary and Decision {#sec-summary_and_decision}
 
-**Go, with conditions, for 60 more stores on Monday, 13 September 2027.** The last step, to 180 stores on 18 October, is not approved today.
+**Go, with conditions, for 60 more stores on Monday, 13 September 2027.** The step of 18 October, to 168 stores, is not approved today. The last twelve stores wait until January.
 
 The forecast has ordered fresh food for 60 stores since February. In its first four months it made shelves emptier, and all its own measures improved [@fresh-handbook-9-6]. Version 2.0, live since 5 July, recognizes sold-out periods, estimates the demand behind them and orders slightly more at random in 2% of the combinations. In the eight weeks to 29 August, goods were available in 95% of the opening hours, and waste was 6.0% of sales [@fresh-handbook-9-6] [@fresh-assumptions].
 
-Three things are not finished. Four small stores are still below 90% availability. The effect of the store agents' price cuts on the new estimate has not been tested. And the report to the board of directors still measures the forecast against sales.
+Four things are not finished. Four small stores are still below 90% availability. The effect of the store agents' price cuts on the new estimate has not been tested. The report to the board of directors still measures the forecast against sales. And the simple method, to which a store returns, has supplied real stores for one day only.
 
 <!-- standards -->
 
@@ -128,7 +128,7 @@ The 24 stores with store agents are in no column, because their agents place ord
 
 : The 60 stores by region, 5 July to 29 August; every region is above the 92% that the business case demands [@fresh-assumptions] {#tbl-regions}
 
-Eight weeks in summer are a short time. Strawberries and barbecue meat behave differently from soup vegetables. After the step of 13 September, 36 stores without forecast and without agents remain with the planners. They are the comparison until 18 October.
+Eight weeks in summer are a short time. Strawberries and barbecue meat behave differently from soup vegetables. After the step of 13 September, 36 stores without forecast and without agents remain with the planners. They are the comparison until 18 October. Twelve of them, drawn by lot, keep the planners' quantities until the benefits check on 28 January 2028. We will not lose the comparison before the first winter again.
 
 ## The stores behind the average {#sec-stores}
 
@@ -149,7 +149,7 @@ In a store that sells three pieces of a product a day, one piece more is a third
 
 **Reliability** passes with evidence from two real days. On Tuesday, 25 May, the forecast was switched off in one region, and only the regional manager knew. After forty minutes a store called. The planners used the values of last week, and nobody had thought of the public holiday on Thursday. The stores had 6% more waste on that day, and the substitute has had a rule for holidays since [@fresh-governance-7-5] [@fresh-assumptions].
 
-On Tuesday, 7 September, the same region ordered by the simple method on purpose, for the first time with estimated demand. The orders left at 04:35. Availability was 94% and waste 7.2% [@fresh-assumptions]. The substitute costs money and no trust.
+On Tuesday, 7 September, the same region ordered by the simple method on purpose, for the first time with estimated demand. The orders left at 04:35. Availability was 94% and waste 7.2% [@fresh-assumptions]. One day in one region proves that the switch works. It does not prove that this method keeps shelves full in the long run.
 
 **Operational excellence** depends on a contract that has already failed once. In March 2026, merchandising recorded promotions with the day of planning. All checks passed, and the forecast became worse by a third [@fresh-governance-17-2]. Meaning now belongs to the contract. The check of distributions has also proved itself: it found 14 stores with a doubled share of days without bread sales, where a bakery was being renovated [@fresh-handbook-5-4].
 
@@ -159,11 +159,14 @@ On Tuesday, 7 September, the same region ordered by the simple method on purpose
 
 <!-- readiness-open-items -->
 
-The panel attaches three conditions:
+The panel attaches four conditions:
 
 1. **PE-03, small stores.** In stores with fewer than five pieces a day for most products, planners set the smallest order. The step of 13 September contains nine such stores, and they start with this rule.
 2. **OE-04, price cuts.** Goods sold out after a price cut must not look like high demand. In May, two store agents built exactly this loop with salmon [@fresh-governance-19-6]. Sales at reduced prices have been marked since June. Whether the new estimate respects the mark is tested in a simulation with six months of data, **before 18 October**. The 24 stores with agents belong to the last step for this reason.
 3. **PE-05, the board's figure.** The quarterly report counts the error against sales, for all fresh goods in all stores, including those that planners supply. It will show an improvement for July to September, because the calculated quantities have become better in the 120 stores that do not order by them. In our 60 stores, the same figure rose from 13% to 14%. The panel asks the AI governance office for a note in the October report, and for availability beside the error from the next quarter on.
+4. **RE-04, the substitute.** Four of the stores that wait order by the simple method from 13 September on, for four weeks. Until their result is known, a region that goes back receives the planners' quantities and not those of the simple method.
+
+One item belongs to another document. The evaluation of the methods misses a newer foundation model. The forecasting team tests it from 27 September, and the result is on the table on 14 October.
 
 **An objection on the record.** The store manager who had written the letter asked for four more weeks, until autumn goods are on the shelves. The panel did not follow. In the stores that wait, the planners' quantities cause more waste each week, and no more availability. We answer the objection with the comparison group and with a lower barrier for stopping.
 
@@ -174,26 +177,27 @@ type: steps
 id: fig-steps
 orientation: portrait
 title: "Four steps, and what each one had to show"
-alt: "Step 1, October 2026, 12 stores: error and waste. Step 2, February 2027, 60 stores: error and waste, and this was not enough. Step 3, 13 September 2027, 120 stores: waste and availability in every region. Step 4, 18 October 2027, 180 stores: the same, and the simulation with price cuts."
+alt: "Step 1, October 2026, 12 stores: error and waste. Step 2, February 2027, 60 stores: error and waste, and this was not enough. Step 3, 13 September 2027, 120 stores: waste and availability in every region. Step 4, 18 October 2027, 168 stores: the same, and the simulation with price cuts; the last twelve stores follow after the benefits check in January 2028."
 items:
   - {label: "October 2026", text: "12 stores. Asked for error and waste"}
   - {label: "February 2027", text: "60 stores. Asked for the same two"}
   - {label: "13 September", text: "120 stores. Waste and availability"}
-  - {label: "18 October", text: "180 stores. Also the test with price cuts"}
+  - {label: "18 October", text: "168 stores. Also the test with price cuts; twelve wait"}
 ```
 
 | Signal | Level | What happens | Who decides |
 | :--- | :--- | :--- | :--- |
-| Availability in a region | Under 92% for two weeks | The region orders by the simple method from the next night | Head of store operations |
+| Availability in a region | Under 92% for two weeks | The region goes back from the next night | Head of store operations |
 | Availability in a store | Under 90% for four weeks | Planners set the quantities | Demand planning lead |
 | Waste in a region | Over 7.0% for two weeks | Step stops, cause within a week | Head of supply chain |
+| Orders below estimated demand | More than 3% in a product group for four weeks | Learning stops, cause within a week | Forecasting team lead |
 | Error of the demand estimate | Over 10% where slightly more was ordered | Learning stops, last good model stays | Forecasting team lead |
 | Forecast against the simple method | Less than three points better for four weeks | Review of the method | Solution architect |
 | Nightly run | No result at 04:20 | Simple method, automatically | Nobody; planners are informed |
 
 : Signals and their consequences [@fresh-assumptions] {#tbl-signals}
 
-The 92% is not a round number by accident. The simple method keeps shelves as full as the planners do, at 94%. At 92%, the forecast loses so much margin that it is worth no more than this method, as the business case calculates.
+The 92% is not a round number by accident. At this level the forecast loses so much margin that it is worth no more than the simple method, as the business case calculates.
 
 **Rollback.** One switch per store, region or all. The change takes effect with the next run, and the planners' spreadsheets are kept in use for one product group each week [@fresh-governance-8-3] [@fresh-assumptions].
 
@@ -206,7 +210,7 @@ The 92% is not a round number by accident. The simple method keeps shelves as fu
 | Head of supply chain | Go for 120 stores; 18 October decided on 14 October |
 | Head of store operations | Go; stops a region without asking anybody |
 | Demand planning lead | Go; PE-03 owned |
-| Forecasting team lead | Go; OE-04 owned |
+| Forecasting team lead | Go; OE-04 and RE-04 owned |
 | Finance partner | Go; gain in availability counted by half |
 | AI platform team | Go; rollback shown on 7 September |
 | Store managers | One go; one objection to the date, recorded above |
