@@ -166,3 +166,4 @@ These cases of other handbooks take up a related subject.
 - *Security architecture cases*: [Delegated authority for the contact-centre agent](https://cesarcastrocuba.github.io/docforge-security-architecture/site/contact-centre-agent/index.html)
 - *Enterprise AI governance cases*: [The first store agents](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/first-store-agents/index.html)
 - *AI software engineering cases*: [Unknown is a value](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/order-assistant-component/index.html)
+- *Enterprise AI governance cases*: [Flows that nobody had ordered](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/flows-built-by-employees/index.html)
