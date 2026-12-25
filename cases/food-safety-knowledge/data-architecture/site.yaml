@@ -1,0 +1,6 @@
+summary: "A value, its unit, its goods and its approver in one record, with the way back from every answer and a wall before the test cases."
+section: "5.4, 5.6, 6.1, 6.6"
+shows:
+  - "An entity-relationship diagram, a data flow and the life of a record"
+  - "Checks that ask for meaning, after all counts had been right"
+  - "Ownership and catalog generated from a CSV file"

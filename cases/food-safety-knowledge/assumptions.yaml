@@ -1,0 +1,74 @@
+# Figures the handbook does not give. Each one is illustrative; the reader should replace
+# it with a measured value of their own.
+case: food-safety-knowledge
+assumptions:
+  - id: calendar
+    value: "Diagnosis on 29 May 2026; three options tested from 17 to 30 June; decision on 3 July; conversion from 6 to 31 July; run with all 46 tables on 3 August; first check of 20 passages on 10 August; topic open on 31 August; incident on 21 December 2026; release 1.4 on 11 January 2027"
+    used_in: [case, adr, data-architecture, postmortem]
+    why: "The handbook gives durations and intervals. The dates follow the case on the store assistant and the six steps of the governance examples."
+    status: proposed
+  - id: test-of-options
+    value: "76 of 116 correct as in May; 7, 5, 2 and 0 dangerous answers; medium model wherever possible; 27 tables converted by hand for the test; first words after 1.4, 2.9, 4.6 and 1.4 seconds and 1.6, 9.6, 3.2 and 1.6 cents a question; interval of 81% to 93% for 102 of 116; interval of 94% to more than 99% for 114 of 116 (Wilson, 95%); upper limit of 2.6% for zero in 116 (one-sided 95%)"
+    used_in: [adr]
+    why: "The handbook gives the shares of 74%, 88% and 98%. The counts agree with them after rounding."
+    status: proposed
+  - id: fourth-option
+    value: "Repeated headings as an option, the specialist's veto and its reason; reasons to decide again; target of 97% for the search"
+    used_in: [case, adr]
+    why: "The handbook compares three ways and mentions the rule on headings as part of the pipeline."
+    status: proposed
+  - id: publication-checks
+    value: "Mandatory fields, second script, ranges, conditions and reactions of the checks"
+    used_in: [adr, data-architecture]
+    why: "The handbook describes the check of 20 passages and the rule on headings."
+    status: proposed
+  - id: record-structure
+    value: "Fields, identifiers and table number of a record; two limits as two records; division of the 610 records into 206, 174, 138 and 92; about 480 passages of prose; 73 product groups; five contradictions within the manual"
+    used_in: [data-architecture]
+    why: "The handbook gives the number of records and the main fields."
+    status: proposed
+  - id: owners-and-rights
+    value: "Two deputies; separation of draft and approval; rights by role; retention of five years and of twelve months; record register as master from 1 October 2026"
+    used_in: [case, data-architecture]
+    why: "The handbook gives the owner and one day a week."
+    status: proposed
+  - id: lineage-rehearsal
+    value: "41 test answers under the codes of nine pilot stores found within six minutes for one withdrawn record"
+    used_in: [data-architecture]
+    why: "The handbook says that lineage answers such a question in ten minutes."
+    status: proposed
+  - id: bonus-table
+    value: "The other topics were not searched for the defect before the pilot; five weeks of use in twelve pilot stores, 38 answers examined in the traces of 30 days, five wrong in favour of the customer"
+    used_in: [case, data-architecture]
+    why: "The handbook names the damaged bonus table and no consequence."
+    status: proposed
+  - id: neighbours
+    value: "The order assistant's error happened in the summer of 2026; the store assistant had the same plan for confirmed answers; about one second for the first words of the other topics"
+    used_in: [case, data-architecture]
+    why: "The handbook tells the error without a date and without its effect on other teams."
+    status: proposed
+  - id: larger-sample
+    value: "392 of 400 answers on food safety correct and none dangerous before the opening"
+    used_in: [case, adr]
+    why: "The readiness review of the governance examples and the architecture document of the store assistant report this result."
+    status: proposed
+  - id: withdrawal
+    value: "Withdrawal of a record within ten minutes on a path of its own; test cases of withdrawn records counted apart, with a limit of six; new value after approval; contracts with four partners"
+    used_in: [case, data-architecture]
+    why: "The handbook gives 60 minutes for a changed rule in general."
+    status: proposed
+  - id: extent-of-the-incident
+    value: "250,000 questions in four weeks; sample of 300 with 33 wrong contexts (11%; 7.9% to 15.0%); 990 questions on food safety a day (11% of 9,000); 196 food questions read, 28 with the earlier subject, four less strict; four calls to stores"
+    used_in: [postmortem]
+    why: "The handbook gives 30% follow-up questions, 2.3% of them suspicious, and an estimate of 190. The sample shows one way to such an estimate."
+    status: proposed
+  - id: course-of-the-incident
+    value: "Exact times of 22 and 23 December; sign-in to a store account and no personal account; end of a conversation after eight hours by default; history off for 20 days; refusals from 6% to 13%; about 40 more calls a day; 94% of real follow-up questions within four minutes; 40 cases of two people with 36 stopped by two rules; three earlier reports; the form of the weekly sample; history of the counter assistant switched off; the question of the works council; more temporary staff and a freeze of releases before Christmas; first questions of the cases from notes on telephone calls; most employees repeated their question; class 2; twelve actions; four other assistants with a history"
+    used_in: [postmortem]
+    why: "The handbook gives the question, the answer, the interval of 35 minutes and the three countermeasures."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [adr, data-architecture, postmortem]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed
