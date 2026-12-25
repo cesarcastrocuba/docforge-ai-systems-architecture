@@ -1,0 +1,6 @@
+summary: "Four forecasting methods compared over 26 past weeks against planners and a simple benchmark, with an addendum on two errors of the yardstick: promotions known too early, and sales taken for demand."
+section: "9.1, 9.4, 9.6"
+shows:
+  - "Criteria that follow from the time and the level of the order"
+  - "A simple method treated as the real opponent, with the weighting at which it wins"
+  - "A comparison repeated after its measure proved wrong, with the earlier sections left as approved"

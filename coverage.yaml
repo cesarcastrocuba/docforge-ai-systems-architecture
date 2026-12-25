@@ -12,7 +12,6 @@ pending:
     - class-diagram
     - context-map
     - coverage-matrix
-    - cycle
     - incident-timeline
     - layered-view
     - mindmap
