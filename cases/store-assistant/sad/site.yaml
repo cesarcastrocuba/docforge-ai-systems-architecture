@@ -1,0 +1,6 @@
+summary: "The system behind the answer: a small design in which models handle language, sources hold facts and code enforces rules, with the incident that turned a convention into a check."
+section: "1.1 to 1.6, 4.6, 5.3, 7.6"
+shows:
+  - "Context, container, sequence and deployment views of a system with grounded answers"
+  - "People as part of the architecture, with an agreement for each"
+  - "A convention that failed, and the check that replaced it"

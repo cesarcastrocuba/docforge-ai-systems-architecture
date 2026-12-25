@@ -7,11 +7,7 @@
 pending:
   document_types: [ai-impact-assessment, agent-mandate]
   diagram_types:
-    - c4-context
-    - c4-container
     - c4-component
-    - deployment
-    - sequence
     - attack-tree
     - capability-map
     - class-diagram
@@ -28,11 +24,10 @@ pending:
     - pyramid
     - state-machine
     - stats
-    - steps
     - swimlane
     - timeline
     - units
     - value-stream
     - infra-model
-  styles: [classic, outline, cloud]
+  styles: [outline, cloud]
   icon_packs: [aws, azure, gcp, k8s]

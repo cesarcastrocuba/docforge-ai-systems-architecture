@@ -1,0 +1,6 @@
+summary: "Requirements that a test can check: a threshold for each topic, three limits outside the model, and two corrections with the reason for each."
+section: "2.2 to 2.4, 2.6, 4.6"
+shows:
+  - "A utility tree, a scenario catalog and fitness functions generated from one data file"
+  - "Thresholds derived from what an error costs"
+  - "A run that met its target and was still refused, read by topic"
