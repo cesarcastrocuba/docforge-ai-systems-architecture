@@ -1,0 +1,6 @@
+summary: "Twenty-five controls that decide whether a sentence about an AI system is true, written after 17 of 46 sentences were not."
+section: "22.1, 22.5, 22.6"
+shows:
+  - "A control set derived from statements that had become wrong"
+  - "Facts generated for a release, and 13 sentences that only a person can write"
+  - "Four controls tested by their effect and not by their existence"

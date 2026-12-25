@@ -1,0 +1,18 @@
+time,event,source
+2028-04-28T16:00:00+02:00,Version 5 passes the evaluation with 93% against 91% for version 4; each version is tested with its own index,Evaluation record
+2028-05-10T07:30:00+02:00,"The name ""customer-knowledge"" is moved to the new index; version 5 receives 5% of the requests",Release record
+2028-05-10T07:34:00+02:00,First answer of version 4 with a wrong period in the traces,Trace
+2028-05-11T17:00:00+02:00,"The dashboard shows 91% for version 5 and 82% for version 4, with 150 assessed conversations each",Dashboard
+2028-05-12T09:00:00+02:00,"The share of version 5 is raised to 25%, a day earlier than planned; a voucher is ordered for the team's dinner",Release record
+2028-05-14T10:50:00+02:00,An employee in customer service reports that several customers have been promised 60 days,Message to the team
+2028-05-14T11:40:00+02:00,"The team tests version 5 and replies ""cannot be reproduced""",Message to the team
+2028-05-14T12:30:00+02:00,The employee sends three screenshots,Message to the team
+2028-05-14T19:20:00+02:00,The passages in the traces come from the new index although version 4 answered; the cause is found,Investigation note
+2028-05-14T19:45:00+02:00,Decision to go back to version 4 with the old index,Release record
+2028-05-14T20:35:00+02:00,The old index has been loaded and version 4 answers correctly again,Release record
+2028-05-15T15:00:00+02:00,Heads of customer service and the legal department decide that the promised period counts,Minutes
+2028-05-17T12:00:00+02:00,The lists of 460 and 104 conversations are complete; the customers receive a message on the same day,Investigation note
+2028-05-22T14:00:00+02:00,"Review with all teams involved, including the employee who had reported the answer",Minutes
+2028-05-29T08:00:00+02:00,Bundles with one number are active; the number stands in each trace,Release record
+2028-06-05T08:00:00+02:00,The second introduction of version 5 begins with 5% of the customers,Release record
+2028-06-20T18:00:00+02:00,Version 5 answers all customers,Release record

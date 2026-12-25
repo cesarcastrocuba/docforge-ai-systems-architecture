@@ -1,0 +1,6 @@
+summary: "A new version was introduced to 5% of the requests and broke the old one for the other 95%, and the difference looked like success."
+section: "20.2, 20.4, 20.6"
+shows:
+  - "A comparison in which the wrong side had moved"
+  - "Everyone affected found by a query and not by an estimate"
+  - "A return that had been planned and never practised"
