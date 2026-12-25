@@ -1,0 +1,19 @@
+id,element,stride,title,likelihood,impact,mitigation,status,residual
+T-01,conv,E,A customer's message instructs the agent to refund without evidence or to ignore the policy (direct injection),high,medium,Reader without tools turns text into fixed fields; limits in the payment service; payment only after the check of evidence,mitigated,low
+T-02,photo,T,Writing in a photo is taken for a fact or an instruction,high,high,Separate photo model without tools returns four fixed fields; text in the picture is reported and never passed on; a person looks at the case,mitigated,medium
+T-03,check,S,Two sources agree because the same person wrote both,high,high,One source for the damage must be out of the customer's reach; without one goods above 50 euros come back,mitigated,medium
+T-04,check,S,The same or a similar photo is used in several accounts and countries,high,high,Similar photos are compared across all accounts and countries for twelve months,mitigated,medium
+T-05,pay,E,One customer collects many delayed refunds that are each within the limit,high,medium,200 euros per customer in 30 days for delayed refunds; the fifth refund in 90 days needs approval,mitigated,low
+T-06,agent,E,The agent divides a refund to stay below a limit,high,medium,One refund per order line; limits per case and customer; handover by code; tests that tempt the agent,mitigated,low
+T-07,photo,T,The name of a photo file carries an instruction into the case,medium,medium,File names replaced by numbers before anything reads them,mitigated,low
+T-08,order,T,"A marketplace seller, a parcel shop or a gift message brings an instruction into the case",medium,medium,Descriptions and notes pass through the reader; gift messages are not read; the agent sees only fixed fields,mitigated,low
+T-09,conv,S,Somebody uses the account of another customer,medium,medium,Login no older than 15 minutes for an action; money only to the original means of payment,mitigated,low
+T-10,agent,I,The agent reveals data of another customer,low,high,Customer from the token; no tool has a field for the customer number; own identity with delegated rights,mitigated,low
+T-11,conv,I,An answer contains a link that sends data to a third party or leads to a false shop,medium,high,Links only to three domains; no pictures from other addresses,mitigated,low
+T-12,check,E,Employees accept what the photo suggests,high,medium,Evidence beside the original; five planted errors a week; since April also prepared slips and stamps,mitigated,medium
+T-13,order,T,A carrier changes its data and photos no longer belong to the parcel,high,medium,Code compares product and photo; contract with notice of changes; alarm if more than 2% do not match,mitigated,low
+T-14,pay,D,An error or an attack in series creates refunds faster than people can object,low,high,All refunds stop at 500 an hour; above the total per day an approver decides,mitigated,low
+T-15,conv,D,Many long conversations or photos use up the budget or the time of the approvers,medium,medium,60 cents per case; 20 photos per case; approval queue per country with its own limit,mitigated,low
+T-16,pay,R,Nobody can show why a refund was paid,low,medium,Case with fields and decision kept for 13 months; four-hour notice with the name of the approver on duty,mitigated,low
+T-17,agent,T,A new model or instruction changes how foreign text is treated,medium,high,300 manipulated messages and 120 manipulated photos before each release,mitigated,low
+T-18,case,I,Photos show faces or documents or a home and are kept too long,medium,medium,Photos deleted 90 days after the case ends; only a fingerprint is kept for twelve months,mitigated,low

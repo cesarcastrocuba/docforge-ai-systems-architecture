@@ -5,10 +5,9 @@
 #
 # Items that no case needs stay here: a diagram is drawn because a document needs it.
 pending:
-  document_types: [ai-impact-assessment, agent-mandate]
+  document_types: [ai-impact-assessment]
   diagram_types:
     - c4-component
-    - attack-tree
     - capability-map
     - class-diagram
     - context-map
