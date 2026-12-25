@@ -139,3 +139,10 @@ that were known in December 2026, and nothing in them forecasts a later version.
 
 The facts come from Sections 20.2, 20.4, 20.5, 20.6, 21.6, 22.1, 22.6, 23.1 and 23.6 of the *AI Systems
 Architecture Handbook* and from Section 14.6 of the *Enterprise AI Governance Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Secure software delivery cases*: [An open model in product search](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/open-model-search/index.html)
+- *AI software engineering cases*: [Nobody had counted](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/evaluation-gate/index.html)

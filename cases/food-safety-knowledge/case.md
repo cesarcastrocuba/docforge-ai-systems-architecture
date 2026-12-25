@@ -140,3 +140,10 @@ are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 2.6, 5.4, 5.6, 6.1, 6.5, 6.6, 7.5 and 7.6 of the *AI Systems Architecture
 Handbook*. Dates agree with the case on the store assistant and with the AI governance examples.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Solutions architecture cases*: [Enterprise knowledge assistant](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/knowledge-assistant/index.html)
+- *Enterprise AI governance cases*: [The work around two assistants](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/work-around-assistants/index.html)

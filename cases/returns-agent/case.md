@@ -157,3 +157,12 @@ were known in December 2026, and nothing in them forecasts a later version.
 
 The facts come from Sections 8.2 to 8.6, 10.4 to 10.6, 11.6, 12.1, 12.6, 13.3, 13.6, 15.2 to 15.6 and 16.2 to 16.6 of
 the *AI Systems Architecture Handbook*. Dates agree with the AI governance examples.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Security architecture cases*: [Security of the customer service assistant](https://cesarcastrocuba.github.io/docforge-security-architecture/site/customer-assistant/index.html)
+- *Security architecture cases*: [Delegated authority for the contact-centre agent](https://cesarcastrocuba.github.io/docforge-security-architecture/site/contact-centre-agent/index.html)
+- *Enterprise AI governance cases*: [The first store agents](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/first-store-agents/index.html)
+- *AI software engineering cases*: [Unknown is a value](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/order-assistant-component/index.html)

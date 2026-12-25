@@ -143,3 +143,9 @@ review are illustrative; `assumptions.yaml` lists them.
 The facts come from Sections 5.4, 5.6, 9.1, 9.4 and 9.6 of the *AI Systems Architecture
 Handbook* and from Sections 7.4, 7.5, 8.3, 12.6, 17.2 and 19.6 of the *Enterprise AI Governance Handbook*.
 Funding, dates of release and the figures of the board report agree with the AI governance examples.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [One view of stock, from strategy to code](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/stock-visibility/index.html)
