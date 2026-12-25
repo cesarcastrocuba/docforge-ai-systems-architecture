@@ -1,0 +1,29 @@
+scenario,category,item,year,amount,kind
+Process of 2026,Usage,Models and search,1,75600,opex
+Process of 2026,People,Evaluation and upkeep,1,15360,opex
+Process of 2026,Usage,Models and search,2,75600,opex
+Process of 2026,People,Evaluation and upkeep,2,15360,opex
+Process of 2026,Usage,Models and search,3,75600,opex
+Process of 2026,People,Evaluation and upkeep,3,15360,opex
+Small model,Usage,Models and search,1,31320,opex
+Small model,People,Evaluation and upkeep,1,23040,opex
+Small model,People,Change of the process,1,7680,capex
+Small model,Usage,Models and search,2,31320,opex
+Small model,People,Evaluation and upkeep,2,23040,opex
+Small model,Usage,Models and search,3,31320,opex
+Small model,People,Evaluation and upkeep,3,23040,opex
+Revised process,Usage,Models and search,1,39960,opex
+Revised process,People,Evaluation and upkeep,1,19200,opex
+Revised process,People,Change of the process,1,22400,capex
+Revised process,Usage,Runaway conversations of February,1,11600,opex
+Revised process,Usage,Models and search,2,39960,opex
+Revised process,People,Evaluation and upkeep,2,19200,opex
+Revised process,Usage,Models and search,3,39960,opex
+Revised process,People,Evaluation and upkeep,3,19200,opex
+Reserved capacity,Usage,Models and search,1,64260,opex
+Reserved capacity,People,Evaluation and upkeep,1,15360,opex
+Reserved capacity,People,Contract and forecast,1,3200,capex
+Reserved capacity,Usage,Models and search,2,64260,opex
+Reserved capacity,People,Evaluation and upkeep,2,15360,opex
+Reserved capacity,Usage,Models and search,3,64260,opex
+Reserved capacity,People,Evaluation and upkeep,3,15360,opex

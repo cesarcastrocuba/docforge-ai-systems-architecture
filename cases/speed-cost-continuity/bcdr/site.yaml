@@ -1,0 +1,6 @@
+summary: "A continuity plan written again after an outage that nobody noticed: the second model answered in one minute, and 140 returns had no label."
+section: "19.1, 19.2, 19.6"
+shows:
+  - "An exercise that passed because of what it did not examine"
+  - "Silent failures with the time until somebody discovers them"
+  - "A mode without any model as the last level"

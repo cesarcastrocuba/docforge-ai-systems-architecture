@@ -1,0 +1,5 @@
+summary: "Why a cache that made the assistant faster than ever was switched off on Christmas Eve, and why a stricter threshold would not have helped."
+section: "17.2, 17.6"
+shows:
+  - "Options judged with 1,200 hits that people had read"
+  - "A test suite that could not see the component that failed"

@@ -1,0 +1,5 @@
+summary: "Four designs of an assistant compared by the cost of a solved conversation, and calculated again after 500 conversations had cost more than the other 44,500."
+section: "18.2, 18.4, 18.6"
+shows:
+  - "The cheapest invoice as the most expensive design"
+  - "Limits for each level that can repeat itself, with what happens when they are reached"

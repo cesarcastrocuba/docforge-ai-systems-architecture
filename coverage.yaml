@@ -17,7 +17,6 @@ pending:
     - mindmap
     - module-dependencies
     - pyramid
-    - stats
     - swimlane
     - timeline
     - units

@@ -1,0 +1,8 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Return by conversation,1,4h,2m,0m,warm-standby,Access to a model;Frame of the assistant;Conversation history,2027-10-26,partial
+Label to the customer,1,1d,1h,0m,warm-standby,Frame of the assistant,2027-10-26,pass
+Access to a model,1,4h,2m,0m,warm-standby,,2027-10-26,partial
+Frame of the assistant,1,4h,2m,0m,warm-standby,,2027-10-26,partial
+Conversation history,1,4h,1m,0m,multi-site,,2027-10-26,partial
+Return by form,1,4h,15m,0m,pilot-light,,2027-10-19,partial
+Decision on a difficult case,2,5d,3d,0m,warm-standby,Access to a model;Conversation history,2027-10-26,pass

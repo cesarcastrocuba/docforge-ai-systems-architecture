@@ -230,3 +230,62 @@ sources:
     publisher: "arXiv:2510.15821"
     date: "2025-10"
     url: "https://arxiv.org/abs/2510.15821"
+  - id: scc-handbook-8-6
+    title: "AI Systems Architecture Handbook, Section 8.6: Worked Example — Connecting Order and Stock Systems"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch08-integration-and-tool-architecture.qmd"
+  - id: scc-handbook-17-2
+    title: "AI Systems Architecture Handbook, Section 17.2: Streaming, Caching and Batching"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch17-performance-latency-and-capacity.qmd"
+  - id: scc-handbook-17-6
+    title: "AI Systems Architecture Handbook, Section 17.6: Worked Example — Meeting a Two-Second First Response"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch17-performance-latency-and-capacity.qmd"
+  - id: scc-handbook-18-4
+    title: "AI Systems Architecture Handbook, Section 18.4: Budgets, Limits and Alerts"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch18-cost-architecture.qmd"
+  - id: scc-handbook-18-6
+    title: "AI Systems Architecture Handbook, Section 18.6: Worked Example — The Cost of One Conversation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch18-cost-architecture.qmd"
+  - id: scc-handbook-19-6
+    title: "AI Systems Architecture Handbook, Section 19.6: Worked Example — Surviving a Provider Outage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch19-reliability-and-resilience.qmd"
+  - id: scc-assumptions
+    title: "Every target was met: illustrative assumptions (cases/speed-cost-continuity/assumptions.yaml)"
+    publisher: "DocForge w5 examples"
+    date: "2026-12-24"
+  - id: scc-governance-16-4
+    title: "Enterprise AI Governance Handbook, Section 16.4: Multi-Provider and Portability Strategy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch16-shared-ai-platform-strategy.qmd"
+  - id: scc-governance-18-6
+    title: "Enterprise AI Governance Handbook, Section 18.6: Worked Example — Choosing a Second Model Provider"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch18-sourcing-models-and-vendors.qmd"
+  - id: scc-vcache
+    title: "Schroeder, L. G. et al.: vCache: Verified Semantic Prompt Caching"
+    publisher: "arXiv:2502.03771"
+    date: "2025"
+    url: "https://arxiv.org/abs/2502.03771"
+  - id: scc-gdpr
+    title: "Regulation (EU) 2016/679 (General Data Protection Regulation), Article 33: Notification of a personal data breach to the supervisory authority"
+    publisher: "European Union"
+    date: "2016"
+    url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  - id: scc-handbook-10-6
+    title: "AI Systems Architecture Handbook, Section 10.6: Worked Example — A Returns Agent with Refund Limits"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch10-agent-architecture-patterns.qmd"
