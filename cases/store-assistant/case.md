@@ -138,3 +138,11 @@ The calendar, the results per topic, the details of the design and the drill are
 The facts come from Sections 1.6, 2.2 to 2.6, 4.2 to 4.6, 5.3, 6.1, 6.6, 7.1, 7.6 and 21.6 of the *AI
 Systems Architecture Handbook*. The results of the pilot agree with the readiness review in the AI
 governance examples.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Solutions architecture cases*: [Enterprise knowledge assistant](https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/knowledge-assistant/index.html)
+- *Enterprise AI governance cases*: [From 31 proposals to 12 funded uses](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/portfolio-funding/index.html)
+- *Enterprise AI governance cases*: [The work around two assistants](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/work-around-assistants/index.html)

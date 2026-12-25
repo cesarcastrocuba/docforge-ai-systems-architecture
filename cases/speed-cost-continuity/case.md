@@ -147,3 +147,11 @@ standards that were known in December 2026.
 
 The facts come from Sections 8.6, 17.2, 17.6, 18.2, 18.4, 18.6, 19.1, 19.2 and 19.6 of the *AI Systems
 Architecture Handbook* and from Sections 16.4 and 18.6 of the *Enterprise AI Governance Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise AI governance cases*: [One access to models, and a second provider behind it](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/site/one-access-second-provider/index.html)
+- *Software architecture cases*: [The annual sale](https://cesarcastrocuba.github.io/docforge-software-architecture/site/annual-sale/index.html)
+- *Enterprise architecture cases*: [Keeping important business services within tolerance](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/operational-resilience/index.html)
