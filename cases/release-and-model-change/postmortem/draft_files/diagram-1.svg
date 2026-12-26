@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 561.8" width="660.0pt" height="561.8pt" role="img">
+<title>Diagram</title>
+<desc>Requests go through the gateway, 95 percent to version 4 and 5 percent to version 5. Both versions read the name customer-knowledge. Since the morning of 10 May, the name points to the new index without a country line. The old index with the country line is no longer read by anybody.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="303.9" y1="87.0" x2="147.3" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="147.3,189.2 151.8,181.5 156.1,188.2" fill="#707070"/>
+<line x1="356.1" y1="87.0" x2="512.7" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="512.7,189.2 503.9,188.2 508.2,181.5" fill="#707070"/>
+<line x1="147.3" y1="250.8" x2="282.7" y2="339.2" stroke="#707070" stroke-width="1"/>
+<polygon points="282.7,339.2 273.9,338.2 278.2,331.5" fill="#707070"/>
+<line x1="512.7" y1="250.8" x2="377.3" y2="339.2" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,339.2 381.8,331.5 386.1,338.2" fill="#707070"/>
+<line x1="377.3" y1="400.8" x2="526.6" y2="498.2" stroke="#707070" stroke-width="1"/>
+<polygon points="526.6,498.2 517.8,497.2 522.1,490.5" fill="#707070"/>
+<rect x="250.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Requests</text>
+<ellipse cx="100.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Version 4:</text>
+<text x="100.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">reads the</text>
+<ellipse cx="560.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Version 5:</text>
+<text x="560.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">reads a field</text>
+<ellipse cx="330.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Name customer</text>
+<text x="330.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">-knowledge</text>
+<path d="M 180.0,498.2 L 20.0,498.2 L 20.0,541.8 L 180.0,541.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Old index, country in</text>
+<text x="100.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">line 1</text>
+<path d="M 640.0,498.2 L 480.0,498.2 L 480.0,541.8 L 640.0,541.8" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">New index, country in a</text>
+<text x="560.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">field</text>
+<rect x="217.0" y="132.1" width="17.2" height="12.0" fill="#FFFFFF"/>
+<text x="225.6" y="141.1" font-size="8.0" text-anchor="middle" fill="#444444">95%</text>
+<rect x="428.0" y="132.1" width="12.8" height="12.0" fill="#FFFFFF"/>
+<text x="434.4" y="141.1" font-size="8.0" text-anchor="middle" fill="#444444">5%</text>
+<rect x="199.8" y="289.0" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="215.0" y="298.0" font-size="8.0" text-anchor="middle" fill="#444444">Search</text>
+<rect x="429.8" y="289.0" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="298.0" font-size="8.0" text-anchor="middle" fill="#444444">Search</text>
+<rect x="423.6" y="443.5" width="56.8" height="12.0" fill="#FFFFFF"/>
+<text x="452.0" y="452.5" font-size="8.0" text-anchor="middle" fill="#444444">Since 10 May</text>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 621.5 320.8" width="621.5pt" height="320.8pt" role="img">
+<title>Diagram</title>
+<desc>About 1,080 handheld devices in 180 stores connect to the assistant service in a cloud region in the European Union, where the knowledge index and the traces are stored. The AI gateway runs on the AI platform in the same region.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="6.0" y="6.0" width="184.0" height="130.2" fill="none" stroke="#444444" stroke-width="1"/>
+<rect x="224.8" y="6.0" width="390.8" height="130.2" fill="none" stroke="#444444" stroke-width="1"/>
+<rect x="224.8" y="162.5" width="231.8" height="130.2" fill="none" stroke="#444444" stroke-width="1"/>
+<line x1="178.0" y1="74.2" x2="236.8" y2="74.2" stroke="#707070" stroke-width="1"/>
+<polygon points="236.8,74.2 228.8,78.2 228.8,70.2" fill="#707070"/>
+<line x1="396.8" y1="74.2" x2="443.5" y2="74.2" stroke="#707070" stroke-width="1"/>
+<polygon points="443.5,74.2 435.5,78.2 435.5,70.2" fill="#707070"/>
+<line x1="316.8" y1="124.2" x2="316.8" y2="180.8" stroke="#707070" stroke-width="1"/>
+<polygon points="316.8,180.8 312.8,172.8 320.8,172.8" fill="#707070"/>
+<rect x="18.0" y="24.2" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="98.0" y="61.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Handheld app</text>
+<text x="98.0" y="73.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Six devices per</text>
+<text x="98.0" y="84.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">store]</text>
+<text x="98.0" y="95.8" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Asks and shows sources</text>
+<rect x="236.8" y="24.2" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="316.8" y="67.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Assistant service</text>
+<text x="316.8" y="78.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Two zones]</text>
+<text x="316.8" y="90.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Steps, context, checks</text>
+<path d="M 443.5,36.2 L 443.5,112.2 A 80.0,12.0 0 0 0 603.5,112.2 L 603.5,36.2 Z" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="523.5" cy="36.2" rx="80.0" ry="12.0" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="523.5" y="67.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Index and traces</text>
+<text x="523.5" y="78.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database: Relational</text>
+<text x="523.5" y="90.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">database]</text>
+<rect x="236.8" y="180.8" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="316.8" y="223.6" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">AI gateway</text>
+<text x="316.8" y="235.4" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Shared service]</text>
+<text x="316.8" y="246.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Models, versions, limits</text>
+<rect x="192.4" y="68.2" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="207.4" y="77.8" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="409.5" y="68.2" width="21.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="420.1" y="77.8" font-size="8.0" text-anchor="middle" fill="#222222">SQL</text>
+<rect x="301.8" y="146.5" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="316.8" y="156.0" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="10.0" y="11.0" width="137.7" height="13.2" fill="#FFFFFF"/>
+<text x="12.0" y="21.0" font-size="9.0" text-anchor="start" fill="#444444">180 stores · Shared devices</text>
+<rect x="228.8" y="11.0" width="147.6" height="13.2" fill="#FFFFFF"/>
+<text x="230.8" y="21.0" font-size="9.0" text-anchor="start" fill="#444444">Cloud region · European Union</text>
+<rect x="328.8" y="167.5" width="127.8" height="13.2" fill="#FFFFFF"/>
+<text x="330.8" y="177.5" font-size="9.0" text-anchor="start" fill="#444444">AI platform · Same region</text>
+<g class="diagram-legend">
+<rect x="20.0" y="300.8" width="26.0" height="14.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="51.0" y="310.8" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<path d="M 106.6,304.2 L 106.6,311.2 A 13.0,3.5 0 0 0 132.6,311.2 L 132.6,304.2 Z" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="119.6" cy="304.2" rx="13.0" ry="3.5" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="137.6" y="310.8" font-size="8.0" text-anchor="start" fill="#444444">Database</text>
+<rect x="188.8" y="301.8" width="26.0" height="12.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="219.8" y="310.8" font-size="8.0" text-anchor="start" fill="#444444">Deployment node</text>
+<line x1="301.8" y1="307.8" x2="327.8" y2="307.8" stroke="#707070" stroke-width="1"/>
+<polygon points="327.8,307.8 319.8,311.8 319.8,303.8" fill="#707070"/>
+<text x="332.8" y="310.8" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>

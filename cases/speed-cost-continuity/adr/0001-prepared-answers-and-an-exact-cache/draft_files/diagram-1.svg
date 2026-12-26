@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646.0 133.0" width="646.0pt" height="133.0pt" role="img">
+<title>Diagram</title>
+<desc>Three pairs side by side. Store: Westbridge and Eastbridge today, answers 16:00 and 14:00, now separated by the field store. Condition: return with and without a receipt, now separated by the field receipt. Person: the parcel from Tuesday, now never stored for signed-in customers.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="190.0" height="40.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="115.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Another store</text>
+<rect x="20.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#0F766E" stroke-width="1"/>
+<text x="115.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Westbridge open today? Eastbridge</text>
+<text x="115.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">open today? 16:00 and 14:00. Now:</text>
+<text x="115.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">the store is a field.</text>
+<rect x="228.0" y="20.0" width="190.0" height="40.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="323.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Another condition</text>
+<rect x="228.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#B54708" stroke-width="1"/>
+<text x="323.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Return with a receipt? Return</text>
+<text x="323.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">without a receipt? Now: the receipt</text>
+<text x="323.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">is a field.</text>
+<rect x="436.0" y="20.0" width="190.0" height="40.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="531.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Another person</text>
+<rect x="436.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#5925DC" stroke-width="1"/>
+<text x="531.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Has the parcel from Tuesday been</text>
+<text x="531.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">sent? Now: never stored for</text>
+<text x="531.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">signed-in customers.</text>
+</g>
+</svg>

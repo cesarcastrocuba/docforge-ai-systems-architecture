@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 406.0" width="890.0pt" height="406.0pt" role="img">
+<title>Diagram</title>
+<desc>The handheld app sends the question to the assistant service. The classifier behind the gateway returns the topic returns and the language Romanian. The index returns five passages. The service asks the medium model for an answer, checks each sentence and sends it to the app.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="100.0" y1="80.0" x2="100.0" y2="386.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="386.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="560.0" y1="80.0" x2="560.0" y2="386.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="790.0" y1="80.0" x2="790.0" y2="386.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="100.0" y1="114.0" x2="330.0" y2="114.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,114.0 322.0,118.0 322.0,110.0" fill="#707070"/>
+<line x1="330.0" y1="148.0" x2="790.0" y2="148.0" stroke="#707070" stroke-width="1"/>
+<polygon points="790.0,148.0 782.0,152.0 782.0,144.0" fill="#707070"/>
+<line x1="790.0" y1="182.0" x2="330.0" y2="182.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="338.0,178.0 330.0,182.0 338.0,186.0" fill="none" stroke="#707070" stroke-width="1"/>
+<line x1="330.0" y1="216.0" x2="560.0" y2="216.0" stroke="#707070" stroke-width="1"/>
+<polygon points="560.0,216.0 552.0,220.0 552.0,212.0" fill="#707070"/>
+<line x1="560.0" y1="250.0" x2="330.0" y2="250.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="338.0,246.0 330.0,250.0 338.0,254.0" fill="none" stroke="#707070" stroke-width="1"/>
+<line x1="330.0" y1="284.0" x2="790.0" y2="284.0" stroke="#707070" stroke-width="1"/>
+<polygon points="790.0,284.0 782.0,288.0 782.0,280.0" fill="#707070"/>
+<line x1="790.0" y1="318.0" x2="330.0" y2="318.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="338.0,314.0 330.0,318.0 338.0,322.0" fill="none" stroke="#707070" stroke-width="1"/>
+<line x1="330.0" y1="352.0" x2="100.0" y2="352.0" stroke="#707070" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="108.0,348.0 100.0,352.0 108.0,356.0" fill="none" stroke="#707070" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="100.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Handheld app</text>
+<text x="100.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container]</text>
+<rect x="250.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="330.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Assistant service</text>
+<text x="330.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container]</text>
+<path d="M 480.0,32.0 L 480.0,68.0 A 80.0,12.0 0 0 0 640.0,68.0 L 640.0,32.0 Z" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="560.0" cy="32.0" rx="80.0" ry="12.0" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="560.0" y="60.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Knowledge index</text>
+<text x="560.0" y="72.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database]</text>
+<rect x="710.0" y="20.0" width="160.0" height="60.0" rx="6" ry="6" fill="#999999" stroke="#999999" stroke-width="1"/>
+<text x="790.0" y="48.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">AI gateway</text>
+<text x="790.0" y="60.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<rect x="180.0" y="95.0" width="70.0" height="12.0" fill="#FFFFFF"/>
+<text x="215.0" y="104.0" font-size="8.0" text-anchor="middle" fill="#444444">Question, store</text>
+<rect x="425.4" y="129.0" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="138.0" font-size="8.0" text-anchor="middle" fill="#444444">Classify</text>
+<rect x="635.6" y="163.0" width="78.8" height="12.0" fill="#FFFFFF"/>
+<text x="675.0" y="172.0" font-size="8.0" text-anchor="middle" fill="#444444">Returns, Romanian</text>
+<rect x="401.2" y="197.0" width="87.6" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">Search, valid today</text>
+<rect x="414.4" y="231.0" width="61.2" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="240.0" font-size="8.0" text-anchor="middle" fill="#444444">Five passages</text>
+<rect x="396.8" y="265.0" width="96.4" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="274.0" font-size="8.0" text-anchor="middle" fill="#444444">Medium model, context</text>
+<rect x="626.8" y="299.0" width="96.4" height="12.0" fill="#FFFFFF"/>
+<text x="675.0" y="308.0" font-size="8.0" text-anchor="middle" fill="#444444">Answer with citations</text>
+<rect x="151.4" y="333.0" width="127.2" height="12.0" fill="#FFFFFF"/>
+<text x="215.0" y="342.0" font-size="8.0" text-anchor="middle" fill="#444444">Checked answer, rule, source</text>
+</g>
+</svg>

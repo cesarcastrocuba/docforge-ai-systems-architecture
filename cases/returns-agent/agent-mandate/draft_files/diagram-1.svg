@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120.0 290.0" width="1120.0pt" height="290.0pt" role="img">
+<title>Diagram</title>
+<desc>A refund is proposed. If the evidence is consistent and the amount is at most 150 euros, it waits for four hours and is then paid, unless somebody objects. An objection, a contradiction or a larger amount leads to an approver, who approves or changes it so that it is paid, or refuses it.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="110.0" y1="70.0" x2="255.0" y2="70.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="247.0,74.0 255.0,70.0 247.0,66.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="405.0" y1="70.0" x2="485.0" y2="70.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="477.0,74.0 485.0,70.0 477.0,66.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="360.7" y1="90.0" x2="529.3" y2="200.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="520.4,199.0 529.3,200.0 524.8,192.3" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="560.0" y1="90.0" x2="560.0" y2="200.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="556.0,192.0 560.0,200.0 564.0,192.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="635.0" y1="70.0" x2="715.0" y2="70.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="707.0,74.0 715.0,70.0 707.0,66.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="590.7" y1="200.0" x2="759.3" y2="90.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="754.8,97.7 759.3,90.0 750.4,91.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="635.0" y1="220.0" x2="715.0" y2="220.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="707.0,224.0 715.0,220.0 707.0,216.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="865.0" y1="70.0" x2="1010.0" y2="70.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="1002.0,74.0 1010.0,70.0 1002.0,66.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="865.0" y1="220.0" x2="1010.0" y2="220.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="1002.0,224.0 1010.0,220.0 1002.0,216.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="100.0" cy="70.0" rx="10.0" ry="10.0" fill="#2D3748" stroke="#2D3748" stroke-width="1"/>
+<rect x="255.0" y="50.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="330.0" y="74.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Proposed</text>
+<rect x="485.0" y="50.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="560.0" y="74.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Waiting, 4 hours</text>
+<rect x="485.0" y="200.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="560.0" y="224.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">With an approver</text>
+<rect x="715.0" y="50.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="790.0" y="74.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Paid</text>
+<rect x="715.0" y="200.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="790.0" y="224.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Refused by a person</text>
+<ellipse cx="1020.0" cy="70.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="1020.0" cy="70.0" rx="6.0" ry="6.0" fill="#2D3748" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="1020.0" cy="220.0" rx="10.0" ry="10.0" fill="#FFFFFF" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="1020.0" cy="220.0" rx="6.0" ry="6.0" fill="#2D3748" stroke="#2D3748" stroke-width="1"/>
+<rect x="418.8" y="59.0" width="52.4" height="22.0" fill="#FFFFFF"/>
+<text x="445.0" y="68.0" font-size="8.0" text-anchor="middle" fill="#444444">consistent,</text>
+<text x="445.0" y="78.0" font-size="8.0" text-anchor="middle" fill="#444444">up to 150</text>
+<rect x="421.0" y="139.0" width="48.0" height="12.0" fill="#FFFFFF"/>
+<text x="445.0" y="148.0" font-size="8.0" text-anchor="middle" fill="#444444">all others</text>
+<rect x="538.2" y="139.0" width="43.6" height="12.0" fill="#FFFFFF"/>
+<text x="560.0" y="148.0" font-size="8.0" text-anchor="middle" fill="#444444">objection</text>
+<rect x="664.2" y="64.0" width="21.6" height="12.0" fill="#FFFFFF"/>
+<text x="675.0" y="73.0" font-size="8.0" text-anchor="middle" fill="#444444">none</text>
+<rect x="655.4" y="139.0" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="675.0" y="148.0" font-size="8.0" text-anchor="middle" fill="#444444">approved</text>
+<rect x="657.6" y="214.0" width="34.8" height="12.0" fill="#FFFFFF"/>
+<text x="675.0" y="223.0" font-size="8.0" text-anchor="middle" fill="#444444">refused</text>
+</g>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908.0 590.0" width="908.0pt" height="590.0pt" role="img">
+<title>Diagram</title>
+<desc>The customer sends messages to the conversation service, whose reader turns them into fields, and photos to the photo check. Carriers, parcel shops and sellers send photos to the photo check and scans and texts to the order system. Conversation service and photo check write fixed fields to the case file. The agent reads the case file and the order system, sends answers back through the conversation service and gives a proposal to the check of evidence. This check compares the proposal with the case file and with the carrier's record of damage from the order system. Notes and descriptions go from the order system to the reader, and the product picture goes to the photo check. The check of evidence holds consistent refunds for four hours and then sends them to the payment service. An employee sees the waiting list and the photos, can object, and decides all other cases. The payment service records each refund and its totals.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="152.0" width="426.0" height="136.0" fill="none" stroke="#C0392B" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="108.0" y1="87.0" x2="108.0" y2="170.7" stroke="#707070" stroke-width="1"/>
+<polygon points="108.0,170.7 104.0,162.7 112.0,162.7" fill="#707070"/>
+<line x1="128.0" y1="170.7" x2="128.0" y2="87.0" stroke="#707070" stroke-width="1"/>
+<polygon points="128.0,87.0 132.0,95.0 124.0,95.0" fill="#707070"/>
+<line x1="144.1" y1="87.0" x2="300.7" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="300.7,189.2 291.9,188.2 296.2,181.5" fill="#707070"/>
+<line x1="544.6" y1="91.8" x2="395.3" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="395.3,189.2 399.8,181.5 404.1,188.2" fill="#707070"/>
+<line x1="578.0" y1="91.8" x2="578.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="578.0,320.0 574.0,312.0 582.0,312.0" fill="#707070"/>
+<line x1="118.0" y1="270.0" x2="118.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="118.0,353.0 114.0,345.0 122.0,345.0" fill="#707070"/>
+<line x1="300.7" y1="250.8" x2="144.1" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="144.1,353.0 148.6,345.3 153.0,352.0" fill="#707070"/>
+<line x1="198.0" y1="370.0" x2="288.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="288.0,370.0 280.0,374.0 280.0,366.0" fill="#707070"/>
+<line x1="300.7" y1="339.2" x2="165.3" y2="250.8" stroke="#707070" stroke-width="1"/>
+<polygon points="165.3,250.8 174.1,251.8 169.8,258.5" fill="#707070"/>
+<line x1="518.0" y1="370.0" x2="408.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="408.0,370.0 416.0,366.0 416.0,374.0" fill="#707070"/>
+<line x1="522.1" y1="351.8" x2="173.9" y2="238.2" stroke="#707070" stroke-width="1"/>
+<polygon points="173.9,238.2 182.7,236.9 180.2,244.5" fill="#707070"/>
+<line x1="530.7" y1="339.2" x2="395.3" y2="250.8" stroke="#707070" stroke-width="1"/>
+<polygon points="395.3,250.8 404.1,251.8 399.8,258.5" fill="#707070"/>
+<line x1="348.0" y1="420.0" x2="348.0" y2="470.0" stroke="#707070" stroke-width="1"/>
+<polygon points="348.0,470.0 344.0,462.0 352.0,462.0" fill="#707070"/>
+<line x1="144.1" y1="387.0" x2="300.7" y2="489.2" stroke="#707070" stroke-width="1"/>
+<polygon points="300.7,489.2 291.9,488.2 296.2,481.5" fill="#707070"/>
+<line x1="530.7" y1="400.8" x2="395.3" y2="489.2" stroke="#707070" stroke-width="1"/>
+<polygon points="395.3,489.2 399.8,481.5 404.1,488.2" fill="#707070"/>
+<line x1="289.2" y1="530.0" x2="198.0" y2="530.0" stroke="#707070" stroke-width="1"/>
+<polygon points="198.0,530.0 206.0,526.0 206.0,534.0" fill="#707070"/>
+<line x1="118.0" y1="387.0" x2="118.0" y2="503.0" stroke="#707070" stroke-width="1"/>
+<polygon points="118.0,503.0 114.0,495.0 122.0,495.0" fill="#707070"/>
+<line x1="198.0" y1="510.0" x2="289.2" y2="510.0" stroke="#707070" stroke-width="1"/>
+<polygon points="289.2,510.0 281.2,514.0 281.2,506.0" fill="#707070"/>
+<line x1="408.0" y1="520.0" x2="518.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="518.0,520.0 510.0,524.0 510.0,516.0" fill="#707070"/>
+<line x1="638.0" y1="520.0" x2="728.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="728.0,520.0 720.0,524.0 720.0,516.0" fill="#707070"/>
+<rect x="38.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="118.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Customer</text>
+<rect x="498.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="578.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Carriers, parcel shops,</text>
+<text x="578.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">sellers</text>
+<ellipse cx="118.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="118.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Reader</text>
+<ellipse cx="348.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="348.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Photo</text>
+<text x="348.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">check</text>
+<path d="M 198.0,353.0 L 38.0,353.0 L 38.0,387.0 L 198.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="118.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Case file</text>
+<ellipse cx="348.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="348.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3. Returns</text>
+<text x="348.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">agent</text>
+<ellipse cx="578.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="578.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4. Order</text>
+<text x="578.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">system</text>
+<rect x="38.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="118.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Employee</text>
+<ellipse cx="348.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="348.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5. Check of</text>
+<text x="348.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">evidence</text>
+<ellipse cx="578.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="578.0" y="517.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6. Payment</text>
+<text x="578.0" y="531.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">service</text>
+<path d="M 888.0,503.0 L 728.0,503.0 L 728.0,537.0 L 888.0,537.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="808.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Refunds and totals</text>
+<rect x="81.4" y="113.5" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="101.0" y="122.5" font-size="8.0" text-anchor="middle" fill="#444444">messages</text>
+<rect x="117.6" y="97.5" width="34.8" height="12.0" fill="#FFFFFF"/>
+<text x="135.0" y="106.5" font-size="8.0" text-anchor="middle" fill="#444444">answers</text>
+<rect x="178.7" y="113.5" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="193.9" y="122.5" font-size="8.0" text-anchor="middle" fill="#444444">photos</text>
+<rect x="480.1" y="117.9" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="495.3" y="126.9" font-size="8.0" text-anchor="middle" fill="#444444">photos</text>
+<rect x="518.8" y="199.9" width="118.4" height="12.0" fill="#FFFFFF"/>
+<text x="578.0" y="208.9" font-size="8.0" text-anchor="middle" fill="#444444">scans, notes, descriptions</text>
+<rect x="102.8" y="314.5" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="118.0" y="323.5" font-size="8.0" text-anchor="middle" fill="#444444">fields</text>
+<rect x="167.7" y="309.5" width="52.4" height="22.0" fill="#FFFFFF"/>
+<text x="193.9" y="318.5" font-size="8.0" text-anchor="middle" fill="#444444">photo, four</text>
+<text x="193.9" y="328.5" font-size="8.0" text-anchor="middle" fill="#444444">fields</text>
+<rect x="227.8" y="364.0" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="243.0" y="373.0" font-size="8.0" text-anchor="middle" fill="#444444">fields</text>
+<rect x="246.3" y="307.6" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="261.5" y="316.6" font-size="8.0" text-anchor="middle" fill="#444444">answer</text>
+<rect x="443.4" y="359.0" width="39.2" height="22.0" fill="#FFFFFF"/>
+<text x="463.0" y="368.0" font-size="8.0" text-anchor="middle" fill="#444444">order,</text>
+<text x="463.0" y="378.0" font-size="8.0" text-anchor="middle" fill="#444444">delivery</text>
+<rect x="411.1" y="313.9" width="56.8" height="22.0" fill="#FFFFFF"/>
+<text x="439.5" y="322.9" font-size="8.0" text-anchor="middle" fill="#444444">notes,</text>
+<text x="439.5" y="332.9" font-size="8.0" text-anchor="middle" fill="#444444">descriptions</text>
+<rect x="471.0" y="300.5" width="34.8" height="22.0" fill="#FFFFFF"/>
+<text x="488.4" y="309.5" font-size="8.0" text-anchor="middle" fill="#444444">product</text>
+<text x="488.4" y="319.5" font-size="8.0" text-anchor="middle" fill="#444444">picture</text>
+<rect x="328.4" y="439.0" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="348.0" y="448.0" font-size="8.0" text-anchor="middle" fill="#444444">proposal</text>
+<rect x="202.8" y="432.1" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="222.4" y="441.1" font-size="8.0" text-anchor="middle" fill="#444444">evidence</text>
+<rect x="441.2" y="434.0" width="43.6" height="22.0" fill="#FFFFFF"/>
+<text x="463.0" y="443.0" font-size="8.0" text-anchor="middle" fill="#444444">record of</text>
+<text x="463.0" y="453.0" font-size="8.0" text-anchor="middle" fill="#444444">damage</text>
+<rect x="213.0" y="531.0" width="61.2" height="22.0" fill="#FFFFFF"/>
+<text x="243.6" y="540.0" font-size="8.0" text-anchor="middle" fill="#444444">waiting list,</text>
+<text x="243.6" y="550.0" font-size="8.0" text-anchor="middle" fill="#444444">cases</text>
+<rect x="89.6" y="439.0" width="56.8" height="12.0" fill="#FFFFFF"/>
+<text x="118.0" y="448.0" font-size="8.0" text-anchor="middle" fill="#444444">photo, words</text>
+<rect x="219.6" y="487.0" width="48.0" height="22.0" fill="#FFFFFF"/>
+<text x="243.6" y="496.0" font-size="8.0" text-anchor="middle" fill="#444444">objection,</text>
+<text x="243.6" y="506.0" font-size="8.0" text-anchor="middle" fill="#444444">decision</text>
+<rect x="445.6" y="509.0" width="34.8" height="22.0" fill="#FFFFFF"/>
+<text x="463.0" y="518.0" font-size="8.0" text-anchor="middle" fill="#444444">refund,</text>
+<text x="463.0" y="528.0" font-size="8.0" text-anchor="middle" fill="#444444">delayed</text>
+<rect x="663.4" y="509.0" width="39.2" height="22.0" fill="#FFFFFF"/>
+<text x="683.0" y="518.0" font-size="8.0" text-anchor="middle" fill="#444444">payment,</text>
+<text x="683.0" y="528.0" font-size="8.0" text-anchor="middle" fill="#444444">totals</text>
+<rect x="24.0" y="269.8" width="107.9" height="13.2" fill="#FFFFFF"/>
+<text x="26.0" y="282.0" font-size="9.0" text-anchor="start" fill="#C0392B">Reads foreign content</text>
+</g>
+</svg>

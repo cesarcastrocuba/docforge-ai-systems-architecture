@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 590.0" width="660.0pt" height="590.0pt" role="img">
+<title>Diagram</title>
+<desc>Tills send the times of each sale to the check of data. Merchandising sends promotions and the weather service sends the forecast. The check passes data to the demand estimate, which marks sold-out periods and stores estimated demand. The nightly forecast reads estimated demand and sends quantities to the order rules. The rules send orders to suppliers and deviations above 20 percent to planners, who send back their decision.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="330.0" y1="87.0" x2="330.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,170.0 326.0,162.0 334.0,162.0" fill="#707070"/>
+<line x1="126.1" y1="87.0" x2="282.7" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="282.7,189.2 273.9,188.2 278.2,181.5" fill="#707070"/>
+<line x1="533.9" y1="87.0" x2="377.3" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,189.2 381.8,181.5 386.1,188.2" fill="#707070"/>
+<line x1="282.7" y1="250.8" x2="147.3" y2="339.2" stroke="#707070" stroke-width="1"/>
+<polygon points="147.3,339.2 151.8,331.5 156.1,338.2" fill="#707070"/>
+<line x1="160.0" y1="370.0" x2="250.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="250.0,370.0 242.0,374.0 242.0,366.0" fill="#707070"/>
+<line x1="410.0" y1="370.0" x2="500.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="500.0,370.0 492.0,374.0 492.0,366.0" fill="#707070"/>
+<line x1="512.7" y1="400.8" x2="377.3" y2="489.2" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,489.2 381.8,481.5 386.1,488.2" fill="#707070"/>
+<line x1="271.2" y1="510.0" x2="180.0" y2="510.0" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,510.0 188.0,506.0 188.0,514.0" fill="#707070"/>
+<line x1="180.0" y1="530.0" x2="271.2" y2="530.0" stroke="#707070" stroke-width="1"/>
+<polygon points="271.2,530.0 263.2,534.0 263.2,526.0" fill="#707070"/>
+<line x1="390.0" y1="520.0" x2="480.0" y2="520.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,520.0 472.0,524.0 472.0,516.0" fill="#707070"/>
+<rect x="250.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Tills</text>
+<rect x="20.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Merchandising</text>
+<rect x="480.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Weather service</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Check of data</text>
+<ellipse cx="100.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="100.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Demand</text>
+<text x="100.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">estimate</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Estimated demand</text>
+<ellipse cx="560.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Nightly</text>
+<text x="560.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">forecast</text>
+<ellipse cx="330.0" cy="520.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Order rules</text>
+<rect x="20.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Planner</text>
+<rect x="480.0" y="503.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="524.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Suppliers</text>
+<rect x="277.4" y="122.5" width="105.2" height="12.0" fill="#FFFFFF"/>
+<text x="330.0" y="131.5" font-size="8.0" text-anchor="middle" fill="#444444">Each sale with its time</text>
+<rect x="178.2" y="127.1" width="52.4" height="22.0" fill="#FFFFFF"/>
+<text x="204.4" y="136.1" font-size="8.0" text-anchor="middle" fill="#444444">Promotions,</text>
+<text x="204.4" y="146.1" font-size="8.0" text-anchor="middle" fill="#444444">18:00</text>
+<rect x="431.6" y="132.1" width="48.0" height="12.0" fill="#FFFFFF"/>
+<text x="455.6" y="141.1" font-size="8.0" text-anchor="middle" fill="#444444">Three days</text>
+<rect x="186.6" y="289.0" width="56.8" height="12.0" fill="#FFFFFF"/>
+<text x="215.0" y="298.0" font-size="8.0" text-anchor="middle" fill="#444444">Checked data</text>
+<rect x="189.8" y="364.0" width="30.4" height="12.0" fill="#FFFFFF"/>
+<text x="205.0" y="373.0" font-size="8.0" text-anchor="middle" fill="#444444">Demand</text>
+<rect x="428.8" y="364.0" width="52.4" height="12.0" fill="#FFFFFF"/>
+<text x="455.0" y="373.0" font-size="8.0" text-anchor="middle" fill="#444444">Three years</text>
+<rect x="423.2" y="434.0" width="43.6" height="22.0" fill="#FFFFFF"/>
+<text x="445.0" y="443.0" font-size="8.0" text-anchor="middle" fill="#444444">Three</text>
+<text x="445.0" y="453.0" font-size="8.0" text-anchor="middle" fill="#444444">quantiles</text>
+<rect x="203.8" y="497.0" width="43.6" height="12.0" fill="#FFFFFF"/>
+<text x="225.6" y="506.0" font-size="8.0" text-anchor="middle" fill="#444444">Above 20%</text>
+<rect x="206.0" y="531.0" width="39.2" height="12.0" fill="#FFFFFF"/>
+<text x="225.6" y="540.0" font-size="8.0" text-anchor="middle" fill="#444444">Decision</text>
+<rect x="404.4" y="514.0" width="61.2" height="12.0" fill="#FFFFFF"/>
+<text x="435.0" y="523.0" font-size="8.0" text-anchor="middle" fill="#444444">Orders, 05:00</text>
+</g>
+</svg>
