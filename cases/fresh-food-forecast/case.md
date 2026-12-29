@@ -149,3 +149,4 @@ Funding, dates of release and the figures of the board report agree with the AI 
 These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [One view of stock, from strategy to code](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/stock-visibility/index.html)
+- *Data architecture cases*: [Twelve data products and a feed that went quiet](https://cesarcastrocuba.github.io/docforge-data-architecture/site/data-products/index.html)
