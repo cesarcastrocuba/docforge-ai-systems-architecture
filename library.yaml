@@ -1,0 +1,12 @@
+# Shared library records (HandbookForge HF-DEC-022): which entries of resources/sources.yaml are
+# the same work as a record in handbooks-hub/library. `handbookforge library lock` copies those
+# records into library.lock.json; `library check` fails when a mapped key leaves the hub, and
+# `library status` lists the entries to review when a record changes. Cases map the external sources that a hub record describes.
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: AIS
+sources:
+  ret-owasp-agentic: ogsp-2025-owasp-top-10
+  fresh-m5: makridakis-2022-m5-accuracy-competition
+  fresh-chronos: ansari-2024-chronos-learning-language
+  scc-vcache: schroeder-2025-vcache-verified-semantic
+  scc-gdpr: eu-regulation-2016-679

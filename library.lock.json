@@ -1,0 +1,47 @@
+{
+  "commit": "34bc68eb5d75624a32989e6643c1e4240c2f4fe6",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {},
+  "schema_version": "1.0",
+  "sources": {
+    "ansari-2024-chronos-learning-language": {
+      "citation": "Ansari, A. F. et al. \"Chronos: Learning the Language of Time Series\". *Transactions on Machine Learning Research*, 2024.",
+      "kind": "article",
+      "title": "Chronos: Learning the Language of Time Series",
+      "year": 2024
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
+    },
+    "makridakis-2022-m5-accuracy-competition": {
+      "citation": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V. \"M5 Accuracy Competition: Results, Findings, and Conclusions\". *International Journal of Forecasting*, 38(4), 2022.",
+      "kind": "article",
+      "title": "M5 Accuracy Competition: Results, Findings, and Conclusions",
+      "year": 2022
+    },
+    "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "schroeder-2025-vcache-verified-semantic": {
+      "citation": "Schroeder, L. G. et al. \"vCache: Verified Semantic Prompt Caching\". arXiv 2502.03771, 2025.",
+      "kind": "article",
+      "title": "vCache: Verified Semantic Prompt Caching",
+      "year": 2025
+    }
+  },
+  "terms": {}
+}
