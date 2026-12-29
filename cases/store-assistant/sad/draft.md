@@ -1,6 +1,6 @@
 ---
 title: "Store Assistant Architecture Document"
-subtitle: "Grounded answers for 180 stores: facts in sources, rules in code, language in models"
+subtitle: "Grounded answers for 220 stores: facts in sources, rules in code, language in models"
 doc_type: "sad"
 system: "Store assistant"
 version: "1.1.0"
@@ -275,7 +275,7 @@ type: deployment
 id: fig-deployment
 title: "Where the parts run"
 orientation: landscape
-alt: "About 1,080 handheld devices in 180 stores connect to the assistant service in a cloud region in the European Union, where the knowledge index and the traces are stored. The AI gateway runs on the AI platform in the same region."
+alt: "About 1,320 shared handheld devices, six in each of 220 stores and part of their 2,900 handhelds, connect to the assistant service in a cloud region in the European Union, where the knowledge index and the traces are stored. The AI gateway runs on the AI platform in the same region."
 relation_labels: technology
 elements:
   - {id: app, kind: container, label: "Handheld app", technology: "Six devices per store", description: "Asks and shows sources", at: [0, 0]}
@@ -283,7 +283,7 @@ elements:
   - {id: db, kind: database, label: "Index and traces", technology: "Relational database", at: [0, 2]}
   - {id: gateway, kind: container, label: "AI gateway", technology: "Shared service", description: "Models, versions, limits", at: [1, 1]}
 nodes:
-  - {id: store, label: "180 stores", technology: "Shared devices", contains: [app]}
+  - {id: store, label: "220 stores", technology: "Shared devices", contains: [app]}
   - {id: region, label: "Cloud region", technology: "European Union", contains: [service, db]}
   - {id: platform, label: "AI platform", technology: "Same region", contains: [gateway]}
 relations:
@@ -296,7 +296,7 @@ relations:
 | :--- | :--- | :--- |
 | Development | Instructions, small runs | 60 cases; no real questions |
 | Rehearsal | Complete run before each release | Same models and index as production; all cases |
-| Production | Twelve stores, then 180 | A release has one number for models, instruction and code |
+| Production | Twelve stores, then 220 | A release has one number for models, instruction and code |
 
 The index changes several times a day, whenever a manual does. It therefore has a number of its own, and every trace carries both.
 

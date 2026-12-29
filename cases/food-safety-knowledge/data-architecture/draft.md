@@ -275,4 +275,4 @@ A page that contains no tables follows the usual path: within 60 minutes, the ne
 
 We took contracts, checks and lineage from the data platform. For two other systems, this common part replaced 22 weeks of separate work with 14 [@fsk-handbook-5-6]. Only the conversion of tables is our own.
 
-**Open points.** All 180 stores work with one set of values. The field for the country exists for the day on which a national rule differs. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.
+**Open points.** All 220 stores work with one set of values. The field for the country exists for the day on which a national rule differs. The template for the printed manual is due on 30 September. Food questions in languages without their own cases receive the approved record and no generated text.

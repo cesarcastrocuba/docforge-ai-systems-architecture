@@ -2,7 +2,7 @@ time,event,source
 2026-05-20T17:00:00+02:00,The run over 240 cases includes 72 with follow-up questions; the second question was always added at a desk by a single person,Evaluation record
 2026-06-26T10:00:00+02:00,The architecture document fixes the last two questions and answers as part of the context; it does not say when a conversation ends,Architecture document 1.0
 2026-08-31T06:00:00+02:00,Food safety opens in the first 28 further stores and in the twelve pilot stores,Release record
-2026-11-09T06:00:00+01:00,The sixth step brings the assistant to all 180 stores,Release record
+2026-11-09T06:00:00+01:00,The sixth step brings the assistant to all 220 stores,Release record
 2026-11-23T09:12:00+01:00,"First answer with another person's context that the traces still show; older traces have been deleted after 30 days",Trace extract
 2026-12-21T13:35:00+01:00,"In a store in the north, an employee asks about grilled chicken at the hot counter and receives a correct answer",Trace
 2026-12-21T14:10:00+01:00,"On the same device, a colleague asks ""How long may I keep it out?"" about cream cakes and receives the rule for grilled chicken",Trace; report of the store manager

@@ -19,6 +19,6 @@ PE-03,performance-efficiency,Is every store above 90% availability?,partial,high
 PE-04,performance-efficiency,Is the demand estimate checked against real demand?,met,high,Where slightly more was ordered the estimate was 4% too low; raised each week from this sample since 2027-08-23 and 1% too low in the last week,Forecasting team lead,
 PE-07,performance-efficiency,Does the middle of the forecast follow demand without drifting below it?,met,high,Against the 2% sample: 5% below in July and 2% below in the last week; about 12% below in spring,Forecasting team lead,
 PE-05,performance-efficiency,Does every report show the forecast error together with availability?,partial,medium,Yes in supply chain and stores; not in the report to the board of directors,AI governance office,2027-10-06
-CO-01,cost-optimization,Does the cost stay the same with 120 more stores?,met,low,The run already covers all 180 stores; 6000 euros a month,AI platform team,
+CO-01,cost-optimization,Does the cost stay the same with 120 more stores?,met,low,The run already covers all 180 own stores; 6000 euros a month,AI platform team,
 CO-02,cost-optimization,Is the benefit calculated with lost sales?,met,high,Business case 1.1.0 of 2027-09-03,Finance partner,
 SU-01,sustainability,Is less food thrown away without simply selling less?,met,medium,Waste per piece sold falls as well as waste in total,Head of supply chain,

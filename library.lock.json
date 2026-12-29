@@ -1,9 +1,19 @@
 {
-  "commit": "ebd068635ff8d5f0b6d17b4b529e238ec2c7666e",
+  "commit": "0da3835b790206ed7b9d73185fda000716e40091",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {},
   "schema_version": "1.0",
   "sources": {
+    "agentic-ai-foundation-2026-model-context-protocol": {
+      "aliases": [
+        "MCP specification"
+      ],
+      "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
+      "kind": "specification",
+      "label": "Model Context Protocol",
+      "title": "Model Context Protocol Specification",
+      "year": 2026
+    },
     "ansari-2024-chronos-learning-language": {
       "citation": "Ansari, A. F. et al. \"Chronos: Learning the Language of Time Series\". *Transactions on Machine Learning Research*, 2024.",
       "kind": "article",
@@ -20,6 +30,38 @@
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
+    "eu-regulation-2023-988": {
+      "aliases": [
+        "Regulation (EU) 2023/988"
+      ],
+      "citation": "Regulation (EU) 2023/988 on general product safety.",
+      "kind": "law",
+      "label": "General Product Safety Regulation",
+      "year": 2023
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
+    },
+    "ietf-2020-rfc-8693-oauth": {
+      "aliases": [
+        "OAuth 2.0 Token Exchange"
+      ],
+      "citation": "IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.",
+      "kind": "standard",
+      "label": "RFC 8693",
+      "title": "RFC 8693: OAuth 2.0 Token Exchange",
+      "year": 2020
+    },
     "makridakis-2022-m5-accuracy-competition": {
       "citation": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V. \"M5 Accuracy Competition: Results, Findings, and Conclusions\". *International Journal of Forecasting*, 38(4), 2022.",
       "kind": "article",
@@ -35,6 +77,22 @@
       "label": "OWASP Top 10 for Agentic Applications",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
+    },
+    "openapi-initiative-openapi-specification": {
+      "aliases": [
+        "OpenAPI"
+      ],
+      "citation": "OpenAPI Initiative. *OpenAPI Specification*, version 3.1.",
+      "kind": "specification",
+      "label": "OpenAPI Specification",
+      "title": "OpenAPI Specification"
+    },
+    "rfc-9457": {
+      "citation": "IETF. RFC 9457, *Problem Details for HTTP APIs*, 2023.",
+      "kind": "standard",
+      "label": "RFC 9457",
+      "title": "Problem Details for HTTP APIs",
+      "year": 2023
     },
     "schroeder-2025-vcache-verified-semantic": {
       "citation": "Schroeder, L. G. et al. \"vCache: Verified Semantic Prompt Caching\". arXiv 2502.03771, 2025.",

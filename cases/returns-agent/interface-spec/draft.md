@@ -46,14 +46,14 @@ This interface lets an AI application read a customer's orders and act on them. 
 
 - **Provider:** the order services team. It runs the order system and the order server in front of it.
 - **Consumers:** the order assistant, and the returns agent. The agent has read since December, for its proposals, and may write from February. Another application needs an entry in the tool register first.
-- **Contract:** the OpenAPI file `contracts/order-actions.yaml` decides wherever this text and the file differ.
+- **Contract:** the OpenAPI 3.1 file `contracts/order-actions.yaml` decides wherever this text and the file differ [@ret-openapi].
 - **Not part of it:** the availability of goods. The stock server offers it as its only tool, with a contract of its own.
 
 <!-- standards -->
 
 ## From the model to the order system {#sec-layers}
 
-Four parties take part in a call. **The application** holds the conversation and the case. **The gateway** checks whether the application may use the tool and writes the record. **The order server** offers six of the seven operations as tools, under the Model Context Protocol in its version of 28 July 2026. In that version, every request stands on its own [@ret-handbook-8-2]. **The order system** holds the data and the rules. For a refund, it asks the payment service.
+Four parties take part in a call. **The application** holds the conversation and the case. **The gateway** checks whether the application may use the tool and writes the record. **The order server** offers six of the seven operations as tools, under the Model Context Protocol in its version of 28 July 2026 [@ret-mcp]. In that version, every request stands on its own [@ret-handbook-8-2]. **The order system** holds the data and the rules. For a refund, it asks the payment service.
 
 A tool and its operation have the same fields. The seventh operation, `getIntentions`, is for code only. What the model reads about a tool is in @sec-model-reads.
 
@@ -150,7 +150,7 @@ An amount above the limit receives `403` with the type `limit-exceeded`.
 
 : Fields with a rule. The schema has the types {#tbl-fields}
 
-The field `postage_credit` is new. In December, 212 customers received the credit for postage more than once, 1,050 euros in total [@ret-handbook-8-6]. The credit had been attached to the label [@ret-assumptions].
+The field `postage_credit` is new. In December, the credit for postage was paid more than once in 212 cases, 1,050 euros in total [@ret-handbook-8-6]. The credit had been attached to the label [@ret-assumptions].
 
 # Idempotency {#sec-idempotency}
 
@@ -184,7 +184,7 @@ The rules [@ret-assumptions]:
 
 # Errors {#sec-errors}
 
-Errors are problem details as in RFC 9457. The application reads the type and not the number.
+Errors are problem details as in RFC 9457 [@ret-rfc-9457]. The application reads the type and not the number.
 
 | Answer | Meaning | What the application does |
 | :--- | :--- | :--- |
@@ -241,7 +241,7 @@ If an operation has at least five unknown results within five minutes, and they 
 
 # Security {#sec-security}
 
-- **Two identities.** For authentication, the application exchanges the customer's login for a token that names both, the application and the customer. The right to act is the intersection of both [@ret-handbook-8-3]. It is valid for five minutes and for this interface only [@ret-assumptions].
+- **Two identities.** For authentication, the application exchanges the customer's login for a token that names both, the application and the customer. The exchange follows RFC 8693 [@ret-rfc-8693]. The right to act is the intersection of both [@ret-handbook-8-3]. It is valid for five minutes and for this interface only [@ret-assumptions].
 - **A permission that outlives the conversation.** For each writing call, the application receives a permission for exactly this intention, with its identifier, order line and action. It is valid for 24 hours. Code can use it to repeat the call, and for nothing else [@ret-assumptions].
 - **Rights for each action.** `refunds.small` is a right of its own. The gateway can withdraw it from one application without stopping the others.
 - **No secret passes through the model.** Token, identifier and customer number are added by code.

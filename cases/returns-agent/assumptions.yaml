@@ -48,7 +48,7 @@ assumptions:
     why: "The AI governance examples set 20 euros per case and 5,000 euros a day for every agent without a ceiling of its own."
     status: proposed
   - id: mandate-details
-    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week, including those of the assistant in the fixed process; growth of the difficult cases since 2026; 1,400 refunds a week after the scan of a parcel; 340 refunds a day; 60 and 240 in the busiest hour; about 5,900 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; the approver on duty looks at the list at 11:30, 15:30 and 19:30 and opens about 15 of 70 waiting refunds a day; ten errors in four weeks as a threshold; the difference between the words of the board and the payment service unnoticed until April 2027; places of enforcement for the prohibitions; about 30 parts of divided refunds in the weekly samples; at least 14 of 20 planted errors expected"
+    value: "Definition of consistent evidence and of an unusual pattern; the agent never refuses; four hours between 8:00 and 20:00; about 500 small refunds a week, including those of the assistant in the fixed process; growth of the difficult cases since 2026; 1,400 refunds a week after the scan of a parcel; 360 refunds a day; 60 and 240 in the busiest hour; about 5,900 euros of delayed refunds a day; ten open returns per customer; three levels of operation; exercise of 14 September 2027; thresholds for withdrawal; the approver on duty looks at the list at 11:30, 15:30 and 19:30 and opens about 15 of 70 waiting refunds a day; ten errors in four weeks as a threshold; the difference between the words of the board and the payment service unnoticed until April 2027, although the contact centre's refund policy had counted the order's total since January 2026; a switch that takes effect within one minute; places of enforcement for the prohibitions; about 30 parts of divided refunds in the weekly samples; at least 14 of 20 planted errors expected"
     used_in: [agent-mandate]
     why: "The handbook gives the redesign with its amounts, the 140 cases a week, 20 an hour, five planted errors a week and the levels of operation in general."
     status: proposed
@@ -66,6 +66,11 @@ assumptions:
     value: "About 600 delayed refunds and 800 examined cases a week in all countries; 86 euros on average; 9% of photos with writing; 21 days of work in April; the open decision on the daily ceiling; small refunds of all AI applications through the check of evidence since February 2028"
     used_in: [threat-model]
     why: "The average follows from 288 refunds and 24,900 euros. The growth after the extension is assumed."
+    status: proposed
+  - id: interface-1-2
+    value: "Version 1.2 of the order interface in April 2027: its refusal no longer names an amount, and the simple process may open a second return for the remaining pieces of an order line"
+    used_in: [case]
+    why: "The AI software engineering case order-assistant-component and the continuity case of this site cite version 1.2 and the second return since April; for the agent, one open return per order line stays (L-09). The content of the version is assumed."
     status: proposed
   - id: tests-2028
     value: "300 messages in the new languages; 117 of 120 manipulated photos; 16 of 20 planted slips"

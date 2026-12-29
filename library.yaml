@@ -6,6 +6,13 @@ hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/librar
 book: AIS
 sources:
   ret-owasp-agentic: ogsp-2025-owasp-top-10
+  ret-ai-act: eu-regulation-2024-1689
+  ret-gdpr: eu-regulation-2016-679
+  ret-gpsr: eu-regulation-2023-988
+  ret-openapi: openapi-initiative-openapi-specification
+  ret-mcp: agentic-ai-foundation-2026-model-context-protocol
+  ret-rfc-9457: rfc-9457
+  ret-rfc-8693: ietf-2020-rfc-8693-oauth
   fresh-m5: makridakis-2022-m5-accuracy-competition
   fresh-chronos: ansari-2024-chronos-learning-language
   scc-vcache: schroeder-2025-vcache-verified-semantic

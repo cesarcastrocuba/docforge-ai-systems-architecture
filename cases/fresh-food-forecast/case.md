@@ -15,8 +15,8 @@ brackets, and *(governance 7.5)* from the *Enterprise AI Governance Handbook*. F
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores and orders about 2,000 fresh products for each of them every
-day *(handbook 9.6)*. Forecasting is one of three capabilities that its AI strategy chose to redesign
+Quillmere Retail Group runs about 220 stores, 180 of its own and 40 from an acquired chain. It orders
+about 2,000 fresh products for each of them every day *(handbook 9.6)*. Forecasting is one of three capabilities that its AI strategy chose to redesign
 with a model of its own. The AI governance case
 [Twelve uses and one budget](https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/blob/main/cases/portfolio-funding/case.md)
 tells how the use was funded. This case follows the system from October 2025 to October 2027.
@@ -56,8 +56,10 @@ The third line was added in July 2027. Its absence is the subject of this case.
 
 ## 6. Scope
 
-**In scope:** forecast and order quantities for fresh food in the 180 stores, from the choice of the
-method to the last step of the introduction.
+**In scope:** forecast and order quantities for fresh food in the 180 own stores, from the choice of
+the method to the last step of the introduction. The 40 acquired stores have used the group's tills
+only since 2026, and the forecast needs three years of sales. They join after the benefits check of
+January 2028 *(assumed)*.
 
 **Out of scope:** the order proposals that employees confirm and the store agents that followed them.
 Both have read this forecast in 24 other stores. Their stories are told in the governance examples.
