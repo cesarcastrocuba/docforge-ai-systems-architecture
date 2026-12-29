@@ -14,7 +14,8 @@ marked *(assumed)* are illustrative and listed in `assumptions.yaml`.
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores with about 7,200 employees. Its operating rules fill 1,900
+Quillmere Retail Group runs about 220 stores, 180 of its own and 40 from an acquired chain, and has
+about 7,200 employees. Its operating rules fill 1,900
 pages in four systems *(handbook 1.6)*. In November 2025, the group funded twelve AI uses, among them
 an assistant for store employees. That decision, and the introduction in the stores, are told in the
 [AI governance examples](https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance). This

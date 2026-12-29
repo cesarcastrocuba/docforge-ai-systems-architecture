@@ -15,7 +15,9 @@ named in brackets, and *(governance 18.6)* from the *Enterprise AI Governance Ha
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores and an online shop. Two assistants talk to its customers. The
+Quillmere Retail Group runs about 220 stores, 180 of its own and 40 from an acquired chain, and an
+online shop. Two assistants talk to its customers, and each tells them at the start that it is an AI
+system *(AI Act Article 50, applicable since 2 August 2026; handbook 13.5)*. The
 **shop assistant** answers questions on products, stores and orders on every page of the shop. The
 **order assistant** deals with orders and returns in customer service. The case
 [A limit is not a format](https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/blob/main/cases/returns-agent/case.md)
@@ -37,7 +39,7 @@ to October 2027.
 | --- | --- |
 | Shop assistant | Six steps before the first word, one after the other *(handbook 17.6)* |
 | Order assistant | Each turn sends the whole history and up to 20 passages *(handbook 18.6)* |
-| Limits | None on cost. The agent for difficult orders will start in November with 60 cents for each run *(handbook 18.6; date assumed)* |
+| Limits | None on cost. The agent for difficult returns will start proposing in December, with 60 cents for each run *(handbook 18.6; date assumed)* |
 | Second model | Takes 3% of the traffic of the six critical uses; its share of returns does not contain tools *(3% governance 16.4; tools assumed)* |
 
 ## 4. The problem

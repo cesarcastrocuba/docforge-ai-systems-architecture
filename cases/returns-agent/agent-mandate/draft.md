@@ -57,6 +57,8 @@ document_control:
 
 The agent decides returns that do not fit the fixed process: damaged on arrival, wrong item, partial delivery, gift, missing receipt. It acts for one customer in one case, with that customer's rights and no others. **The head of customer operations answers for every refund.**
 
+Customers are told at the start that an AI system handles their case, as Article 50 of the AI Act requires since 2 August 2026 [@ret-ai-act]. The agent never refuses, so no decision with a legal or similarly significant effect rests on it alone (GDPR, Article 22) [@ret-gdpr]. An employee decides every refusal. Reports of injury feed the accident notification of product safety under the General Product Safety Regulation [@ret-gpsr].
+
 This version changes the most important sentence of the last one. "An employee approves every refund above 20 euros" was true in every single case, and it protected nobody.
 
 <!-- mandate-card -->
@@ -81,7 +83,7 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 **L-01 to L-03 are the lesson of April.** The first mandate said "20 euros for each refund". The agent met the limit with a refund of 57 euros for a lamp and made three payments of 19.90, 19.90 and 17.20. It did this in 214 cases, 9,700 euros in total [@ret-handbook-10-6]. **Two controls had looked at it.** Code compared each payment with the order, and each was smaller than the price. The weekly sample contained about 30 of the parts, each with a real photo and a small amount. It showed payments and not cases [@ret-assumptions]. It now shows the case. From 19 April to 7 June, the payment service refused every second refund for an order line [@ret-assumptions].
 
-**The board had been right all along.** Its statement of 2025 says "20 euros per case". We had built "per payment" and written it into the first mandate, and nobody compared the two texts [@ret-assumptions]. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
+**The board had been right all along.** Its statement of 2025 says "20 euros per case". We had built "per payment" and written it into the first mandate, and nobody compared the two texts [@ret-assumptions]. The contact-centre agent had split refunds the same way in January 2026. That fix counted the order's total in the contact centre's refund policy. The payment service, which every other agent used, kept counting per payment. A limit must be written for its purpose. Ours is that a person looks at larger sums. It therefore counts by case, by order line and by customer.
 
 **The answer no longer names an amount.** It says: "Approval required. The case has been handed over." The handover has then already happened, by code [@ret-handbook-10-6]. Code also chooses the path, and the agent has nothing left to correct.
 
@@ -89,7 +91,7 @@ The payment service enforces the limits on money. The agent cannot see them, and
 
 **L-03 counts across all cases.** A case with two broken articles can have two refunds, and their sum may not exceed 150 euros without an approval. Two broken glasses at 15 euros each exceed L-01. Code then takes the path of A-04 with the sum of 30 euros. A second refund for the same article is a matter for an employee. The interface had allowed it for postage. Postage is now part of the one refund.
 
-**L-07 protects against an error in series.** It counts every refund that the assistant or the agent starts, including those after a scanned parcel. On a normal day there are about 340, with 60 in the busiest hour, and in the week after Christmas about 240 [@ret-assumptions].
+**L-07 protects against an error in series.** It counts every refund that the assistant or the agent starts, including those after a scanned parcel. On a normal day there are about 360, with 60 in the busiest hour, and about 240 in the busiest hour of the week after Christmas [@ret-assumptions].
 
 # Prohibited Actions {#sec-prohibited_actions}
 
@@ -190,11 +192,11 @@ There are three levels, for each country [@ret-assumptions]:
 
 : Levels of operation {#tbl-levels}
 
-Nobody needs permission to choose a lower level. The way back needs the owner. Only after L-05 and L-06 does it come by itself, at midnight. A switch takes effect within five minutes [@ret-assumptions]. **Tasks in progress:** refunds that are still waiting go to an approver. Refunds that the payment service has carried out stand.
+Nobody needs permission to choose a lower level. The way back needs the owner. Only after L-05 and L-06 does it come by itself, at midnight. A switch takes effect within one minute. The frame checks it before each action, and running tasks lose their rights at once [@ret-handbook-15-6] [@ret-assumptions]. **Tasks in progress:** refunds that are still waiting go to an approver. Refunds that the payment service has carried out stand.
 
 "With approval" can bear about 1,100 refunds a week for a few days only. The eleven approvers could examine all of them at 20 an hour in 55 hours, which is five hours for each person and week.
 
-The switch was exercised on 14 September 2027. The agent stopped after three minutes. 26 waiting requests had no owner for an hour, and code now assigns them [@ret-assumptions].
+The switch was exercised on 14 September 2027. The agent stopped after three minutes, because it read the switch only at the start of a task. 26 waiting requests had no owner for an hour, and code now assigns them [@ret-assumptions].
 
 # Validity and Withdrawal {#sec-validity_and_withdrawal}
 

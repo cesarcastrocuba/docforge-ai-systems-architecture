@@ -2,7 +2,7 @@
 title: "Technology Evaluation: Models for the Store Assistant"
 subtitle: "330 cases, four ways to write an answer, and the question that the comparison did not ask"
 doc_type: tech-eval
-question: "Which models should understand, sort and answer 9,000 questions a day from 180 stores, within three seconds and 60,000 euros a year?"
+question: "Which models should understand, sort and answer 9,000 questions a day from 220 stores, within three seconds and 60,000 euros a year?"
 options:
   - "Large model for all"
   - "Medium model for all"

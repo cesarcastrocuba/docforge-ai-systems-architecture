@@ -2,7 +2,7 @@
 title: "Technology Evaluation: Forecasting Fresh Food"
 subtitle: "Four methods over 26 past weeks, a proven one chosen, and the yardstick that was wrong for all of them"
 doc_type: tech-eval
-question: "Which method should forecast three days of demand for 2,000 fresh products in 180 stores, every night between 02:00 and 05:00?"
+question: "Which method should forecast three days of demand for 2,000 fresh products in 180 own stores, every night between 02:00 and 05:00?"
 options:
   - "Same weekday, corrected"
   - "Foundation model for time series"
@@ -38,7 +38,7 @@ document_control:
 
 # Context and Question {#sec-context_and_question}
 
-Every morning at 05:00, orders for about 2,000 fresh products leave for each of our 180 stores. Fourteen planners prepare them with spreadsheets. Waste stands at 7.8% of sales [@fresh-handbook-9-6].
+Every morning at 05:00, orders for about 2,000 fresh products leave for each of our 180 own stores. Fourteen planners prepare them with spreadsheets. Waste stands at 7.8% of sales [@fresh-handbook-9-6].
 
 The AI strategy has decided that we build this forecast ourselves, on rented infrastructure. This document does not reopen that decision. It answers which **method** we build.
 
@@ -54,7 +54,7 @@ The question comes from the order and not from the model [@fresh-handbook-9-1]:
 
 : From the decision to the forecast [@fresh-handbook-9-1] [@fresh-handbook-9-6] {#tbl-decision}
 
-That makes 2,000 products, 180 stores and three days: about 1.1 million quantities a night [@fresh-handbook-9-6].
+That makes 2,000 products, 180 own stores and three days: about 1.1 million quantities a night. With the 40 acquired stores, it will be 1.3 million [@fresh-handbook-9-6].
 
 <!-- standards -->
 

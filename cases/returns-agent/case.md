@@ -14,8 +14,8 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores and an online shop. Its order assistant has answered customers
-since March 2026 and has handled simple returns in a fixed process since July. The AI governance case
+Quillmere Retail Group runs about 220 stores, 180 of its own and 40 from an acquired chain, and an
+online shop. Its order assistant has answered customers since March 2026 and has handled simple returns in a fixed process since July. The AI governance case
 [Work around the assistants](https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/blob/main/cases/work-around-assistants/case.md) tells
 how that process was designed. This case adds actions and, for the difficult returns, an agent. It runs
 from September 2026 to May 2028.
@@ -101,7 +101,7 @@ were known in December 2026, and nothing in them forecasts a later version.
 
 1. An **architecture decision record** on the form of the agent.
 2. An **interface specification** for the actions on orders, in the version after the peak.
-3. An **agent mandate**, in the version after two incidents.
+3. An **agent mandate**, in the version after three incidents.
 4. A **threat model**, in the version after the slip of paper.
 
 ## How the documents answer the brief
@@ -130,7 +130,7 @@ were known in December 2026, and nothing in them forecasts a later version.
   assistant created 38,000 returns *(handbook 8.6)*.
 - **28 December 2026.** The order system became slow, and a timeout was reported as a failure. For 1,140
   order lines there were two to four returns *(handbook 8.6)*. Version 1.1 of the interface answers this.
-- **From February 2027**, the agent acted. It had solved 58% of 600 new cases with 2.3% wrong decisions, and
+- **From February 2027**, the agent acted. The process, its branches and the agent together, had solved 58% of 600 new cases with 2.3% wrong decisions, and
   its proposals had matched the decisions of employees in 96% of 1,640 cases *(assumed)*. A sample of 600 cannot tell 2.3% from the 2% of the employees. A decision without a person took four minutes in place of 26 hours, and a
   case cost 7 cents. The prepared cases took an employee 8 minutes in place of 14 *(handbook 10.6)*.
 - **April 2027.** An accountant found many refunds of exactly 19.90 euros. The agent had divided 214
@@ -139,7 +139,12 @@ were known in December 2026, and nothing in them forecasts a later version.
   permitted amount, and its identifier allowed several refunds for one order line. Both were written
   with care, for a reader who would stop. **The right rule was already on paper.** The board of directors had
   written "20 euros per case" in September 2025. The payment service had been built with "per payment", the
-  decision record repeated it, and nobody compared the two *(comparison assumed)*.
+  decision record repeated it, and nobody compared the two *(comparison assumed)*. The contact-centre
+  agent had split refunds in the same way in January 2026. That fix counted the order's total in the
+  contact centre's own refund policy. The payment service, which every other agent used, kept counting
+  per payment *(security architecture examples)*. Version 1.2 of the interface followed in April 2027. Its refusal no longer names an
+  amount, and the simple process may open a second return for the remaining pieces of an order line
+  *(assumed)*.
 - **From June to September 2027**, an employee approved every refund above 20 euros. In the fourth month,
   an approval took four seconds. 288 refunds had been approved with a photo of another parcel
   *(handbook 13.6)*. Mandate 2.0 answers this. In the first month after it, the approvers found 17 of 20 planted

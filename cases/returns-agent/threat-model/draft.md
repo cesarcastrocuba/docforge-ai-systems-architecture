@@ -35,7 +35,7 @@ document_control:
 
 The returns agent pays money on the word of a model. Refunds of 20 to 150 euros are paid after four hours, unless an employee objects [@ret-handbook-13-6]. This model covers the path from a customer's message to the payment. It does not cover the order and payment systems themselves, which have their own models.
 
-**This version corrects an omission.** Six people shared nine days of analysis in the autumn of 2027. They found 41 threats and agreed on 12 measures. A test with 300 manipulated messages did not lead to one unauthorized action [@ret-handbook-16-6]. On 21 February 2028, the agent started in four more countries [@ret-assumptions]. In the sixth week, a slip of paper in a photo opened the cash box.
+**This version corrects an omission.** Six people worked on the analysis for nine days in the autumn of 2027. They found 41 threats and agreed on 12 measures. A test with 300 manipulated messages did not lead to one unauthorized action [@ret-handbook-16-6]. On 21 February 2028, three weeks later than planned because of the analysis, the agent started in four more countries [@ret-handbook-16-6] [@ret-assumptions]. In the sixth week, a slip of paper in a photo opened the cash box.
 
 ## What happened in March {#sec-march}
 
@@ -162,7 +162,7 @@ An agent should not read foreign content, see sensitive data and act externally 
 
 # Threats {#sec-threats}
 
-The first analysis had 41 entries. Four new threats, T-02, T-04, T-07 and T-08, make it 45. T-03, T-05 and T-12 were rewritten. The table shows the 18 that matter most for money, people and data. The others are in the register of security architecture [@ret-assumptions]. The levels are stated before the measures, and the last column after them.
+The first analysis had 41 entries. Four new threats, T-02, T-04, T-07 and T-08, make it 45. T-03, T-05 and T-12 were rewritten. The table shows the 18 that matter most for money, people and data. The others are in the register of security architecture [@ret-assumptions]. The levels are stated before the measures, and the last column after them. T-05 abuses the logic of the limits, which STRIDE fits poorly. We file it under tampering with the purpose of the limit.
 
 <!-- threat-table -->
 
@@ -238,7 +238,7 @@ They have all been in operation since 18 February 2028, before the extension. Th
 
 **The filter for manipulation is not on this list.** It costs little and recognizes known sentences. In the summer of 2027, it ended the conversations of customers who had been burned by a kettle [@ret-handbook-15-6]. It is a signal, and no threat in this document counts on it.
 
-**Price of the measures.** The analysis of 2027 and its measures took 54 days of work, and the reader costs 1.5 cents per case [@ret-handbook-16-6]. The measures of April took another 21 days. About 9% of the photos contain writing, mostly labels and delivery notes, so that some 70 of 800 cases a week now go to a person [@ret-assumptions].
+**Price of the measures.** The analysis of 2027 and its measures took 54 days of work in all, and the reader costs 1.5 cents per case [@ret-handbook-16-6]. The measures of April took another 21 days. About 9% of the photos contain writing, mostly labels and delivery notes, so that some 70 of 800 cases a week now go to a person [@ret-assumptions].
 
 ## Cross-check with the OWASP list {#sec-owasp}
 

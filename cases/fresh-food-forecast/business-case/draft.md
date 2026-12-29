@@ -1,8 +1,8 @@
 ---
 title: "Business Case: The Fresh-Food Forecast"
-subtitle: "A return that was reported in May, a loss that was found in June, and the case for 180 stores calculated again"
+subtitle: "A return that was reported in May, a loss that was found in June, and the case for 180 own stores calculated again"
 doc_type: "business-case"
-proposal: "Let the orders of all 180 stores follow the fresh-food forecast, with availability measured beside waste"
+proposal: "Let the orders of all 180 own stores follow the fresh-food forecast, with availability measured beside waste"
 stage: "fbc"
 sponsor: "Head of supply chain"
 currency: "EUR thousand"
@@ -41,7 +41,7 @@ document_control:
 
 # Executive Summary {#sec-executive_summary}
 
-The committee is asked to continue the introduction of the fresh-food forecast from 60 to all 180 stores, for **100,000 euros once** and **302,000 euros a year**.
+The committee is asked to continue the introduction of the fresh-food forecast from 60 to all 180 own stores, for **100,000 euros once** and **302,000 euros a year**.
 
 You approved this in January. We ask again because that case was wrong. It counted the waste that we avoid and not the sales that we lose. In the first four months, 60 stores avoided waste worth 240,000 euros and lost a margin of 340,000 [@fresh-handbook-9-6] [@fresh-assumptions]. **What we reported in May as the best project of the portfolio had cost us money.**
 
@@ -98,7 +98,7 @@ In each round of @fig-loop, waste falls and the error falls. Both are also what 
 
 The second objective guards the first. The third guards both, because the forecast must not become good by ordering for few products only.
 
-**In scope:** order quantities for about 2,000 fresh products in 180 stores. **Out of scope:** the store agents in 24 stores, which read the forecast and have a mandate and a budget of their own [@fresh-governance-19-6].
+**In scope:** order quantities for about 2,000 fresh products in the 180 own stores. **Out of scope:** the store agents in 24 stores, which read the forecast and have a mandate and a budget of their own [@fresh-governance-19-6]. Also out of scope are the 40 acquired stores, which lack three years of sales on the group's tills. They join after the benefits check of January 2028, with a calculation of their own [@fresh-assumptions].
 
 **Dependencies:** the list of promotions, closed at 18:00; the time of each sale from the tills; the readiness review before each step.
 
