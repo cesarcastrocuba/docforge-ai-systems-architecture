@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 849.5 418.2" width="849.5pt" height="418.2pt" role="img">
+<title>Diagram</title>
+<desc>The handheld app sends questions to the assistant service. The service reads the topic switch before every question, searches the knowledge index, reads allergens from the product database, calls models through the AI gateway and writes traces. The ingestion pipeline reads the operating manuals and fills the index.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="1.0" y="1.0" width="842.5" height="273.2" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="173.0" y1="59.0" x2="232.5" y2="59.0" stroke="#707070" stroke-width="1"/>
+<polygon points="232.5,59.0 224.5,63.0 224.5,55.0" fill="#707070"/>
+<line x1="392.5" y1="63.0" x2="452.0" y2="63.0" stroke="#707070" stroke-width="1"/>
+<polygon points="452.0,63.0 444.0,67.0 444.0,59.0" fill="#707070"/>
+<line x1="671.5" y1="63.0" x2="612.0" y2="63.0" stroke="#707070" stroke-width="1"/>
+<polygon points="612.0,63.0 620.0,59.0 620.0,67.0" fill="#707070"/>
+<polyline points="232.5,67.0 181.0,67.0 181.0,195.0 173.0,195.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="173.0,195.0 181.0,191.0 181.0,199.0" fill="#707070"/>
+<line x1="312.5" y1="113.0" x2="312.5" y2="145.0" stroke="#707070" stroke-width="1"/>
+<polygon points="312.5,145.0 308.5,137.0 316.5,137.0" fill="#707070"/>
+<polyline points="272.5,113.0 272.5,129.0 202.8,129.0 202.8,267.6 272.5,267.6 272.5,290.2" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="272.5,290.2 268.5,282.2 276.5,282.2" fill="#707070"/>
+<polyline points="352.1,113.0 352.1,121.0 492.4,121.0 492.4,290.2" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="492.4,290.2 488.4,282.2 496.4,282.2" fill="#707070"/>
+<line x1="751.5" y1="113.0" x2="751.5" y2="290.2" stroke="#707070" stroke-width="1"/>
+<polygon points="751.5,290.2 747.5,282.2 755.5,282.2" fill="#707070"/>
+<rect x="13.0" y="13.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="93.0" y="55.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Handheld app</text>
+<text x="93.0" y="67.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Mobile app]</text>
+<text x="93.0" y="78.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Question, answer, source</text>
+<rect x="232.5" y="13.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="312.5" y="55.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Assistant service</text>
+<text x="312.5" y="67.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Service]</text>
+<text x="312.5" y="78.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Fixed steps, context, checks</text>
+<path d="M 452.0,25.0 L 452.0,101.0 A 80.0,12.0 0 0 0 612.0,101.0 L 612.0,25.0 Z" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="532.0" cy="25.0" rx="80.0" ry="12.0" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="532.0" y="62.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Knowledge index</text>
+<text x="532.0" y="74.0" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database: Relational with</text>
+<text x="532.0" y="85.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">vectors]</text>
+<text x="532.0" y="96.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Passages and records</text>
+<rect x="671.5" y="13.0" width="160.0" height="100.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="751.5" y="55.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Ingestion pipeline</text>
+<text x="751.5" y="67.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Jobs]</text>
+<text x="751.5" y="78.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Splits, checks, indexes</text>
+<path d="M 13.0,157.0 L 13.0,233.0 A 80.0,12.0 0 0 0 173.0,233.0 L 173.0,157.0 Z" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="93.0" cy="157.0" rx="80.0" ry="12.0" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="93.0" y="187.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Topic switch</text>
+<text x="93.0" y="199.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database: Configuration]</text>
+<text x="93.0" y="210.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Open or blocked</text>
+<path d="M 232.5,157.0 L 232.5,233.0 A 80.0,12.0 0 0 0 392.5,233.0 L 392.5,157.0 Z" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="312.5" cy="157.0" rx="80.0" ry="12.0" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="312.5" y="187.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Trace store</text>
+<text x="312.5" y="199.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Database: 30 days]</text>
+<text x="312.5" y="210.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Question, sources, versions</text>
+<rect x="232.5" y="290.2" width="160.0" height="100.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="312.5" y="333.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">AI gateway</text>
+<text x="312.5" y="344.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="312.5" y="356.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Models, versions, limits</text>
+<rect x="452.0" y="290.2" width="160.0" height="100.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="532.0" y="333.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Product database</text>
+<text x="532.0" y="344.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="532.0" y="356.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Allergens</text>
+<rect x="671.5" y="290.2" width="160.0" height="100.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="751.5" y="333.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Operating manuals</text>
+<text x="751.5" y="344.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Software System]</text>
+<text x="751.5" y="356.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Four systems</text>
+<rect x="187.8" y="53.0" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="202.8" y="62.5" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="411.6" y="57.0" width="21.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="422.2" y="66.5" font-size="8.0" text-anchor="middle" fill="#222222">SQL</text>
+<rect x="631.1" y="57.0" width="21.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="641.8" y="66.5" font-size="8.0" text-anchor="middle" fill="#222222">SQL</text>
+<rect x="170.4" y="125.0" width="21.2" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="181.0" y="134.5" font-size="8.0" text-anchor="middle" fill="#222222">SQL</text>
+<rect x="295.3" y="119.0" width="34.4" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="312.5" y="128.5" font-size="8.0" text-anchor="middle" fill="#222222">Events</text>
+<rect x="187.8" y="192.3" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="202.8" y="201.8" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="477.4" y="199.6" width="30.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="492.4" y="209.1" font-size="8.0" text-anchor="middle" fill="#222222">HTTPS</text>
+<rect x="725.5" y="195.6" width="52.0" height="12.0" rx="6" ry="6" fill="#FFFFFF" stroke="#8A8886" stroke-width="1"/>
+<text x="751.5" y="205.1" font-size="8.0" text-anchor="middle" fill="#222222">Connectors</text>
+<rect x="5.0" y="256.0" width="78.2" height="13.2" fill="#FFFFFF"/>
+<text x="7.0" y="268.2" font-size="9.0" text-anchor="start" fill="#444444">Store assistant</text>
+<g class="diagram-legend">
+<rect x="20.0" y="398.2" width="26.0" height="14.0" rx="6" ry="6" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="51.0" y="408.2" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<path d="M 106.6,401.8 L 106.6,408.8 A 13.0,3.5 0 0 0 132.6,408.8 L 132.6,401.8 Z" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<ellipse cx="119.6" cy="401.8" rx="13.0" ry="3.5" fill="#2C79C4" stroke="#438DD5" stroke-width="1"/>
+<text x="137.6" y="408.2" font-size="8.0" text-anchor="start" fill="#444444">Database</text>
+<rect x="188.8" y="398.2" width="26.0" height="14.0" rx="6" ry="6" fill="#757575" stroke="#999999" stroke-width="1"/>
+<text x="219.8" y="408.2" font-size="8.0" text-anchor="start" fill="#444444">External Software System</text>
+<rect x="341.4" y="399.2" width="26.0" height="12.0" fill="none" stroke="#444444" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="372.4" y="408.2" font-size="8.0" text-anchor="start" fill="#444444">Boundary</text>
+<line x1="423.6" y1="405.2" x2="449.6" y2="405.2" stroke="#707070" stroke-width="1"/>
+<polygon points="449.6,405.2 441.6,409.2 441.6,401.2" fill="#707070"/>
+<text x="454.6" y="408.2" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>

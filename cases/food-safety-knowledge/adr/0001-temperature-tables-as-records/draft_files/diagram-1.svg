@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646.0 133.0" width="646.0pt" height="133.0pt" role="img">
+<title>Diagram</title>
+<desc>Three forms side by side. In May: a row of numbers without a heading. As an image: the whole table as a picture, which code cannot check. As a record, chosen: a complete sentence with goods, process, limit, value and unit, approved by name.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="190.0" height="40.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="115.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Divided table (May)</text>
+<rect x="20.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#0F766E" stroke-width="1"/>
+<text x="115.0" y="84.2" font-size="9.0" text-anchor="middle" fill="#1A202C">4, 7, 2, 2, −18. The heading is in</text>
+<text x="115.0" y="95.5" font-size="9.0" text-anchor="middle" fill="#1A202C">another passage. The model guesses.</text>
+<rect x="228.0" y="20.0" width="190.0" height="40.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="323.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Image of the table</text>
+<rect x="228.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#B54708" stroke-width="1"/>
+<text x="323.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">All headings, as a picture. Slow;</text>
+<text x="323.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">the citation names a page; code</text>
+<text x="323.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">cannot compare the value.</text>
+<rect x="436.0" y="20.0" width="190.0" height="40.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="531.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Record (chosen)</text>
+<rect x="436.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#5925DC" stroke-width="1"/>
+<text x="531.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Minced meat, storage in the cold</text>
+<text x="531.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">room: at most 2 degrees Celsius. One</text>
+<text x="531.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">cell, one approval.</text>
+</g>
+</svg>

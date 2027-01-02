@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646.0 133.0" width="646.0pt" height="133.0pt" role="img">
+<title>Diagram</title>
+<desc>Three options side by side. Workflow with five branches: code decides every step, and whatever is not foreseen goes to a person. Agent for every return: the model decides every step, also in simple cases. Workflow first, one agent for the rest, chosen: code decides before and after a free step, and the model decides within it.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="190.0" height="40.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="115.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Workflow, five branches</text>
+<rect x="20.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#0F766E" stroke-width="1"/>
+<text x="115.0" y="84.2" font-size="9.0" text-anchor="middle" fill="#1A202C">Code decides each step. What nobody</text>
+<text x="115.0" y="95.5" font-size="9.0" text-anchor="middle" fill="#1A202C">foresaw goes to a person.</text>
+<rect x="228.0" y="20.0" width="190.0" height="40.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="323.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Agent for every return</text>
+<rect x="228.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#B54708" stroke-width="1"/>
+<text x="323.0" y="84.2" font-size="9.0" text-anchor="middle" fill="#1A202C">The model decides each step, also</text>
+<text x="323.0" y="95.5" font-size="9.0" text-anchor="middle" fill="#1A202C">where the path is known.</text>
+<rect x="436.0" y="20.0" width="190.0" height="40.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="531.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Workflow, then agent (chosen)</text>
+<rect x="436.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#5925DC" stroke-width="1"/>
+<text x="531.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Code opens and closes the case. In</text>
+<text x="531.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">between, the model chooses among</text>
+<text x="531.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">eight tools.</text>
+</g>
+</svg>
